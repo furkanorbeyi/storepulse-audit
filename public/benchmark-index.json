@@ -1,0 +1,318 @@
+{
+  "updatedAt": "2026-12-15T13:16:50.644Z",
+  "brandsTracked": 15,
+  "topApps": [
+    {
+      "name": "Google Analytics / GTM",
+      "count": 9,
+      "adoptionPct": 60
+    },
+    {
+      "name": "Klaviyo",
+      "count": 6,
+      "adoptionPct": 40
+    },
+    {
+      "name": "Attentive SMS",
+      "count": 5,
+      "adoptionPct": 33
+    },
+    {
+      "name": "Yotpo",
+      "count": 5,
+      "adoptionPct": 33
+    },
+    {
+      "name": "Microsoft Clarity",
+      "count": 3,
+      "adoptionPct": 20
+    },
+    {
+      "name": "Gorgias Helpdesk",
+      "count": 3,
+      "adoptionPct": 20
+    },
+    {
+      "name": "Judge.me Reviews",
+      "count": 2,
+      "adoptionPct": 13
+    },
+    {
+      "name": "Okendo Reviews",
+      "count": 2,
+      "adoptionPct": 13
+    },
+    {
+      "name": "ReCharge Subscriptions",
+      "count": 1,
+      "adoptionPct": 7
+    },
+    {
+      "name": "Smile.io Loyalty",
+      "count": 1,
+      "adoptionPct": 7
+    }
+  ],
+  "recentChanges": [],
+  "leaderboard": [
+    {
+      "domain": "brooklinen.com",
+      "url": "https://brooklinen.com",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 229,
+      "estMaxUsd": 799,
+      "avgPrice": 149.8,
+      "oosPct": 1,
+      "apps": [
+        "Attentive SMS",
+        "Yotpo",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 2
+    },
+    {
+      "domain": "beardbrand.com",
+      "url": "https://beardbrand.com",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 2,
+      "estMinUsd": 60,
+      "estMaxUsd": 265,
+      "avgPrice": 42.38,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews"
+      ],
+      "leaksCount": 2
+    },
+    {
+      "domain": "puravidabracelets.com",
+      "url": "https://puravidabracelets.com",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 60,
+      "estMaxUsd": 265,
+      "avgPrice": 12.44,
+      "oosPct": 7,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 2
+    },
+    {
+      "domain": "allbirds.com",
+      "url": "https://allbirds.com",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 150,
+      "estMaxUsd": 500,
+      "avgPrice": 83.66,
+      "oosPct": 0,
+      "apps": [
+        "Attentive SMS",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 3
+    },
+    {
+      "domain": "tentree.com",
+      "url": "https://tentree.com",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 293,
+      "estMaxUsd": 1348,
+      "avgPrice": 82.82,
+      "oosPct": 4,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Okendo Reviews",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 2
+    },
+    {
+      "domain": "deathwishcoffee.com",
+      "url": "https://deathwishcoffee.com",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 253,
+      "estMaxUsd": 1308,
+      "avgPrice": 26.39,
+      "oosPct": 2,
+      "apps": [
+        "Klaviyo",
+        "ReCharge Subscriptions",
+        "Gorgias Helpdesk",
+        "Smile.io Loyalty",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 3
+    },
+    {
+      "domain": "chubbiesshorts.com",
+      "url": "https://chubbiesshorts.com",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "avgPrice": 51.78,
+      "oosPct": 0,
+      "apps": [],
+      "leaksCount": 4
+    },
+    {
+      "domain": "rothys.com",
+      "url": "https://rothys.com",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 79,
+      "estMaxUsd": 299,
+      "avgPrice": 140.32,
+      "oosPct": 2,
+      "apps": [
+        "Yotpo"
+      ],
+      "leaksCount": 4
+    },
+    {
+      "domain": "aloyoga.com",
+      "url": "https://aloyoga.com",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 150,
+      "estMaxUsd": 500,
+      "avgPrice": 7113.13,
+      "oosPct": 100,
+      "apps": [
+        "Attentive SMS",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 4
+    },
+    {
+      "domain": "gymshark.com",
+      "url": "https://gymshark.com",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "avgPrice": 48.91,
+      "oosPct": 10,
+      "apps": [],
+      "leaksCount": 5
+    },
+    {
+      "domain": "mvmt.com",
+      "url": "https://mvmt.com",
+      "isShopify": true,
+      "score": 63,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 79,
+      "estMaxUsd": 299,
+      "avgPrice": 112.33,
+      "oosPct": 100,
+      "apps": [
+        "Yotpo",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 4
+    },
+    {
+      "domain": "kith.com",
+      "url": "https://kith.com",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "avgPrice": 487.94,
+      "oosPct": 24,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk"
+      ],
+      "leaksCount": 5
+    },
+    {
+      "domain": "huel.com",
+      "url": "https://huel.com",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "avgPrice": null,
+      "oosPct": 0,
+      "apps": [
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 5
+    },
+    {
+      "domain": "colourpop.com",
+      "url": "https://colourpop.com",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 7,
+      "estMinUsd": 353,
+      "estMaxUsd": 1708,
+      "avgPrice": 22.88,
+      "oosPct": 15,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaksCount": 4
+    },
+    {
+      "domain": "ridge.com",
+      "url": "https://ridge.com",
+      "isShopify": true,
+      "score": 54,
+      "grade": "D",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "avgPrice": 121.43,
+      "oosPct": 72,
+      "apps": [],
+      "leaksCount": 6
+    }
+  ]
+}
