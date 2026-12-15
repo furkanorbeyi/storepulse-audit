@@ -1,106 +1,106 @@
 {
-  "updatedAt": "2026-12-15T20:39:55.079Z",
-  "brandsTracked": 185,
-  "totalSeedPool": 351,
-  "newlyDiscoveredSeeds": 0,
+  "updatedAt": "2026-12-15T22:38:47.112Z",
+  "brandsTracked": 206,
+  "totalSeedPool": 360,
+  "newlyDiscoveredSeeds": 9,
   "segments": {
-    "missingEmailSms": 39,
-    "missingReviews": 72,
-    "highOutOfStock": 54,
-    "heavyScriptBloat": 69,
-    "overlappingApps": 23,
-    "highAppSpend": 139
+    "missingEmailSms": 43,
+    "missingReviews": 79,
+    "highOutOfStock": 58,
+    "heavyScriptBloat": 75,
+    "overlappingApps": 26,
+    "highAppSpend": 156
   },
   "topApps": [
     {
       "name": "Klaviyo",
       "slug": "klaviyo",
-      "count": 128,
+      "count": 143,
       "adoptionPct": 69
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 113,
-      "adoptionPct": 61
-    },
-    {
-      "name": "Yotpo",
-      "slug": "yotpo",
-      "count": 63,
-      "adoptionPct": 34
-    },
-    {
-      "name": "Attentive SMS",
-      "slug": "attentive-sms",
-      "count": 55,
-      "adoptionPct": 30
-    },
-    {
-      "name": "Microsoft Clarity",
-      "slug": "microsoft-clarity",
-      "count": 54,
-      "adoptionPct": 29
+      "count": 127,
+      "adoptionPct": 62
     },
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 54,
-      "adoptionPct": 29
+      "count": 71,
+      "adoptionPct": 34
+    },
+    {
+      "name": "Yotpo",
+      "slug": "yotpo",
+      "count": 68,
+      "adoptionPct": 33
+    },
+    {
+      "name": "Attentive SMS",
+      "slug": "attentive-sms",
+      "count": 64,
+      "adoptionPct": 31
+    },
+    {
+      "name": "Microsoft Clarity",
+      "slug": "microsoft-clarity",
+      "count": 62,
+      "adoptionPct": 30
     },
     {
       "name": "Gorgias Helpdesk",
       "slug": "gorgias-helpdesk",
-      "count": 53,
+      "count": 60,
       "adoptionPct": 29
     },
     {
       "name": "Okendo Reviews",
       "slug": "okendo-reviews",
-      "count": 49,
-      "adoptionPct": 26
+      "count": 57,
+      "adoptionPct": 28
     },
     {
       "name": "Rebuy Personalization",
       "slug": "rebuy-personalization",
-      "count": 20,
-      "adoptionPct": 11
+      "count": 26,
+      "adoptionPct": 13
     },
     {
       "name": "Postscript SMS",
       "slug": "postscript-sms",
-      "count": 17,
+      "count": 18,
       "adoptionPct": 9
     },
     {
       "name": "TikTok Pixel",
       "slug": "tiktok-pixel",
-      "count": 17,
+      "count": 18,
       "adoptionPct": 9
     },
     {
       "name": "Elevar Tracking",
       "slug": "elevar-tracking",
+      "count": 15,
+      "adoptionPct": 7
+    },
+    {
+      "name": "Afterpay BNPL",
+      "slug": "afterpay-bnpl",
       "count": 12,
       "adoptionPct": 6
     },
     {
       "name": "Zendesk",
       "slug": "zendesk",
-      "count": 11,
+      "count": 12,
       "adoptionPct": 6
     },
     {
       "name": "Hotjar",
       "slug": "hotjar",
-      "count": 11,
+      "count": 12,
       "adoptionPct": 6
-    },
-    {
-      "name": "Pinterest Tag",
-      "slug": "pinterest-tag",
-      "count": 10,
-      "adoptionPct": 5
     }
   ],
   "recentChanges": [],
@@ -436,6 +436,56 @@
       "updatedAt": "2026-12-15 20:36:42"
     },
     {
+      "domain": "necessaire.com",
+      "url": "https://necessaire.com",
+      "title": "Nécessaire",
+      "themeName": "[NECS-1.64.1] 12\\/15 Hand Cream GWP",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 223,
+      "estMaxUsd": 1408,
+      "estSavingsUsd": 0,
+      "avgPrice": 47.5,
+      "sampledProducts": 126,
+      "oosPct": 12,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "te***@necessaire.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/necessaire",
+        "tiktok": "https://www.tiktok.com/@necessaire",
+        "facebook": "https://www.facebook.com/necessaireinc",
+        "twitter": "https://twitter.com/necessaire",
+        "youtube": ""
+      },
+      "ttfbMs": 1309,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-15 22:37:54"
+    },
+    {
       "domain": "livingproof.com",
       "url": "https://livingproof.com",
       "title": "Living Proof",
@@ -577,6 +627,101 @@
       "ttfbMs": 902,
       "externalScripts": 27,
       "updatedAt": "2026-12-15 16:14:55"
+    },
+    {
+      "domain": "ruffwear.com",
+      "url": "https://ruffwear.com",
+      "title": "Performance Dog Gear\n        \n        |\n        Ruffwear",
+      "themeName": "LIVE - Mobile Nav + Our Path - 2026-12-10",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 214,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 54.52,
+      "sampledProducts": 141,
+      "oosPct": 10,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Okendo Reviews",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/ruffwear",
+        "tiktok": "https://www.tiktok.com/@ruffweardogs",
+        "facebook": "https://www.facebook.com/ruffwear",
+        "twitter": "https://www.twitter.com/ruffwear",
+        "youtube": ""
+      },
+      "ttfbMs": 1158,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-15 22:38:45"
+    },
+    {
+      "domain": "saiehello.com",
+      "url": "https://saiehello.com",
+      "title": "Saie | Clean Makeup You'll Love",
+      "themeName": "Nov 14 — Form submit",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 274,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 49.47,
+      "sampledProducts": 72,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/saiebeauty",
+        "tiktok": "https://www.tiktok.com/@saiebeauty",
+        "facebook": "https://www.facebook.com/saiebeauty",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/Saiehello"
+      },
+      "ttfbMs": 1472,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-15 22:38:46"
     },
     {
       "domain": "mejuri.com",
@@ -1222,6 +1367,58 @@
       "ttfbMs": 1588,
       "externalScripts": 19,
       "updatedAt": "2026-12-15 14:55:53"
+    },
+    {
+      "domain": "peteandpedro.com",
+      "url": "https://peteandpedro.com",
+      "title": "Pete & Pedro | Best Men's Hairstyling, Haircare, & Grooming Products",
+      "themeName": "Copy of TP Hero Update -216 a11y",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 80,
+      "grade": "B",
+      "appsCount": 9,
+      "estMinUsd": 571,
+      "estMaxUsd": 2046,
+      "estSavingsUsd": 0,
+      "avgPrice": 33.41,
+      "sampledProducts": 125,
+      "oosPct": 7,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "ReCharge Subscriptions",
+        "LoyaltyLion",
+        "Hotjar",
+        "TikTok Pixel",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (43 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "cu***@peteandpedro.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/peteandpedro",
+        "tiktok": "https://www.tiktok.com/@peteandpedro",
+        "facebook": "https://www.facebook.com/peteandpedro",
+        "twitter": "https://x.com/pandpbuenohair",
+        "youtube": "https://www.youtube.com/channel/UCzjPjGGubot-JzOaussq4Ng"
+      },
+      "ttfbMs": 662,
+      "externalScripts": 43,
+      "updatedAt": "2026-12-15 22:38:31"
     },
     {
       "domain": "glowrecipe.com",
@@ -2076,6 +2273,59 @@
       "updatedAt": "2026-12-15 20:39:54"
     },
     {
+      "domain": "patternbeauty.com",
+      "url": "https://patternbeauty.com",
+      "title": "Curly and Natural Hair Care Products | PATTERN Beauty\n – Pattern Beauty",
+      "themeName": "12\\/10 Sale",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 328,
+      "estMaxUsd": 1298,
+      "estSavingsUsd": 0,
+      "avgPrice": 38.99,
+      "sampledProducts": 172,
+      "oosPct": 3,
+      "apps": [
+        "Attentive SMS",
+        "Yotpo",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (40 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/patternbeauty",
+        "tiktok": "https://www.tiktok.com/@patternbeauty",
+        "facebook": "https://www.facebook.com/PatternBeauty",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@PATTERNBeauty"
+      },
+      "ttfbMs": 1128,
+      "externalScripts": 40,
+      "updatedAt": "2026-12-15 22:38:28"
+    },
+    {
       "domain": "functionofbeauty.com",
       "url": "https://functionofbeauty.com",
       "title": "Hair Care Customized by Hair Type | Function of Beauty",
@@ -2525,6 +2775,161 @@
       "ttfbMs": 2537,
       "externalScripts": 23,
       "updatedAt": "2026-12-15 14:55:28"
+    },
+    {
+      "domain": "saltair.com",
+      "url": "https://saltair.com",
+      "title": "Body Care & Hair Care Made With Advanced Ingredients | Saltair",
+      "themeName": "saltair\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 195,
+      "estMaxUsd": 750,
+      "estSavingsUsd": 0,
+      "avgPrice": 26.66,
+      "sampledProducts": 197,
+      "oosPct": 10,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/saltair",
+        "tiktok": "https://www.tiktok.com/@saltairofficial",
+        "facebook": "https://www.facebook.com/saltairbody",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1077,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-15 22:38:45"
+    },
+    {
+      "domain": "owletcare.com",
+      "url": "https://owletcare.com",
+      "title": "Owlet Baby Monitor: First-of-its-kind FDA-cleared smart baby monitor – Owlet US",
+      "themeName": "Owlet Campaign Theme | GitHub",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 144,
+      "estMaxUsd": 749,
+      "estSavingsUsd": 0,
+      "avgPrice": 130.33,
+      "sampledProducts": 24,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/owletcare",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/OwletBabyMonitors",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCfB2Djtmzwk-T8SUQOOMatg"
+      },
+      "ttfbMs": 709,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-15 22:38:25"
+    },
+    {
+      "domain": "pescience.com",
+      "url": "https://pescience.com",
+      "title": "PEScience | Premium Sports Nutrition & Protein Supplements",
+      "themeName": "Live Theme",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 99,
+      "estMaxUsd": 659,
+      "estSavingsUsd": 0,
+      "avgPrice": 33.61,
+      "sampledProducts": 49,
+      "oosPct": 0,
+      "apps": [
+        "Omnisend",
+        "Stamped.io",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (36 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1451,
+      "externalScripts": 36,
+      "updatedAt": "2026-12-15 22:38:29"
     },
     {
       "domain": "greats.com",
@@ -3071,6 +3476,58 @@
       "updatedAt": "2026-12-15 14:55:53"
     },
     {
+      "domain": "pe-nation.com",
+      "url": "https://pe-nation.com",
+      "title": "Active Streetwear & Athleisure for Women | P.E Nation",
+      "themeName": "🚀 Redesign Master Theme (Auto Deploy)",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 100,
+      "estMaxUsd": 500,
+      "estSavingsUsd": 0,
+      "avgPrice": 98.95,
+      "sampledProducts": 250,
+      "oosPct": 4,
+      "apps": [
+        "Klaviyo",
+        "Zendesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/p.e.nation",
+        "tiktok": "https://www.tiktok.com/@p.e.nation",
+        "facebook": "https://www.facebook.com/penation80",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@p.e.nation"
+      },
+      "ttfbMs": 1651,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-15 22:38:29"
+    },
+    {
       "domain": "corpusnaturals.com",
       "url": "https://corpusnaturals.com",
       "title": "CORPUS® Naturals\n– Corpus Naturals",
@@ -3424,9 +3881,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 840,
+      "ttfbMs": 1147,
       "externalScripts": 10,
-      "updatedAt": "2026-12-15 20:38:42"
+      "updatedAt": "2026-12-15 22:37:52"
     },
     {
       "domain": "nvgtn.com",
@@ -3889,6 +4346,57 @@
       "updatedAt": "2026-12-15 20:39:17"
     },
     {
+      "domain": "nuunlife.com",
+      "url": "https://nuunlife.com",
+      "title": "Nuun Hydration: Electrolyte Tablets and Powerful Hydration Products",
+      "themeName": "[PROD] v9.14.0.1207 (December 7 2026)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 124,
+      "estMaxUsd": 549,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.79,
+      "sampledProducts": 18,
+      "oosPct": 17,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/p",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/nuunhydration",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 604,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-15 22:37:56"
+    },
+    {
       "domain": "herocosmetics.us",
       "url": "https://herocosmetics.us",
       "title": "Hero Cosmetics | Empowering Acne Prone Skin",
@@ -3990,6 +4498,61 @@
       "ttfbMs": 4127,
       "externalScripts": 46,
       "updatedAt": "2026-12-15 20:36:11"
+    },
+    {
+      "domain": "poshpeanut.com",
+      "url": "https://poshpeanut.com",
+      "title": "Cute Baby Clothes, Kids & Matching Family Outfits: Posh Peanut",
+      "themeName": "S31 -12\\/15- 12 AM|TAKEDOWN POSHMAS|IncreaseVNI",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 12,
+      "estMinUsd": 705,
+      "estMaxUsd": 3006,
+      "estSavingsUsd": 23,
+      "avgPrice": 56.15,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Okendo Reviews",
+        "Stamped.io",
+        "Gorgias Helpdesk",
+        "LoyaltyLion",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Rebuy Personalization",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/poshpeanut",
+        "tiktok": "https://www.tiktok.com/@poshpeanut",
+        "facebook": "https://www.facebook.com/poshpeanut",
+        "twitter": "https://twitter.com/poshpeanut",
+        "youtube": ""
+      },
+      "ttfbMs": 1164,
+      "externalScripts": 33,
+      "updatedAt": "2026-12-15 22:38:31"
     },
     {
       "domain": "hopwtr.com",
@@ -4154,6 +4717,60 @@
       "ttfbMs": 2633,
       "externalScripts": 39,
       "updatedAt": "2026-12-15 20:36:04"
+    },
+    {
+      "domain": "negativeunderwear.com",
+      "url": "https://negativeunderwear.com",
+      "title": "Negative | Comfortable Women’s Loungewear and Underwear",
+      "themeName": "HP Holiday Lounge + Slink – Dec 14 (dup of live)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 274,
+      "estMaxUsd": 1459,
+      "estSavingsUsd": 0,
+      "avgPrice": 169.82,
+      "sampledProducts": 250,
+      "oosPct": 3,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (46 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/negativeunderwear",
+        "tiktok": "https://www.tiktok.com/@negativeunderwear",
+        "facebook": "https://www.facebook.com/NegativeUnderwear",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2549,
+      "externalScripts": 46,
+      "updatedAt": "2026-12-15 22:37:55"
     },
     {
       "domain": "buffbunny.com",
@@ -4410,6 +5027,111 @@
       "ttfbMs": 2123,
       "externalScripts": 28,
       "updatedAt": "2026-12-15 20:39:55"
+    },
+    {
+      "domain": "peachandlily.com",
+      "url": "https://peachandlily.com",
+      "title": "Peach & Lily | Korean Skin Care and K-Beauty Products",
+      "themeName": "[RC] 1.28.0",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 274,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 44.88,
+      "sampledProducts": 141,
+      "oosPct": 4,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (74 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/peachandlily",
+        "tiktok": "https://www.tiktok.com/@peachandlilyofficial",
+        "facebook": "https://www.facebook.com/PeachAndLily",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1865,
+      "externalScripts": 74,
+      "updatedAt": "2026-12-15 22:38:29"
+    },
+    {
+      "domain": "pipettebaby.com",
+      "url": "https://pipettebaby.com",
+      "title": "Pipette | Baby & Sensitive Skin Skincare | Holiday Sale",
+      "themeName": "Copy of REDESIGN by Simplistic - 11\\/25 Content PM",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 124,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 23.87,
+      "sampledProducts": 46,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (40 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/pipettebaby",
+        "tiktok": "https://www.tiktok.com/@pipettebaby",
+        "facebook": "https://www.facebook.com/pipettebaby",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2274,
+      "externalScripts": 40,
+      "updatedAt": "2026-12-15 22:38:32"
     },
     {
       "domain": "dieuxskin.com",
@@ -5027,6 +5749,61 @@
       "ttfbMs": 2765,
       "externalScripts": 32,
       "updatedAt": "2026-12-15 14:53:40"
+    },
+    {
+      "domain": "partnerscoffee.com",
+      "url": "https://partnerscoffee.com",
+      "title": "Partners Coffee",
+      "themeName": "Patrol Release Theme - 2026-11-23",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 8,
+      "estMinUsd": 472,
+      "estMaxUsd": 2407,
+      "estSavingsUsd": 0,
+      "avgPrice": 24.67,
+      "sampledProducts": 85,
+      "oosPct": 53,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Okendo Reviews",
+        "ReCharge Subscriptions",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (53% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@partnerscoffee.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/partnerscoffee",
+        "tiktok": "https://www.tiktok.com/@partnerscoffee",
+        "facebook": "https://www.facebook.com/partnerscoffeeroasters",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UC4cr56ELj2mvfacmeZlrCuA"
+      },
+      "ttfbMs": 2280,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-15 22:38:27"
     },
     {
       "domain": "golde.co",
@@ -7197,6 +7974,114 @@
       "updatedAt": "2026-12-15 14:53:41"
     },
     {
+      "domain": "gablaxy.com",
+      "url": "https://gablaxy.com",
+      "title": "The Gablaxy Store",
+      "themeName": "Gablaxy\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 14.03,
+      "sampledProducts": 31,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1126,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-15 22:37:52"
+    },
+    {
+      "domain": "hydrogen.shopify.dev",
+      "url": "https://hydrogen.shopify.dev",
+      "title": "Hydrogen: Shopify commerce in your framework",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "https://x.com/shopifydevs",
+        "youtube": ""
+      },
+      "ttfbMs": 1424,
+      "externalScripts": 4,
+      "updatedAt": "2026-12-15 22:37:52"
+    },
+    {
       "domain": "mvmt.com",
       "url": "https://mvmt.com",
       "title": "MVMT Watches, Eyewear & Accessories | 95K+ 5-Star Reviews",
@@ -8495,6 +9380,56 @@
       "updatedAt": "2026-12-15 20:36:10"
     },
     {
+      "domain": "oseamalibu.com",
+      "url": "https://oseamalibu.com",
+      "title": "OSEA® Malibu | Vegan Seaweed Skincare & Body Care",
+      "themeName": "ocean-theme\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 59,
+      "grade": "C",
+      "appsCount": 7,
+      "estMinUsd": 397,
+      "estMaxUsd": 1908,
+      "estSavingsUsd": 123,
+      "avgPrice": 52.67,
+      "sampledProducts": 100,
+      "oosPct": 2,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Postscript SMS",
+        "Okendo Reviews",
+        "Stamped.io",
+        "Gorgias Helpdesk",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 2,
+      "emailsCount": 4,
+      "emailPreview": "su***@oseamalibu.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/reel",
+        "tiktok": "https://www.tiktok.com/@oseamalibu",
+        "facebook": "https://www.facebook.com/oseamalibu",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 935,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-15 22:38:26"
+    },
+    {
       "domain": "trueclassictees.com",
       "url": "https://trueclassictees.com",
       "title": "Best High Quality, Soft, Slim Fitted T-Shirts for Men - True Classic",
@@ -8815,6 +9750,60 @@
       "updatedAt": "2026-12-15 20:38:56"
     },
     {
+      "domain": "openfarmpet.com",
+      "url": "https://openfarmpet.com",
+      "title": "https://openfarmpet.com",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 58,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 32.9,
+      "sampledProducts": 235,
+      "oosPct": 1,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 27150,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-15 22:38:23"
+    },
+    {
       "domain": "ohpolly.com",
       "url": "https://ohpolly.com",
       "title": "Oh Polly Official Site │ Elevate Every Occasion\n– Oh Polly UK",
@@ -9042,6 +10031,62 @@
       "ttfbMs": 935,
       "externalScripts": 68,
       "updatedAt": "2026-12-15 20:39:52"
+    },
+    {
+      "domain": "saltandstone.com",
+      "url": "https://saltandstone.com",
+      "title": "SALT & STONE - Aluminum-Free Deodorant, Body & Skincare",
+      "themeName": "SaltStone-PRODUCTION",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 9,
+      "estMinUsd": 845,
+      "estMaxUsd": 2747,
+      "estSavingsUsd": 32,
+      "avgPrice": 50.33,
+      "sampledProducts": 41,
+      "oosPct": 100,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Microsoft Clarity",
+        "Lucky Orange",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Northbeam Attribution",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 1,
+      "emailsCount": 4,
+      "emailPreview": "yo***@website.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/saltandstone",
+        "tiktok": "https://www.tiktok.com/@saltandstone",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2434,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-15 22:38:46"
     },
     {
       "domain": "colourpop.com",
@@ -9618,6 +10663,64 @@
       "ttfbMs": 2634,
       "externalScripts": 61,
       "updatedAt": "2026-12-15 20:36:15"
+    },
+    {
+      "domain": "onyxcoffeelab.com",
+      "url": "https://onyxcoffeelab.com",
+      "title": "https://onyxcoffeelab.com",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 48,
+      "grade": "D",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 107.43,
+      "sampledProducts": 250,
+      "oosPct": 33,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (33% of sampled catalog)"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 6,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 27150,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-15 22:38:23"
     },
     {
       "domain": "higherdose.com",
