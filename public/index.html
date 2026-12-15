@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StorePulse — Free Shopify App Cost, Conflict &amp; Conversion Auditor</title>
+  <meta name="description" content="Audit any Shopify store in 3 seconds: detect 30+ installed apps & pixels, estimate monthly app spend, catch overlapping script bloat & revenue leaks. Free agency PDF report." />
+  <style>
+    :root {
+      --bg:#090d16; --panel:#111827; --panel2:#0f1624; --border:#1f2b42;
+      --text:#eef3fb; --muted:#94a3b8; --accent:#6366f1; --accent2:#22c55e;
+      --warn:#f59e0b; --danger:#ef4444;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(circle at top,#141e38 0%,var(--bg) 55%); color:var(--text); min-height:100vh; }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 20px 80px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:44px; }
+    .logo { font-weight:800; font-size:1.25rem; letter-spacing:-0.02em; display:flex; align-items:center; gap:8px; }
+    .logo span { color:#818cf8; }
+    .nav-links { display:flex; gap:14px; align-items:center; font-size:0.9rem; }
+    .nav-links a { color:var(--muted); text-decoration:none; }
+    .nav-links a.cta { background:var(--accent); color:#fff; padding:8px 14px; border-radius:8px; font-weight:600; }
+    .hero { text-align:center; max-width:760px; margin:0 auto 36px; }
+    .pill { display:inline-block; background:rgba(99,102,241,0.16); color:#a5b4fc; border:1px solid rgba(99,102,241,0.35); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:600; margin-bottom:14px; }
+    h1 { font-size:clamp(2rem,4.5vw,3rem); margin:0 0 14px; line-height:1.12; letter-spacing:-0.03em; }
+    .hero p { color:var(--muted); font-size:1.08rem; margin:0 0 26px; }
+    .search-box { display:flex; gap:10px; max-width:640px; margin:0 auto 14px; background:var(--panel); border:1px solid var(--border); padding:8px; border-radius:14px; }
+    .search-box input { flex:1; background:transparent; border:none; color:var(--text); font-size:1rem; padding:10px 12px; outline:none; }
+    .search-box button { background:var(--accent); color:#fff; border:none; padding:12px 22px; border-radius:10px; font-weight:700; font-size:0.98rem; cursor:pointer; }
+    .search-box button:disabled { opacity:0.6; cursor:wait; }
+    .demos { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; font-size:0.84rem; color:var(--muted); }
+    .demos button { background:#131c31; border:1px solid var(--border); color:#cbd5e1; padding:4px 10px; border-radius:999px; cursor:pointer; font-size:0.82rem; }
+    .demos button:hover { border-color:var(--accent); color:#fff; }
+    #status { text-align:center; margin:18px 0; color:#a5b4fc; font-size:0.95rem; min-height:24px; }
+    #report { display:none; }
+    .top-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-bottom:20px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .label { font-size:0.8rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+    .val { font-size:1.9rem; font-weight:800; margin-top:6px; }
+    .sub { font-size:0.84rem; color:var(--muted); margin-top:4px; }
+    .grade-A { color:var(--accent2); }
+    .grade-B { color:#38bdf8; }
+    .grade-C { color:var(--warn); }
+    .grade-D { color:var(--danger); }
+    .section { margin-bottom:20px; }
+    .section h2 { font-size:1.15rem; margin:0 0 12px; display:flex; align-items:center; justify-content:space-between; }
+    .item-list { display:grid; gap:10px; }
+    .alert { background:var(--panel2); border:1px solid var(--border); border-left:4px solid var(--warn); border-radius:10px; padding:14px; }
+    .alert.high { border-left-color:var(--danger); }
+    .alert.ok { border-left-color:var(--accent2); }
+    .alert h4 { margin:0 0 4px; font-size:0.98rem; }
+    .alert p { margin:0; color:var(--muted); font-size:0.88rem; }
+    .apps-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; }
+    .app-chip { background:var(--panel2); border:1px solid var(--border); border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; }
+    .app-price { font-size:0.8rem; color:#93c5fd; font-weight:600; }
+    .actions-bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
+    .btn { padding:10px 16px; border-radius:10px; font-weight:600; font-size:0.9rem; cursor:pointer; text-decoration:none; border:1px solid var(--border); background:var(--panel); color:var(--text); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .pro-banner { background:linear-gradient(135deg,#1e1b4b 0%,#172554 100%); border:1px solid #4338ca; border-radius:16px; padding:24px; margin-top:26px; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+    .pro-banner h3 { margin:0 0 6px; font-size:1.25rem; }
+    .pro-banner p { margin:0; color:#c7d2fe; font-size:0.92rem; max-width:600px; }
+    @media print {
+      body { background:#fff; color:#111; }
+      nav, .search-box, .demos, .actions-bar, .pro-banner { display:none !important; }
+      .card, .alert, .app-chip { background:#fff; border:1px solid #ccc; color:#111; }
+      .label, .sub, .alert p { color:#444; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="logo">⚡ Store<span>Pulse</span></div>
+      <div class="nav-links">
+        <a href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Bulk API</a>
+        <a href="https://github.com/furkanorbeyi/mcp-apify-n8n-hub" target="_blank" rel="noopener">Free n8n Templates</a>
+        <a class="cta" href="#agency-pro">Agency Bulk Plan</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="pill">Free 3-Second Shopify Store Audit · Zero Signup</div>
+      <h1>Stop Bleeding Cash on Overlapping Shopify Apps &amp; Hidden Revenue Leaks</h1>
+      <p>Enter any Shopify store URL to instantly detect 30+ installed apps &amp; pixels, estimate monthly app spend, catch conflicting script bloat, and export a clean agency audit report.</p>
+      <form class="search-box" id="auditForm">
+        <input id="storeInput" type="text" placeholder="Enter Shopify domain (e.g. allbirds.com)" required />
+        <button id="auditBtn" type="submit">Audit Store Free →</button>
+      </form>
+      <div class="demos">
+        <span>Try live demo:</span>
+        <button type="button" onclick="runDemo('allbirds.com')">allbirds.com</button>
+        <button type="button" onclick="runDemo('gymshark.com')">gymshark.com</button>
+        <button type="button" onclick="runDemo('bombas.com')">bombas.com</button>
+        <button type="button" onclick="runDemo('brooklinen.com')">brooklinen.com</button>
+      </div>
+    </section>
+
+    <div id="status"></div>
+
+    <div id="report">
+      <div class="actions-bar">
+        <button class="btn primary" onclick="window.print()">📄 Download / Print PDF Audit Report</button>
+        <a class="btn" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">⚡ Audit 1,000+ Stores via API ($9/mo)</a>
+      </div>
+
+      <div class="top-grid" id="kpis"></div>
+
+      <div class="section card">
+        <h2>App Conflicts &amp; Overlapping Spend</h2>
+        <div class="item-list" id="conflicts"></div>
+      </div>
+
+      <div class="section card">
+        <h2>Detected Revenue &amp; Conversion Leaks</h2>
+        <div class="item-list" id="leaks"></div>
+      </div>
+
+      <div class="section card">
+        <h2>Detected Apps &amp; Pixels <span id="appsCountBadge" class="sub"></span></h2>
+        <div class="apps-grid" id="apps"></div>
+      </div>
+
+      <div class="section card">
+        <h2>Catalog Economics &amp; Store Contacts</h2>
+        <div id="catalogInfo" class="sub" style="line-height:1.8;color:var(--text);"></div>
+      </div>
+    </div>
+
+    <section class="pro-banner" id="agency-pro">
+      <div>
+        <h3>Are You an E-Commerce Agency or Outbound Team?</h3>
+        <p>Audit 1,000+ Shopify prospects automatically in Google Sheets or n8n, filter brands using Klaviyo / ReCharge / Meta Pixel, and close retainers with white-label audit reports.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn primary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Start Bulk API ($9/mo) →</a>
+        <a class="btn" href="https://apify.com/furkan_orbeyi/shopify-store-intel-enricher" target="_blank" rel="noopener">Run on Apify Store</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const form = document.getElementById('auditForm');
+    const input = document.getElementById('storeInput');
+    const btn = document.getElementById('auditBtn');
+    const statusEl = document.getElementById('status');
+    const reportEl = document.getElementById('report');
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    function runDemo(domain) {
+      input.value = domain;
+      runAudit(domain);
+    }
+
+    async function runAudit(domain) {
+      btn.disabled = true;
+      btn.textContent = 'Auditing...';
+      statusEl.textContent = `Scanning ${domain} for apps, pixels, script bloat & catalog economics...`;
+      reportEl.style.display = 'none';
+
+      try {
+        const res = await fetch(`/api/audit?url=${encodeURIComponent(domain)}`);
+        const d = await res.json();
+        if (!res.ok || !d.ok) throw new Error(d.error || 'Audit failed');
+
+        statusEl.textContent = `Audit completed for ${d.domain} in ${(d.performance.auditDurationMs / 1000).toFixed(1)}s`;
+        renderReport(d);
+        reportEl.style.display = 'block';
+      } catch (err) {
+        statusEl.textContent = 'Error: ' + err.message;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Audit Store Free →';
+      }
+    }
+
+    function renderReport(d) {
+      document.getElementById('kpis').innerHTML = `
+        <div class="card">
+          <div class="label">StorePulse Score</div>
+          <div class="val grade-${esc(d.grade)}">${d.score}/100 (${esc(d.grade)})</div>
+          <div class="sub">${d.isShopify ? 'Verified Shopify Store' : 'Non-Shopify / Custom Store'}</div>
+        </div>
+        <div class="card">
+          <div class="label">Est. Monthly App Spend</div>
+          <div class="val">$${d.appStack.estMinMonthlyUsd}–$${d.appStack.estMaxMonthlyUsd}</div>
+          <div class="sub">${d.appStack.count} detected apps &amp; pixels</div>
+        </div>
+        <div class="card">
+          <div class="label">Catalog Avg Price</div>
+          <div class="val">${d.catalog.avgPrice ? '$' + d.catalog.avgPrice : 'N/A'}</div>
+          <div class="sub">${d.catalog.sampledProducts} sampled SKUs · ${d.catalog.outOfStockPct}% OOS</div>
+        </div>
+        <div class="card">
+          <div class="label">Homepage Scripts &amp; TTFB</div>
+          <div class="val">${d.performance.externalScripts} JS</div>
+          <div class="sub">TTFB: ${d.performance.ttfbMs} ms</div>
+        </div>
+      `;
+
+      const conflictsEl = document.getElementById('conflicts');
+      if (!d.conflicts.length) {
+        conflictsEl.innerHTML = `<div class="alert ok"><h4>No Overlapping Paid App Conflicts Detected</h4><p>Good stack hygiene — no duplicate review, SMS, or heatmap scripts detected on the homepage.</p></div>`;
+      } else {
+        conflictsEl.innerHTML = d.conflicts.map(c => `
+          <div class="alert high">
+            <h4>${esc(c.title)} (${c.apps.map(esc).join(' + ')}) ${c.estMonthlyWasteUsd ? `· Est. ~$${c.estMonthlyWasteUsd}/mo waste` : ''}</h4>
+            <p>${esc(c.recommendation)}</p>
+          </div>
+        `).join('');
+      }
+
+      const leaksEl = document.getElementById('leaks');
+      if (!d.leaks.length) {
+        leaksEl.innerHTML = `<div class="alert ok"><h4>Zero Major Conversion Leaks Found</h4><p>Core retention, attribution pixels, and catalog availability look solid.</p></div>`;
+      } else {
+        leaksEl.innerHTML = d.leaks.map(l => `
+          <div class="alert ${l.severity === 'high' ? 'high' : ''}">
+            <h4>[${esc(l.severity.toUpperCase())}] ${esc(l.title)}</h4>
+            <p>${esc(l.impact)}</p>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('appsCountBadge').textContent = `${d.appStack.count} detected`;
+      document.getElementById('apps').innerHTML = d.appStack.apps.length
+        ? d.appStack.apps.map(a => `
+            <div class="app-chip">
+              <span>${esc(a.name)}</span>
+              <span class="app-price">${a.minUsd > 0 ? `$${a.minUsd}+/mo` : 'Free'}</span>
+            </div>
+          `).join('')
+        : '<div class="sub">No known Shopify app signatures detected on homepage.</div>';
+
+      const socialsList = Object.entries(d.contacts.socials || {})
+        .filter(([, v]) => v)
+        .map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" style="color:#93c5fd;margin-right:10px;">${esc(k)}</a>`)
+        .join('');
+
+      document.getElementById('catalogInfo').innerHTML = `
+        <div><strong>Store Title:</strong> ${esc(d.storeTitle)}</div>
+        <div><strong>Price Range:</strong> ${d.catalog.minPrice !== null ? `$${d.catalog.minPrice} – $${d.catalog.maxPrice}` : 'N/A'} (${d.catalog.discountedPct}% discounted)</div>
+        <div><strong>Public Contact Emails:</strong> ${d.contacts.emails.length ? esc(d.contacts.emails.join(', ')) : 'None exposed on homepage'}</div>
+        <div><strong>Social Profiles:</strong> ${socialsList || 'None detected'}</div>
+      `;
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (input.value.trim()) runAudit(input.value.trim());
+    });
+  </script>
+</body>
+</html>
