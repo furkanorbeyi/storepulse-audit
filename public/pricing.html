@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Pricing — StorePulse Pro | Shopify Tech Stack & Agency Lead Packs</title>
   <meta name="description" content="Transparent pricing for StorePulse Pro: Free 3-second Shopify auditor, $29 one-time Shopify Agency Lead Pack CSV, or $29/mo unlimited Pro subscription." />
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
   <style>
     :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; }
     * { box-sizing:border-box; }
@@ -83,7 +84,7 @@
           </ul>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <a class="btn btn-primary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Get Instant Access via RapidAPI / Checkout →</a>
+          <button class="btn btn-primary" type="button" onclick="openPaddleCheckout('pri_01m9xk27pqetnhbgnx2w4aye51')">Buy Lead Pack ($29 One-Time) →</button>
           <a class="btn btn-secondary" href="/api/sample-csv?segment=all">⬇ Download Free 10-Store Sample CSV</a>
         </div>
       </div>
@@ -101,7 +102,7 @@
             <li>Cancel anytime · 14-day refund policy</li>
           </ul>
         </div>
-        <a class="btn btn-secondary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing" target="_blank" rel="noopener">Subscribe to Agency Pro ($29/mo) →</a>
+        <button class="btn btn-secondary" type="button" onclick="openPaddleCheckout('pri_01m9xk57zwwab37cspqxgk98fa')">Subscribe to Agency Pro ($29/mo) →</button>
       </div>
     </div>
 
@@ -118,6 +119,12 @@
     </div>
   </main>
 
+  <div id="checkoutBanner" style="display:none;max-width:720px;margin:20px auto;padding:18px;border-radius:12px;background:rgba(16,185,129,0.14);border:1px solid #10b981;text-align:center;">
+    <h3 style="margin:0 0 8px;color:#34d399;">🎉 Payment Confirmed — Your Full CSV Lead Pack is Ready!</h3>
+    <p style="margin:0 0 12px;color:#d1d5db;">Click below to download the complete verified Shopify DTC Lead Pack CSV immediately.</p>
+    <a class="btn btn-primary" style="display:inline-block;width:auto;padding:10px 20px;" href="/api/sample-csv?segment=all&unlocked=pro">⬇ Download Full Pro CSV Now</a>
+  </div>
+
   <footer>
     <div>© 2026 StorePulse — Live Shopify Tech Stack & Revenue Leak Intelligence</div>
     <div style="margin-top:8px;">
@@ -129,5 +136,29 @@
       <a href="/refund">Refund Policy</a>
     </div>
   </footer>
+  <script>
+    const PADDLE_TOKEN = 'live_326ba331cb5df7f3e00d7f87c0d';
+    if (window.Paddle) {
+      Paddle.Initialize({
+        token: PADDLE_TOKEN,
+        eventCallback: function(data) {
+          if (data && data.name === 'checkout.completed') {
+            document.getElementById('checkoutBanner').style.display = 'block';
+            window.location.href = '/api/sample-csv?segment=all&unlocked=pro';
+          }
+        }
+      });
+    }
+    function openPaddleCheckout(priceId) {
+      if (window.Paddle) {
+        Paddle.Checkout.open({
+          items: [{ priceId: priceId, quantity: 1 }],
+          settings: { displayMode: 'overlay', theme: 'dark', locale: 'en' }
+        });
+      } else {
+        window.open('https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing', '_blank');
+      }
+    }
+  </script>
 </body>
 </html>
