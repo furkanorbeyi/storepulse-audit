@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StorePulse — Free Shopify App Cost, Conflict &amp; Conversion Auditor</title>
-  <meta name="description" content="Audit any Shopify store in 3 seconds: detect 30+ installed apps & pixels, estimate monthly app spend, catch overlapping script bloat & revenue leaks. Free agency PDF report." />
+  <title>StorePulse — Shopify App Cost, Competitor Compare &amp; Agency Audit SaaS</title>
+  <meta name="description" content="Audit any Shopify store or compare against competitors in 3 seconds: detect 30+ apps & pixels, estimate monthly app spend, catch revenue leaks, and generate white-label agency PDF reports + outreach emails." />
   <style>
     :root {
       --bg:#090d16; --panel:#111827; --panel2:#0f1624; --border:#1f2b42;
@@ -13,57 +13,68 @@
     }
     * { box-sizing:border-box; }
     body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(circle at top,#141e38 0%,var(--bg) 55%); color:var(--text); min-height:100vh; }
-    .wrap { max-width:1040px; margin:0 auto; padding:28px 20px 80px; }
-    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:44px; }
-    .logo { font-weight:800; font-size:1.25rem; letter-spacing:-0.02em; display:flex; align-items:center; gap:8px; }
+    .wrap { max-width:1080px; margin:0 auto; padding:28px 20px 80px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:40px; flex-wrap:wrap; gap:12px; }
+    .logo { font-weight:800; font-size:1.3rem; letter-spacing:-0.02em; }
     .logo span { color:#818cf8; }
     .nav-links { display:flex; gap:14px; align-items:center; font-size:0.9rem; }
     .nav-links a { color:var(--muted); text-decoration:none; }
     .nav-links a.cta { background:var(--accent); color:#fff; padding:8px 14px; border-radius:8px; font-weight:600; }
-    .hero { text-align:center; max-width:760px; margin:0 auto 36px; }
+    .hero { text-align:center; max-width:800px; margin:0 auto 32px; }
     .pill { display:inline-block; background:rgba(99,102,241,0.16); color:#a5b4fc; border:1px solid rgba(99,102,241,0.35); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:600; margin-bottom:14px; }
-    h1 { font-size:clamp(2rem,4.5vw,3rem); margin:0 0 14px; line-height:1.12; letter-spacing:-0.03em; }
-    .hero p { color:var(--muted); font-size:1.08rem; margin:0 0 26px; }
-    .search-box { display:flex; gap:10px; max-width:640px; margin:0 auto 14px; background:var(--panel); border:1px solid var(--border); padding:8px; border-radius:14px; }
-    .search-box input { flex:1; background:transparent; border:none; color:var(--text); font-size:1rem; padding:10px 12px; outline:none; }
-    .search-box button { background:var(--accent); color:#fff; border:none; padding:12px 22px; border-radius:10px; font-weight:700; font-size:0.98rem; cursor:pointer; }
-    .search-box button:disabled { opacity:0.6; cursor:wait; }
+    h1 { font-size:clamp(1.9rem,4.3vw,2.9rem); margin:0 0 12px; line-height:1.12; letter-spacing:-0.03em; }
+    .hero p { color:var(--muted); font-size:1.05rem; margin:0 0 22px; }
+    .form-card { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:16px; max-width:780px; margin:0 auto 14px; }
+    .input-row { display:grid; grid-template-columns:1fr 1fr auto; gap:10px; }
+    @media (max-width:700px) { .input-row { grid-template-columns:1fr; } }
+    input { background:#0b1120; border:1px solid var(--border); color:var(--text); font-size:0.96rem; padding:12px 14px; border-radius:10px; outline:none; width:100%; }
+    input:focus { border-color:var(--accent); }
+    .submit-btn { background:var(--accent); color:#fff; border:none; padding:12px 22px; border-radius:10px; font-weight:700; font-size:0.96rem; cursor:pointer; white-space:nowrap; }
+    .submit-btn:disabled { opacity:0.6; cursor:wait; }
+    .agency-row { display:flex; gap:10px; align-items:center; margin-top:10px; font-size:0.84rem; color:var(--muted); }
+    .agency-row input { max-width:280px; padding:7px 10px; font-size:0.85rem; }
     .demos { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; font-size:0.84rem; color:var(--muted); }
-    .demos button { background:#131c31; border:1px solid var(--border); color:#cbd5e1; padding:4px 10px; border-radius:999px; cursor:pointer; font-size:0.82rem; }
+    .demos button { background:#131c31; border:1px solid var(--border); color:#cbd5e1; padding:5px 11px; border-radius:999px; cursor:pointer; font-size:0.82rem; }
     .demos button:hover { border-color:var(--accent); color:#fff; }
-    #status { text-align:center; margin:18px 0; color:#a5b4fc; font-size:0.95rem; min-height:24px; }
+    #status { text-align:center; margin:16px 0; color:#a5b4fc; font-size:0.95rem; min-height:22px; }
     #report { display:none; }
+    .print-header { display:none; border-bottom:2px solid #222; padding-bottom:12px; margin-bottom:20px; }
     .top-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-bottom:20px; }
     .card { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; }
-    .label { font-size:0.8rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
-    .val { font-size:1.9rem; font-weight:800; margin-top:6px; }
+    .label { font-size:0.78rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+    .val { font-size:1.85rem; font-weight:800; margin-top:6px; }
     .sub { font-size:0.84rem; color:var(--muted); margin-top:4px; }
     .grade-A { color:var(--accent2); }
     .grade-B { color:#38bdf8; }
     .grade-C { color:var(--warn); }
     .grade-D { color:var(--danger); }
-    .section { margin-bottom:20px; }
-    .section h2 { font-size:1.15rem; margin:0 0 12px; display:flex; align-items:center; justify-content:space-between; }
+    .section { margin-bottom:18px; }
+    .section h2 { font-size:1.1rem; margin:0 0 12px; display:flex; align-items:center; justify-content:space-between; }
     .item-list { display:grid; gap:10px; }
-    .alert { background:var(--panel2); border:1px solid var(--border); border-left:4px solid var(--warn); border-radius:10px; padding:14px; }
+    .alert { background:var(--panel2); border:1px solid var(--border); border-left:4px solid var(--warn); border-radius:10px; padding:13px; }
     .alert.high { border-left-color:var(--danger); }
     .alert.ok { border-left-color:var(--accent2); }
-    .alert h4 { margin:0 0 4px; font-size:0.98rem; }
-    .alert p { margin:0; color:var(--muted); font-size:0.88rem; }
-    .apps-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; }
-    .app-chip { background:var(--panel2); border:1px solid var(--border); border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; }
-    .app-price { font-size:0.8rem; color:#93c5fd; font-weight:600; }
+    .alert h4 { margin:0 0 4px; font-size:0.96rem; }
+    .alert p { margin:0; color:var(--muted); font-size:0.87rem; }
+    .apps-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(205px,1fr)); gap:10px; }
+    .app-chip { background:var(--panel2); border:1px solid var(--border); border-radius:10px; padding:11px; display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; }
+    .app-price { font-size:0.78rem; color:#93c5fd; font-weight:600; }
     .actions-bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
-    .btn { padding:10px 16px; border-radius:10px; font-weight:600; font-size:0.9rem; cursor:pointer; text-decoration:none; border:1px solid var(--border); background:var(--panel); color:var(--text); }
+    .btn { padding:10px 16px; border-radius:10px; font-weight:600; font-size:0.88rem; cursor:pointer; text-decoration:none; border:1px solid var(--border); background:var(--panel); color:var(--text); }
     .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
-    .pro-banner { background:linear-gradient(135deg,#1e1b4b 0%,#172554 100%); border:1px solid #4338ca; border-radius:16px; padding:24px; margin-top:26px; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
-    .pro-banner h3 { margin:0 0 6px; font-size:1.25rem; }
-    .pro-banner p { margin:0; color:#c7d2fe; font-size:0.92rem; max-width:600px; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+    th, td { text-align:left; padding:10px; border-bottom:1px solid var(--border); }
+    th { color:var(--muted); font-weight:600; }
+    textarea.pitch { width:100%; min-height:170px; background:#080d18; color:#e2e8f0; border:1px solid var(--border); border-radius:10px; padding:12px; font-family:ui-monospace,monospace; font-size:0.84rem; line-height:1.5; }
+    .pro-banner { background:linear-gradient(135deg,#1e1b4b 0%,#172554 100%); border:1px solid #4338ca; border-radius:16px; padding:24px; margin-top:24px; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+    .pro-banner h3 { margin:0 0 6px; font-size:1.2rem; }
+    .pro-banner p { margin:0; color:#c7d2fe; font-size:0.9rem; max-width:580px; }
     @media print {
       body { background:#fff; color:#111; }
-      nav, .search-box, .demos, .actions-bar, .pro-banner { display:none !important; }
+      nav, .hero, .actions-bar, .pro-banner, #outreachCard { display:none !important; }
+      .print-header { display:block !important; }
       .card, .alert, .app-chip { background:#fff; border:1px solid #ccc; color:#111; }
-      .label, .sub, .alert p { color:#444; }
+      .label, .sub, .alert p, th { color:#444; }
     }
   </style>
 </head>
@@ -79,31 +90,45 @@
     </nav>
 
     <section class="hero">
-      <div class="pill">Free 3-Second Shopify Store Audit · Zero Signup</div>
-      <h1>Stop Bleeding Cash on Overlapping Shopify Apps &amp; Hidden Revenue Leaks</h1>
-      <p>Enter any Shopify store URL to instantly detect 30+ installed apps &amp; pixels, estimate monthly app spend, catch conflicting script bloat, and export a clean agency audit report.</p>
-      <form class="search-box" id="auditForm">
-        <input id="storeInput" type="text" placeholder="Enter Shopify domain (e.g. allbirds.com)" required />
-        <button id="auditBtn" type="submit">Audit Store Free →</button>
+      <div class="pill">Free 3-Second Shopify Audit + Competitor Battle + Agency Pitch Generator</div>
+      <h1>Audit Any Shopify Store's App Spend, Conflicts &amp; Conversion Leaks</h1>
+      <p>Detect 30+ installed apps &amp; pixels, benchmark head-to-head against a competitor, export white-label PDF reports, and generate personalized agency outreach emails in seconds.</p>
+      <form class="form-card" id="auditForm">
+        <div class="input-row">
+          <input id="storeInput" type="text" placeholder="Primary Store (e.g. allbirds.com)" required />
+          <input id="compInput" type="text" placeholder="Competitor Store (Optional, e.g. gymshark.com)" />
+          <button id="auditBtn" class="submit-btn" type="submit">Run Audit Free →</button>
+        </div>
+        <div class="agency-row">
+          <span>White-Label PDF Branding (Optional):</span>
+          <input id="agencyInput" type="text" placeholder="Prepared by: Your Agency Name" />
+        </div>
       </form>
       <div class="demos">
         <span>Try live demo:</span>
-        <button type="button" onclick="runDemo('allbirds.com')">allbirds.com</button>
-        <button type="button" onclick="runDemo('gymshark.com')">gymshark.com</button>
-        <button type="button" onclick="runDemo('bombas.com')">bombas.com</button>
-        <button type="button" onclick="runDemo('brooklinen.com')">brooklinen.com</button>
+        <button type="button" onclick="runDemo('allbirds.com','')">Audit allbirds.com</button>
+        <button type="button" onclick="runDemo('allbirds.com','gymshark.com')">Compare allbirds.com vs gymshark.com</button>
+        <button type="button" onclick="runDemo('brooklinen.com','')">Audit brooklinen.com</button>
       </div>
     </section>
 
     <div id="status"></div>
 
     <div id="report">
+      <div class="print-header" id="printHeader"></div>
+
       <div class="actions-bar">
-        <button class="btn primary" onclick="window.print()">📄 Download / Print PDF Audit Report</button>
-        <a class="btn" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">⚡ Audit 1,000+ Stores via API ($9/mo)</a>
+        <button class="btn primary" onclick="printReport()">📄 Download White-Label PDF Report</button>
+        <button class="btn" onclick="copyPitch()">✉️ Copy Personalized Agency Outreach Email</button>
+        <a class="btn" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">⚡ Bulk Audit 1,000+ Stores ($9/mo)</a>
       </div>
 
       <div class="top-grid" id="kpis"></div>
+
+      <div class="section card" id="compareCard" style="display:none;">
+        <h2>Head-to-Head Competitor Comparison</h2>
+        <div id="compareTable"></div>
+      </div>
 
       <div class="section card">
         <h2>App Conflicts &amp; Overlapping Spend</h2>
@@ -124,12 +149,17 @@
         <h2>Catalog Economics &amp; Store Contacts</h2>
         <div id="catalogInfo" class="sub" style="line-height:1.8;color:var(--text);"></div>
       </div>
+
+      <div class="section card" id="outreachCard">
+        <h2>Ready-to-Send Agency Cold Outreach Email <button class="btn" style="padding:5px 10px;font-size:0.8rem;" onclick="copyPitch()">Copy</button></h2>
+        <textarea id="pitchBox" class="pitch" readonly></textarea>
+      </div>
     </div>
 
     <section class="pro-banner" id="agency-pro">
       <div>
-        <h3>Are You an E-Commerce Agency or Outbound Team?</h3>
-        <p>Audit 1,000+ Shopify prospects automatically in Google Sheets or n8n, filter brands using Klaviyo / ReCharge / Meta Pixel, and close retainers with white-label audit reports.</p>
+        <h3>Need to Audit 500–5,000 Shopify Prospects Automatically?</h3>
+        <p>Connect our zero-browser Shopify Intelligence API directly into n8n, Google Sheets, or Clay — qualify brands by installed apps, average price, and contact emails at $9/month.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <a class="btn primary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Start Bulk API ($9/mo) →</a>
@@ -140,7 +170,9 @@
 
   <script>
     const form = document.getElementById('auditForm');
-    const input = document.getElementById('storeInput');
+    const storeInput = document.getElementById('storeInput');
+    const compInput = document.getElementById('compInput');
+    const agencyInput = document.getElementById('agencyInput');
     const btn = document.getElementById('auditBtn');
     const statusEl = document.getElementById('status');
     const reportEl = document.getElementById('report');
@@ -149,39 +181,83 @@
       return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     }
 
-    function runDemo(domain) {
-      input.value = domain;
-      runAudit(domain);
+    function runDemo(primary, comp) {
+      storeInput.value = primary;
+      compInput.value = comp || '';
+      runAudit(primary, comp || '');
     }
 
-    async function runAudit(domain) {
+    async function fetchAudit(domain) {
+      const res = await fetch(`/api/audit?url=${encodeURIComponent(domain)}`);
+      const d = await res.json();
+      if (!res.ok || !d.ok) throw new Error(d.error || `Audit failed for ${domain}`);
+      return d;
+    }
+
+    async function runAudit(primary, comp) {
       btn.disabled = true;
       btn.textContent = 'Auditing...';
-      statusEl.textContent = `Scanning ${domain} for apps, pixels, script bloat & catalog economics...`;
+      statusEl.textContent = comp
+        ? `Auditing ${primary} vs ${comp} in parallel...`
+        : `Scanning ${primary} for apps, pixels, script bloat & catalog economics...`;
       reportEl.style.display = 'none';
 
       try {
-        const res = await fetch(`/api/audit?url=${encodeURIComponent(domain)}`);
-        const d = await res.json();
-        if (!res.ok || !d.ok) throw new Error(d.error || 'Audit failed');
+        const tasks = [fetchAudit(primary)];
+        if (comp) tasks.push(fetchAudit(comp));
+        const [d, c] = await Promise.all(tasks);
 
-        statusEl.textContent = `Audit completed for ${d.domain} in ${(d.performance.auditDurationMs / 1000).toFixed(1)}s`;
-        renderReport(d);
+        statusEl.textContent = comp
+          ? `Head-to-head audit completed in ${((Math.max(d.performance.auditDurationMs, c.performance.auditDurationMs)) / 1000).toFixed(1)}s`
+          : `Audit completed for ${d.domain} in ${(d.performance.auditDurationMs / 1000).toFixed(1)}s`;
+
+        renderReport(d, c || null);
         reportEl.style.display = 'block';
       } catch (err) {
         statusEl.textContent = 'Error: ' + err.message;
       } finally {
         btn.disabled = false;
-        btn.textContent = 'Audit Store Free →';
+        btn.textContent = 'Run Audit Free →';
       }
     }
 
-    function renderReport(d) {
+    function buildOutreachEmail(d, c) {
+      const brand = d.domain.replace(/^https?:\/\/(www\.)?/, '');
+      const agency = agencyInput.value.trim() || '[Your Agency Name]';
+      const topLeaks = d.leaks.slice(0, 3).map(l => `- ${l.title}`).join('\n');
+      const compLine = c
+        ? `\nWe also benchmarked ${brand} (${d.score}/100) against ${c.domain.replace(/^https?:\/\/(www\.)?/, '')} (${c.score}/100) and spotted clear conversion gaps.`
+        : '';
+
+      return `Subject: Quick technical audit for ${brand} (${d.leaks.length} conversion gaps found)
+
+Hi ${brand} team,
+
+I ran a quick storefront & app-stack audit on ${d.domain} (StorePulse Score: ${d.score}/100, ${d.appStack.count} detected apps, est. $${d.appStack.estMinMonthlyUsd}-$${d.appStack.estMaxMonthlyUsd}/mo spend).
+
+A few immediate revenue & speed opportunities stood out:
+${topLeaks || '- Store stack looks clean, with room to optimize retention & attribution flows.'}${compLine}
+
+I put together a 1-page PDF breakdown with exact recommendations. Mind if I send it over?
+
+Best,
+${agency}`;
+    }
+
+    function renderReport(d, c) {
+      const agency = agencyInput.value.trim();
+      document.getElementById('printHeader').innerHTML = `
+        <h2 style="margin:0;">Shopify Storefront Audit Report — ${esc(d.domain)}</h2>
+        <div style="font-size:0.9rem;color:#444;margin-top:4px;">
+          ${agency ? `Prepared by <strong>${esc(agency)}</strong> · ` : ''}Generated ${new Date().toLocaleDateString()}
+        </div>
+      `;
+
       document.getElementById('kpis').innerHTML = `
         <div class="card">
           <div class="label">StorePulse Score</div>
           <div class="val grade-${esc(d.grade)}">${d.score}/100 (${esc(d.grade)})</div>
-          <div class="sub">${d.isShopify ? 'Verified Shopify Store' : 'Non-Shopify / Custom Store'}</div>
+          <div class="sub">${d.isShopify ? 'Verified Shopify Store' : 'Custom / Non-Shopify'}</div>
         </div>
         <div class="card">
           <div class="label">Est. Monthly App Spend</div>
@@ -194,35 +270,52 @@
           <div class="sub">${d.catalog.sampledProducts} sampled SKUs · ${d.catalog.outOfStockPct}% OOS</div>
         </div>
         <div class="card">
-          <div class="label">Homepage Scripts &amp; TTFB</div>
+          <div class="label">Scripts &amp; Speed</div>
           <div class="val">${d.performance.externalScripts} JS</div>
           <div class="sub">TTFB: ${d.performance.ttfbMs} ms</div>
         </div>
       `;
 
-      const conflictsEl = document.getElementById('conflicts');
-      if (!d.conflicts.length) {
-        conflictsEl.innerHTML = `<div class="alert ok"><h4>No Overlapping Paid App Conflicts Detected</h4><p>Good stack hygiene — no duplicate review, SMS, or heatmap scripts detected on the homepage.</p></div>`;
+      const compareCard = document.getElementById('compareCard');
+      if (c) {
+        compareCard.style.display = 'block';
+        document.getElementById('compareTable').innerHTML = `
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>${esc(d.domain.replace(/^https?:\/\/(www\.)?/, ''))}</th><th>${esc(c.domain.replace(/^https?:\/\/(www\.)?/, ''))}</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>StorePulse Score</strong></td><td>${d.score}/100 (${esc(d.grade)})</td><td>${c.score}/100 (${esc(c.grade)})</td></tr>
+              <tr><td><strong>Est. App Spend / mo</strong></td><td>$${d.appStack.estMinMonthlyUsd}–$${d.appStack.estMaxMonthlyUsd}</td><td>$${c.appStack.estMinMonthlyUsd}–$${c.appStack.estMaxMonthlyUsd}</td></tr>
+              <tr><td><strong>Detected Apps</strong></td><td>${esc(d.appStack.apps.map(a=>a.name).join(', ') || 'None')}</td><td>${esc(c.appStack.apps.map(a=>a.name).join(', ') || 'None')}</td></tr>
+              <tr><td><strong>Catalog Avg Price</strong></td><td>${d.catalog.avgPrice ? '$'+d.catalog.avgPrice : 'N/A'} (${d.catalog.outOfStockPct}% OOS)</td><td>${c.catalog.avgPrice ? '$'+c.catalog.avgPrice : 'N/A'} (${c.catalog.outOfStockPct}% OOS)</td></tr>
+              <tr><td><strong>External JS / TTFB</strong></td><td>${d.performance.externalScripts} JS · ${d.performance.ttfbMs} ms</td><td>${c.performance.externalScripts} JS · ${c.performance.ttfbMs} ms</td></tr>
+            </tbody>
+          </table>
+        `;
       } else {
-        conflictsEl.innerHTML = d.conflicts.map(c => `
-          <div class="alert high">
-            <h4>${esc(c.title)} (${c.apps.map(esc).join(' + ')}) ${c.estMonthlyWasteUsd ? `· Est. ~$${c.estMonthlyWasteUsd}/mo waste` : ''}</h4>
-            <p>${esc(c.recommendation)}</p>
-          </div>
-        `).join('');
+        compareCard.style.display = 'none';
       }
 
+      const conflictsEl = document.getElementById('conflicts');
+      conflictsEl.innerHTML = !d.conflicts.length
+        ? `<div class="alert ok"><h4>No Overlapping Paid App Conflicts Detected</h4><p>Good stack hygiene — no duplicate review, SMS, or heatmap scripts detected on the homepage.</p></div>`
+        : d.conflicts.map(x => `
+            <div class="alert high">
+              <h4>${esc(x.title)} (${x.apps.map(esc).join(' + ')}) ${x.estMonthlyWasteUsd ? `· Est. ~$${x.estMonthlyWasteUsd}/mo waste` : ''}</h4>
+              <p>${esc(x.recommendation)}</p>
+            </div>
+          `).join('');
+
       const leaksEl = document.getElementById('leaks');
-      if (!d.leaks.length) {
-        leaksEl.innerHTML = `<div class="alert ok"><h4>Zero Major Conversion Leaks Found</h4><p>Core retention, attribution pixels, and catalog availability look solid.</p></div>`;
-      } else {
-        leaksEl.innerHTML = d.leaks.map(l => `
-          <div class="alert ${l.severity === 'high' ? 'high' : ''}">
-            <h4>[${esc(l.severity.toUpperCase())}] ${esc(l.title)}</h4>
-            <p>${esc(l.impact)}</p>
-          </div>
-        `).join('');
-      }
+      leaksEl.innerHTML = !d.leaks.length
+        ? `<div class="alert ok"><h4>Zero Major Conversion Leaks Found</h4><p>Core retention, attribution pixels, and catalog availability look solid.</p></div>`
+        : d.leaks.map(l => `
+            <div class="alert ${l.severity === 'high' ? 'high' : ''}">
+              <h4>[${esc(l.severity.toUpperCase())}] ${esc(l.title)}</h4>
+              <p>${esc(l.impact)}</p>
+            </div>
+          `).join('');
 
       document.getElementById('appsCountBadge').textContent = `${d.appStack.count} detected`;
       document.getElementById('apps').innerHTML = d.appStack.apps.length
@@ -245,11 +338,30 @@
         <div><strong>Public Contact Emails:</strong> ${d.contacts.emails.length ? esc(d.contacts.emails.join(', ')) : 'None exposed on homepage'}</div>
         <div><strong>Social Profiles:</strong> ${socialsList || 'None detected'}</div>
       `;
+
+      document.getElementById('pitchBox').value = buildOutreachEmail(d, c);
+    }
+
+    function printReport() {
+      const agency = agencyInput.value.trim();
+      if (agency) {
+        const cur = document.getElementById('printHeader').innerHTML;
+        if (!cur.includes(agency)) {
+          document.getElementById('printHeader').innerHTML = cur.replace('Generated', `Prepared by <strong>${esc(agency)}</strong> · Generated`);
+        }
+      }
+      window.print();
+    }
+
+    function copyPitch() {
+      const box = document.getElementById('pitchBox');
+      navigator.clipboard.writeText(box.value);
+      statusEl.textContent = 'Outreach email copied to clipboard!';
     }
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (input.value.trim()) runAudit(input.value.trim());
+      if (storeInput.value.trim()) runAudit(storeInput.value.trim(), compInput.value.trim());
     });
   </script>
 </body>
