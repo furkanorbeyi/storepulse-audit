@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storepulse-audit.vercel.app/sitemap.xml
