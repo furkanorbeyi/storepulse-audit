@@ -41,13 +41,13 @@ export default function handler(req, res) {
     'est_max_app_spend_usd',
     'apps_count',
     'detected_apps',
-    'leaks_count',
-    'revenue_leaks',
+    'bottlenecks_count',
+    'performance_bottlenecks',
     'avg_price_usd',
     'out_of_stock_pct',
-    'email_preview_full_in_pro',
+    'external_scripts',
     'instagram',
-    'upgrade_url',
+    'benchmark_url',
   ].join(',');
 
   const lines = sample.map((r) =>
@@ -64,9 +64,9 @@ export default function handler(req, res) {
       (r.leaks || []).map((l) => l.title).join(' | '),
       r.avgPrice ?? '',
       r.oosPct,
-      r.emailPreview || 'Unlock in $29 Pack',
+      r.externalScripts ?? '',
       r.socials?.instagram || '',
-      'https://storepulse-audit.vercel.app/pricing',
+      `https://storepulse-audit.vercel.app/store/${r.domain}`,
     ]
       .map(csvEsc)
       .join(',')
