@@ -3,5 +3,17 @@
     "api/*.js": {
       "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
+    { "source": "/directory", "destination": "/api/pseo?type=directory" },
+    { "source": "/store/:slug", "destination": "/api/pseo?type=store&slug=:slug" },
+    { "source": "/leaks/:slug", "destination": "/api/pseo?type=leak&slug=:slug" },
+    { "source": "/apps/:slug", "destination": "/api/pseo?type=app&slug=:slug" },
+    { "source": "/vs/store-leads-alternative", "destination": "/api/pseo?type=vs" },
+    { "source": "/pricing", "destination": "/pricing.html" },
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/refund", "destination": "/refund.html" }
+  ]
 }
