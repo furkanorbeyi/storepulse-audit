@@ -200,6 +200,7 @@ export default function handler(req, res) {
         <div class="stat"><div class="stat-label">StorePulse Score</div><div class="stat-val" style="color:#34d399;">${store.score}/100 (${esc(store.grade)})</div></div>
         <div class="stat"><div class="stat-label">Est. App Spend</div><div class="stat-val">$${store.estMinUsd}–$${store.estMaxUsd}/mo</div></div>
         <div class="stat"><div class="stat-label">Installed Apps</div><div class="stat-val">${store.appsCount}</div></div>
+        <div class="stat"><div class="stat-label">Shopify Theme</div><div class="stat-val" style="font-size:1.05rem;">${esc(store.themeName || 'Custom / OS 2.0')}</div></div>
         <div class="stat"><div class="stat-label">Avg Product Price</div><div class="stat-val">${store.avgPrice ? '$' + store.avgPrice : 'N/A'}</div></div>
         <div class="stat"><div class="stat-label">Out-of-Stock Rate</div><div class="stat-val">${store.oosPct}%</div></div>
         <div class="stat"><div class="stat-label">External JS Files</div><div class="stat-val">${store.externalScripts || '—'}</div></div>
