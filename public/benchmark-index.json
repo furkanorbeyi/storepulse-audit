@@ -1,105 +1,174 @@
 {
-  "updatedAt": "2026-12-15T13:16:50.644Z",
-  "brandsTracked": 15,
+  "updatedAt": "2026-12-15T14:53:49.506Z",
+  "brandsTracked": 37,
+  "totalSeedPool": 114,
+  "segments": {
+    "missingEmailSms": 11,
+    "missingReviews": 16,
+    "highOutOfStock": 14,
+    "heavyScriptBloat": 9,
+    "overlappingApps": 5,
+    "highAppSpend": 22
+  },
   "topApps": [
     {
-      "name": "Google Analytics / GTM",
-      "count": 9,
-      "adoptionPct": 60
-    },
-    {
       "name": "Klaviyo",
-      "count": 6,
-      "adoptionPct": 40
+      "slug": "klaviyo",
+      "count": 20,
+      "adoptionPct": 54
     },
     {
-      "name": "Attentive SMS",
-      "count": 5,
-      "adoptionPct": 33
+      "name": "Google Analytics / GTM",
+      "slug": "google-analytics-gtm",
+      "count": 20,
+      "adoptionPct": 54
     },
     {
       "name": "Yotpo",
-      "count": 5,
-      "adoptionPct": 33
+      "slug": "yotpo",
+      "count": 14,
+      "adoptionPct": 38
     },
     {
-      "name": "Microsoft Clarity",
-      "count": 3,
-      "adoptionPct": 20
+      "name": "Attentive SMS",
+      "slug": "attentive-sms",
+      "count": 13,
+      "adoptionPct": 35
     },
     {
       "name": "Gorgias Helpdesk",
-      "count": 3,
-      "adoptionPct": 20
+      "slug": "gorgias-helpdesk",
+      "count": 11,
+      "adoptionPct": 30
     },
     {
-      "name": "Judge.me Reviews",
-      "count": 2,
-      "adoptionPct": 13
+      "name": "Microsoft Clarity",
+      "slug": "microsoft-clarity",
+      "count": 8,
+      "adoptionPct": 22
     },
     {
       "name": "Okendo Reviews",
+      "slug": "okendo-reviews",
+      "count": 6,
+      "adoptionPct": 16
+    },
+    {
+      "name": "Judge.me Reviews",
+      "slug": "judge-me-reviews",
+      "count": 3,
+      "adoptionPct": 8
+    },
+    {
+      "name": "TikTok Pixel",
+      "slug": "tiktok-pixel",
       "count": 2,
-      "adoptionPct": 13
+      "adoptionPct": 5
+    },
+    {
+      "name": "Shogun",
+      "slug": "shogun",
+      "count": 1,
+      "adoptionPct": 3
     },
     {
       "name": "ReCharge Subscriptions",
+      "slug": "recharge-subscriptions",
       "count": 1,
-      "adoptionPct": 7
+      "adoptionPct": 3
     },
     {
-      "name": "Smile.io Loyalty",
+      "name": "Stamped.io",
+      "slug": "stamped-io",
       "count": 1,
-      "adoptionPct": 7
+      "adoptionPct": 3
+    },
+    {
+      "name": "Meta Pixel",
+      "slug": "meta-pixel",
+      "count": 1,
+      "adoptionPct": 3
+    },
+    {
+      "name": "Mailchimp",
+      "slug": "mailchimp",
+      "count": 1,
+      "adoptionPct": 3
+    },
+    {
+      "name": "Skio Subscriptions",
+      "slug": "skio-subscriptions",
+      "count": 1,
+      "adoptionPct": 3
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "domain": "aloyoga.com",
+      "type": "price_shift",
+      "fromUsd": 7113.13,
+      "toUsd": 7281.38,
+      "detectedAt": "2026-12-15T14:53:30.097Z"
+    }
+  ],
   "leaderboard": [
     {
-      "domain": "brooklinen.com",
-      "url": "https://brooklinen.com",
+      "domain": "jeffreestarcosmetics.com",
+      "url": "https://jeffreestarcosmetics.com",
+      "title": "Jeffree Star Cosmetics",
       "isShopify": true,
       "score": 83,
       "grade": "B",
       "appsCount": 3,
-      "estMinUsd": 229,
-      "estMaxUsd": 799,
-      "avgPrice": 149.8,
-      "oosPct": 1,
-      "apps": [
-        "Attentive SMS",
-        "Yotpo",
-        "Google Analytics / GTM"
-      ],
-      "leaksCount": 2
-    },
-    {
-      "domain": "beardbrand.com",
-      "url": "https://beardbrand.com",
-      "isShopify": true,
-      "score": 83,
-      "grade": "B",
-      "appsCount": 2,
-      "estMinUsd": 60,
-      "estMaxUsd": 265,
-      "avgPrice": 42.38,
-      "oosPct": 8,
+      "estMinUsd": 184,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 53.36,
+      "sampledProducts": 221,
+      "oosPct": 11,
       "apps": [
         "Klaviyo",
-        "Judge.me Reviews"
+        "Yotpo",
+        "Gorgias Helpdesk"
       ],
-      "leaksCount": 2
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "yo***@email.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/jeffreestarcosmetics",
+        "tiktok": "https://www.tiktok.com/@jeffreestarcosmetics",
+        "facebook": "https://www.facebook.com/JeffreeStar",
+        "twitter": "https://x.com/jeffreestar",
+        "youtube": ""
+      },
+      "ttfbMs": 841,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-15 14:53:45"
     },
     {
       "domain": "puravidabracelets.com",
       "url": "https://puravidabracelets.com",
+      "title": "Pura Vida Bracelets®: Jewelry Made of Friendship Material",
       "isShopify": true,
       "score": 83,
       "grade": "B",
       "appsCount": 4,
       "estMinUsd": 60,
       "estMaxUsd": 265,
+      "estSavingsUsd": 0,
       "avgPrice": 12.44,
+      "sampledProducts": 250,
       "oosPct": 7,
       "apps": [
         "Klaviyo",
@@ -107,36 +176,1106 @@
         "Microsoft Clarity",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 2
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/puravida",
+        "tiktok": "https://www.tiktok.com/@puravida",
+        "facebook": "https://www.facebook.com/puravidabracelets",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCXn__ZGnbA8ZfOGKtYF6pGQ"
+      },
+      "ttfbMs": 1689,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-15 14:53:33"
+    },
+    {
+      "domain": "beardbrand.com",
+      "url": "https://beardbrand.com",
+      "title": "Beard Products – Beardbrand",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 2,
+      "estMinUsd": 60,
+      "estMaxUsd": 265,
+      "estSavingsUsd": 0,
+      "avgPrice": 42.38,
+      "sampledProducts": 65,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@beardbrand.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/beardbrand",
+        "tiktok": "https://www.tiktok.com/@beardbrand",
+        "facebook": "https://www.facebook.com/beardbrand",
+        "twitter": "https://www.twitter.com/beardbrand",
+        "youtube": ""
+      },
+      "ttfbMs": 1067,
+      "externalScripts": 19,
+      "updatedAt": "2026-12-15 14:53:45"
+    },
+    {
+      "domain": "untuckit.com",
+      "url": "https://untuckit.com",
+      "title": "UNTUCKit | Casual Shirts & More with the Perfect Fit",
+      "isShopify": true,
+      "score": 80,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 268,
+      "estMaxUsd": 1048,
+      "estSavingsUsd": 0,
+      "avgPrice": 96.39,
+      "sampledProducts": 250,
+      "oosPct": 1,
+      "apps": [
+        "Attentive SMS",
+        "Yotpo",
+        "Shogun",
+        "TikTok Pixel",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 1,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "qu***@untuckit.com",
+      "socials": {
+        "instagram": "http://instagram.com/UNTUCKit",
+        "tiktok": "https://www.tiktok.com/@untuckit",
+        "facebook": "https://www.facebook.com/UNTUCKit",
+        "twitter": "https://x.com/untuckit",
+        "youtube": ""
+      },
+      "ttfbMs": 2096,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-15 14:53:31"
+    },
+    {
+      "domain": "glossier.com",
+      "url": "https://glossier.com",
+      "title": "Glossier",
+      "isShopify": true,
+      "score": 80,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 184,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 37.32,
+      "sampledProducts": 118,
+      "oosPct": 1,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Gorgias Helpdesk"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/glossier",
+        "tiktok": "https://www.tiktok.com/@glossier",
+        "facebook": "https://www.facebook.com/glossier",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1588,
+      "externalScripts": 16,
+      "updatedAt": "2026-12-15 14:53:48"
+    },
+    {
+      "domain": "kyliecosmetics.com",
+      "url": "https://kyliecosmetics.com",
+      "title": "Kylie Cosmetics by Kylie Jenner | Kylie Jenner Fragrances | Kylie Skin",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 373,
+      "estMaxUsd": 1548,
+      "estSavingsUsd": 0,
+      "avgPrice": 53.58,
+      "sampledProducts": 224,
+      "oosPct": 7,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "ReCharge Subscriptions",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (40 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "na***@domain.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/kyliecosmetics",
+        "tiktok": "https://www.tiktok.com/@kyliecosmetics",
+        "facebook": "https://www.facebook.com/KylieCosmetics",
+        "twitter": "https://twitter.com/kyliecosmetics",
+        "youtube": ""
+      },
+      "ttfbMs": 731,
+      "externalScripts": 40,
+      "updatedAt": "2026-12-15 14:53:45"
+    },
+    {
+      "domain": "taylorstitch.com",
+      "url": "https://taylorstitch.com",
+      "title": "Classic Men’s Clothing | Taylor Stitch",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 207,
+      "estMaxUsd": 1058,
+      "estSavingsUsd": 23,
+      "avgPrice": 143.01,
+      "sampledProducts": 250,
+      "oosPct": 4,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Stamped.io",
+        "Gorgias Helpdesk",
+        "Meta Pixel"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 1,
+      "conflictsCount": 1,
+      "emailsCount": 2,
+      "emailPreview": "he***@taylorstitch.com",
+      "socials": {
+        "instagram": "https://instagram.com/taylorstitch",
+        "tiktok": "",
+        "facebook": "http://www.facebook.com/2008",
+        "twitter": "https://twitter.com/taylorstitch",
+        "youtube": ""
+      },
+      "ttfbMs": 1797,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-15 14:53:36"
+    },
+    {
+      "domain": "teddyfresh.com",
+      "url": "https://teddyfresh.com",
+      "title": "Teddy Fresh",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "estSavingsUsd": 0,
+      "avgPrice": 53.47,
+      "sampledProducts": 32,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@teddyfresh.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/teddyfresh",
+        "tiktok": "https://www.tiktok.com/@teddyfresh",
+        "facebook": "https://www.facebook.com/TeddyFreshOfficial",
+        "twitter": "https://twitter.com/teddyfresh",
+        "youtube": ""
+      },
+      "ttfbMs": 1209,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-15 14:53:38"
     },
     {
       "domain": "allbirds.com",
       "url": "https://allbirds.com",
+      "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
       "isShopify": true,
       "score": 77,
       "grade": "B",
       "appsCount": 3,
       "estMinUsd": 150,
       "estMaxUsd": 500,
+      "estSavingsUsd": 0,
       "avgPrice": 83.66,
+      "sampledProducts": 250,
       "oosPct": 0,
       "apps": [
         "Attentive SMS",
         "Microsoft Clarity",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 3
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@allbirds.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/allbirds",
+        "tiktok": "https://www.tiktok.com/@weareallbirds",
+        "facebook": "https://www.facebook.com/weareallbirds",
+        "twitter": "https://twitter.com/allbirds",
+        "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw"
+      },
+      "ttfbMs": 1378,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-15 14:53:27"
+    },
+    {
+      "domain": "nvgtn.com",
+      "url": "https://nvgtn.com",
+      "title": "NVGTN – Opening Soon",
+      "isShopify": true,
+      "score": 74,
+      "grade": "B",
+      "appsCount": 1,
+      "estMinUsd": 20,
+      "estMaxUsd": 100,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Mailchimp"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "http://instagram.com/nvgtn",
+        "tiktok": "https://www.tiktok.com/@nvgtn",
+        "facebook": "",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/NVGTN"
+      },
+      "ttfbMs": 1286,
+      "externalScripts": 12,
+      "updatedAt": "2026-12-15 14:53:42"
+    },
+    {
+      "domain": "summerfridays.com",
+      "url": "https://summerfridays.com",
+      "title": "Summer Fridays | Skincare + Hybrid Makeup",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 573,
+      "estMaxUsd": 1648,
+      "estSavingsUsd": 0,
+      "avgPrice": 37.15,
+      "sampledProducts": 159,
+      "oosPct": 20,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Skio Subscriptions",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/summerfridays",
+        "tiktok": "https://www.tiktok.com/@summerfridays",
+        "facebook": "http://facebook.com/summerfridaysbeauty",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCBMtBT-QHons-bry2QihNKw"
+      },
+      "ttfbMs": 1547,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-15 14:53:48"
+    },
+    {
+      "domain": "rarebeauty.com",
+      "url": "https://rarebeauty.com",
+      "title": "Rare Beauty by Selena Gomez | Vegan & Cruelty Free Makeup",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 334,
+      "estMaxUsd": 1409,
+      "estSavingsUsd": 0,
+      "avgPrice": 33.66,
+      "sampledProducts": 144,
+      "oosPct": 17,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/rarebeauty",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/Rare-Beauty-102403614660064",
+        "twitter": "https://twitter.com/rarebeauty",
+        "youtube": "https://www.youtube.com/channel/UCvOtsjwO04Seaep0J2clYEw"
+      },
+      "ttfbMs": 1193,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-15 14:53:48"
+    },
+    {
+      "domain": "buffbunny.com",
+      "url": "https://buffbunny.com",
+      "title": "Shop Women's Athletic Wear for Every Body Type | Buffbunny",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 334,
+      "estMaxUsd": 1409,
+      "estSavingsUsd": 0,
+      "avgPrice": 3015.19,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Gorgias Helpdesk"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (47 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/buffbunny_collection",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/buffbunnycollection",
+        "twitter": "https://twitter.com/buffbunny_co",
+        "youtube": ""
+      },
+      "ttfbMs": 2845,
+      "externalScripts": 47,
+      "updatedAt": "2026-12-15 14:53:44"
+    },
+    {
+      "domain": "tecovas.com",
+      "url": "https://tecovas.com",
+      "title": "Tecovas Cowboy Boots, Work Boots & Western Wear for Men, Women & Kids | Tecovas",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 2,
+      "estMinUsd": 150,
+      "estMaxUsd": 500,
+      "estSavingsUsd": 0,
+      "avgPrice": 207.64,
+      "sampledProducts": 250,
+      "oosPct": 13,
+      "apps": [
+        "Attentive SMS",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/tecovas",
+        "tiktok": "https://www.tiktok.com/@tecovas",
+        "facebook": "https://www.facebook.com/tecovas",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@Tecovas"
+      },
+      "ttfbMs": 1972,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-15 14:53:34"
+    },
+    {
+      "domain": "ripndipclothing.com",
+      "url": "https://ripndipclothing.com",
+      "title": "Ripndip Official - Apparel, Accessories, Skate & Lord Nermal",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 44.87,
+      "sampledProducts": 250,
+      "oosPct": 6,
+      "apps": [
+        "Klaviyo",
+        "Google Analytics / GTM",
+        "Pinterest Tag"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "in***@ripndipclothing.com",
+      "socials": {
+        "instagram": "https://instagram.com/ripndip",
+        "tiktok": "https://www.tiktok.com/@ripndip",
+        "facebook": "",
+        "twitter": "https://twitter.com/RIPNDIP",
+        "youtube": ""
+      },
+      "ttfbMs": 2992,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-15 14:53:40"
+    },
+    {
+      "domain": "princesspolly.com",
+      "url": "https://princesspolly.com",
+      "title": "Shop Women's Clothing & Fashion Online | Princess Polly",
+      "isShopify": true,
+      "score": 68,
+      "grade": "C",
+      "appsCount": 7,
+      "estMinUsd": 199,
+      "estMaxUsd": 924,
+      "estSavingsUsd": 79,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "TikTok Pixel",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 1,
+      "conflictsCount": 1,
+      "emailsCount": 1,
+      "emailPreview": "te***@test.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/princesspolly",
+        "tiktok": "https://www.tiktok.com/@princesspolly",
+        "facebook": "https://www.facebook.com/tr",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2765,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-15 14:53:40"
+    },
+    {
+      "domain": "fentybeauty.com",
+      "url": "https://fentybeauty.com",
+      "title": "Fenty Beauty by Rihanna | Beauty for All",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 255,
+      "estMaxUsd": 1110,
+      "estSavingsUsd": 0,
+      "avgPrice": 39.6,
+      "sampledProducts": 250,
+      "oosPct": 18,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (18% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "cu***@fentybeauty.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/fentybeauty",
+        "tiktok": "https://www.tiktok.com/@fentybeauty",
+        "facebook": "https://www.facebook.com/fentybeauty",
+        "twitter": "https://twitter.com/fentybeauty",
+        "youtube": "https://www.youtube.com/c/fentybeauty"
+      },
+      "ttfbMs": 1622,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-15 14:53:48"
+    },
+    {
+      "domain": "morphe.com",
+      "url": "https://morphe.com",
+      "title": "Morphe | Eyeshadow Palettes, Lipsticks, Makeup Brushes & More – Morphe US",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "estSavingsUsd": 0,
+      "avgPrice": 28.48,
+      "sampledProducts": 157,
+      "oosPct": 16,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (16% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/morphebrushes",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/MorpheBrushesCosmetics",
+        "twitter": "https://twitter.com/morphebrushes",
+        "youtube": "https://www.youtube.com/channel/UC2xzcSVv3Tculr8Znpzc5Rg"
+      },
+      "ttfbMs": 1625,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-15 14:53:46"
+    },
+    {
+      "domain": "rhodeskin.com",
+      "url": "https://rhodeskin.com",
+      "title": "rhode skin by hailey rhode bieber",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 64,
+      "estMaxUsd": 549,
+      "estSavingsUsd": 0,
+      "avgPrice": 33.22,
+      "sampledProducts": 145,
+      "oosPct": 41,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (41% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/rhode",
+        "tiktok": "https://www.tiktok.com/@rhode",
+        "facebook": "",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@rhode"
+      },
+      "ttfbMs": 2206,
+      "externalScripts": 26,
+      "updatedAt": "2026-12-15 14:53:49"
+    },
+    {
+      "domain": "aloyoga.com",
+      "url": "https://aloyoga.com",
+      "title": "ALO | Yoga leggings, clothes, and accessories for studio to street",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 150,
+      "estMaxUsd": 500,
+      "estSavingsUsd": 0,
+      "avgPrice": 7281.38,
+      "sampledProducts": 249,
+      "oosPct": 100,
+      "apps": [
+        "Attentive SMS",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "su***@aloyoga.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/aloyoga",
+        "tiktok": "https://www.tiktok.com/@alo",
+        "facebook": "https://www.facebook.com/aloclothing",
+        "twitter": "https://x.com/aloyoga",
+        "youtube": "https://www.youtube.com/channel/UCJEi1foUiGObzzQM3QA2H5A"
+      },
+      "ttfbMs": 1203,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-15 14:53:30"
+    },
+    {
+      "domain": "vuoriclothing.com",
+      "url": "https://vuoriclothing.com",
+      "title": "Athletic Clothing & Activewear Apparel for Performance – Vuori",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 79,
+      "estMaxUsd": 299,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Yotpo",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (45 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@vuori.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/vuoriclothing",
+        "tiktok": "https://www.tiktok.com/@vuoriclothing",
+        "facebook": "https://www.facebook.com/vuoriclothing",
+        "twitter": "https://x.com/vuoriclothing",
+        "youtube": "https://www.youtube.com/@Vuoriclothing"
+      },
+      "ttfbMs": 1073,
+      "externalScripts": 45,
+      "updatedAt": "2026-12-15 14:53:32"
+    },
+    {
+      "domain": "chubbiesshorts.com",
+      "url": "https://chubbiesshorts.com",
+      "title": "Chubbies Shorts - Proper Length Men's Shorts & So Much More",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 51.78,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/chubbies",
+        "tiktok": "https://tiktok.com/@chubbiesshorts",
+        "facebook": "https://facebook.com/chubbies",
+        "twitter": "https://twitter.com/chubbiesshorts",
+        "youtube": ""
+      },
+      "ttfbMs": 1764,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-15 14:53:28"
+    },
+    {
+      "domain": "skims.com",
+      "url": "https://skims.com",
+      "title": "SKIMS | Solutions For Every Body",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@skims.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/skims",
+        "tiktok": "https://www.tiktok.com/@skims",
+        "facebook": "https://www.facebook.com/skimsbody",
+        "twitter": "https://x.com/skims",
+        "youtube": "https://www.youtube.com/c/skims"
+      },
+      "ttfbMs": 1286,
+      "externalScripts": 6,
+      "updatedAt": "2026-12-15 14:53:33"
+    },
+    {
+      "domain": "buckmason.com",
+      "url": "https://buckmason.com",
+      "title": "Buck Mason® Official Site",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@buckmason.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/buckmason",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/buckmasonusa",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1505,
+      "externalScripts": 7,
+      "updatedAt": "2026-12-15 14:53:35"
     },
     {
       "domain": "tentree.com",
       "url": "https://tentree.com",
+      "title": "Tentree | Sustainable Clothing—Every Item Plants 10 Trees",
       "isShopify": true,
-      "score": 71,
-      "grade": "B",
+      "score": 65,
+      "grade": "C",
       "appsCount": 5,
       "estMinUsd": 293,
       "estMaxUsd": 1348,
+      "estSavingsUsd": 19,
       "avgPrice": 82.82,
+      "sampledProducts": 250,
       "oosPct": 4,
       "apps": [
         "Klaviyo",
@@ -145,149 +1284,615 @@
         "Okendo Reviews",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 2
-    },
-    {
-      "domain": "deathwishcoffee.com",
-      "url": "https://deathwishcoffee.com",
-      "isShopify": true,
-      "score": 71,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 253,
-      "estMaxUsd": 1308,
-      "avgPrice": 26.39,
-      "oosPct": 2,
-      "apps": [
-        "Klaviyo",
-        "ReCharge Subscriptions",
-        "Gorgias Helpdesk",
-        "Smile.io Loyalty",
-        "Google Analytics / GTM"
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
       ],
-      "leaksCount": 3
-    },
-    {
-      "domain": "chubbiesshorts.com",
-      "url": "https://chubbiesshorts.com",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 0,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "avgPrice": 51.78,
-      "oosPct": 0,
-      "apps": [],
-      "leaksCount": 4
-    },
-    {
-      "domain": "rothys.com",
-      "url": "https://rothys.com",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 1,
-      "estMinUsd": 79,
-      "estMaxUsd": 299,
-      "avgPrice": 140.32,
-      "oosPct": 2,
-      "apps": [
-        "Yotpo"
-      ],
-      "leaksCount": 4
-    },
-    {
-      "domain": "aloyoga.com",
-      "url": "https://aloyoga.com",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 2,
-      "estMinUsd": 150,
-      "estMaxUsd": 500,
-      "avgPrice": 7113.13,
-      "oosPct": 100,
-      "apps": [
-        "Attentive SMS",
-        "Google Analytics / GTM"
-      ],
-      "leaksCount": 4
+      "leaksCount": 2,
+      "conflictsCount": 1,
+      "emailsCount": 1,
+      "emailPreview": "su***@tentree.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1805,
+      "externalScripts": 18,
+      "updatedAt": "2026-12-15 14:53:27"
     },
     {
       "domain": "gymshark.com",
       "url": "https://gymshark.com",
+      "title": "https://gymshark.com",
       "isShopify": true,
       "score": 64,
       "grade": "C",
       "appsCount": 0,
       "estMinUsd": 0,
       "estMaxUsd": 0,
+      "estSavingsUsd": 0,
       "avgPrice": 48.91,
+      "sampledProducts": 250,
       "oosPct": 10,
       "apps": [],
-      "leaksCount": 5
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1202,
+      "externalScripts": 8,
+      "updatedAt": "2026-12-15 14:53:27"
+    },
+    {
+      "domain": "alphaleteathletics.com",
+      "url": "https://alphaleteathletics.com",
+      "title": "https://alphaleteathletics.com",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 51.42,
+      "sampledProducts": 250,
+      "oosPct": 2,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 613,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-15 14:53:41"
     },
     {
       "domain": "mvmt.com",
       "url": "https://mvmt.com",
+      "title": "MVMT Watches, Eyewear & Accessories | 95K+ 5-Star Reviews",
       "isShopify": true,
       "score": 63,
       "grade": "C",
       "appsCount": 2,
       "estMinUsd": 79,
       "estMaxUsd": 299,
+      "estSavingsUsd": 0,
       "avgPrice": 112.33,
+      "sampledProducts": 250,
       "oosPct": 100,
       "apps": [
         "Yotpo",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 4
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/mvmt",
+        "tiktok": "https://www.tiktok.com/@mvmt",
+        "facebook": "https://www.facebook.com/mvmt",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 852,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-15 14:53:32"
+    },
+    {
+      "domain": "cutsclothing.com",
+      "url": "https://cutsclothing.com",
+      "title": "Cuts Clothing | For the Sport of Business®",
+      "isShopify": true,
+      "score": 63,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 19,
+      "estMaxUsd": 299,
+      "estSavingsUsd": 0,
+      "avgPrice": 80.91,
+      "sampledProducts": 250,
+      "oosPct": 99,
+      "apps": [
+        "Okendo Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (99% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "in***@cutsclothing.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/cuts",
+        "tiktok": "https://www.tiktok.com/@cuts",
+        "facebook": "https://www.facebook.com/ShopCutsClothing",
+        "twitter": "https://x.com/cutsclothing",
+        "youtube": ""
+      },
+      "ttfbMs": 1626,
+      "externalScripts": 3,
+      "updatedAt": "2026-12-15 14:53:36"
+    },
+    {
+      "domain": "youngla.com",
+      "url": "https://youngla.com",
+      "title": "Lifestyle Clothing Brand: Youngla.com",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 160,
+      "estMaxUsd": 620,
+      "estSavingsUsd": 0,
+      "avgPrice": 50.35,
+      "sampledProducts": 250,
+      "oosPct": 21,
+      "apps": [
+        "Attentive SMS",
+        "Loox Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (21% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (39 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/younglaapparel",
+        "tiktok": "https://www.tiktok.com/@youngla",
+        "facebook": "https://www.facebook.com/younglaapparel",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2142,
+      "externalScripts": 39,
+      "updatedAt": "2026-12-15 14:53:36"
     },
     {
       "domain": "kith.com",
       "url": "https://kith.com",
+      "title": "Kith\n – Homepage",
       "isShopify": true,
       "score": 61,
       "grade": "C",
       "appsCount": 2,
       "estMinUsd": 105,
       "estMaxUsd": 610,
+      "estSavingsUsd": 0,
       "avgPrice": 487.94,
-      "oosPct": 24,
+      "sampledProducts": 250,
+      "oosPct": 28,
       "apps": [
         "Klaviyo",
         "Gorgias Helpdesk"
       ],
-      "leaksCount": 5
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (78 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/kith",
+        "tiktok": "https://www.tiktok.com/@kith",
+        "facebook": "https://www.facebook.com/Kithnyc",
+        "twitter": "https://x.com/kith",
+        "youtube": "https://www.youtube.com/@KithMedia"
+      },
+      "ttfbMs": 1517,
+      "externalScripts": 78,
+      "updatedAt": "2026-12-15 14:53:31"
     },
     {
-      "domain": "huel.com",
-      "url": "https://huel.com",
+      "domain": "rothys.com",
+      "url": "https://rothys.com",
+      "title": "Rothy's | Washable Shoes & Bags For Women, Men & Kids",
       "isShopify": true,
       "score": 61,
       "grade": "C",
       "appsCount": 1,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "avgPrice": null,
-      "oosPct": 0,
+      "estMinUsd": 79,
+      "estMaxUsd": 299,
+      "estSavingsUsd": 0,
+      "avgPrice": 140.32,
+      "sampledProducts": 250,
+      "oosPct": 3,
       "apps": [
+        "Yotpo"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (51 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "re***@giftnote.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/rothys",
+        "tiktok": "https://www.tiktok.com/@rothys",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1823,
+      "externalScripts": 51,
+      "updatedAt": "2026-12-15 14:53:28"
+    },
+    {
+      "domain": "loungeunderwear.com",
+      "url": "https://loungeunderwear.com",
+      "title": "Lounge | Underwear & Clothing | Official Store",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 48.99,
+      "sampledProducts": 250,
+      "oosPct": 31,
+      "apps": [
+        "Klaviyo",
+        "Microsoft Clarity"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (31% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/lounge_",
+        "tiktok": "https://www.tiktok.com/@lounge",
+        "facebook": "https://www.facebook.com/loungeunderwear",
+        "twitter": "https://x.com/loungeunderwear",
+        "youtube": "https://www.youtube.com/@behind-lounge"
+      },
+      "ttfbMs": 2621,
+      "externalScripts": 13,
+      "updatedAt": "2026-12-15 14:53:39"
+    },
+    {
+      "domain": "trueclassictees.com",
+      "url": "https://trueclassictees.com",
+      "title": "Best High Quality, Soft, Slim Fitted T-Shirts for Men - True Classic",
+      "isShopify": true,
+      "score": 59,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 314,
+      "estMaxUsd": 1399,
+      "estSavingsUsd": 100,
+      "avgPrice": 93.19,
+      "sampledProducts": 250,
+      "oosPct": 1,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Postscript SMS",
+        "Okendo Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (83 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 1,
+      "emailsCount": 2,
+      "emailPreview": "su***@trueclassic.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/trueclassic",
+        "tiktok": "https://www.tiktok.com/@trueclassic",
+        "facebook": "https://www.facebook.com/trueclassictees",
+        "twitter": "https://twitter.com/trueclassictees",
+        "youtube": "https://www.youtube.com/channel/UC4-Wb1Zm3oaZsNgZ5PJHW5w"
+      },
+      "ttfbMs": 3257,
+      "externalScripts": 83,
+      "updatedAt": "2026-12-15 14:53:44"
+    },
+    {
+      "domain": "ohpolly.com",
+      "url": "https://ohpolly.com",
+      "title": "Oh Polly Official Site │ Elevate Every Occasion\n– Oh Polly UK",
+      "isShopify": true,
+      "score": 57,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 233,
+      "estMaxUsd": 948,
+      "estSavingsUsd": 0,
+      "avgPrice": 86.27,
+      "sampledProducts": 249,
+      "oosPct": 16,
+      "apps": [
+        "Okendo Reviews",
+        "Zendesk",
+        "LoyaltyLion",
+        "Microsoft Clarity",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 5
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (16% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (91 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/ohpolly",
+        "tiktok": "https://www.tiktok.com/@ohpolly",
+        "facebook": "",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCQwf9pTxhiZdGF6m2Ugcsag"
+      },
+      "ttfbMs": 1483,
+      "externalScripts": 91,
+      "updatedAt": "2026-12-15 14:53:39"
+    },
+    {
+      "domain": "fashionnova.com",
+      "url": "https://fashionnova.com",
+      "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
+      "isShopify": true,
+      "score": 57,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 31.01,
+      "sampledProducts": 250,
+      "oosPct": 94,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (94% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/fashionnova",
+        "tiktok": "https://www.tiktok.com/@fashionnova",
+        "facebook": "https://www.facebook.com/Fashionnova",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1614,
+      "externalScripts": 1,
+      "updatedAt": "2026-12-15 14:53:30"
     },
     {
       "domain": "colourpop.com",
       "url": "https://colourpop.com",
+      "title": "ColourPop® Cosmetics",
       "isShopify": true,
       "score": 55,
       "grade": "C",
       "appsCount": 7,
       "estMinUsd": 353,
       "estMaxUsd": 1708,
+      "estSavingsUsd": 19,
       "avgPrice": 22.88,
+      "sampledProducts": 250,
       "oosPct": 15,
       "apps": [
         "Klaviyo",
@@ -298,21 +1903,38 @@
         "Microsoft Clarity",
         "Google Analytics / GTM"
       ],
-      "leaksCount": 4
-    },
-    {
-      "domain": "ridge.com",
-      "url": "https://ridge.com",
-      "isShopify": true,
-      "score": 54,
-      "grade": "D",
-      "appsCount": 0,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "avgPrice": 121.43,
-      "oosPct": 72,
-      "apps": [],
-      "leaksCount": 6
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (15% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (54 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/colourpopcosmetics",
+        "tiktok": "https://www.tiktok.com/@colourpopco",
+        "facebook": "",
+        "twitter": "https://x.com/colourpopco",
+        "youtube": ""
+      },
+      "ttfbMs": 665,
+      "externalScripts": 54,
+      "updatedAt": "2026-12-15 14:53:45"
     }
   ]
 }
