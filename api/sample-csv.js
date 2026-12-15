@@ -29,8 +29,9 @@ export default function handler(req, res) {
     rows = rows.filter((r) => (r.estMaxUsd || 0) >= 300);
   }
 
-  // Free sample capped at 10 rows with masked email preview (full CSV unlocked in $29 Lead Pack)
-  const sample = rows.slice(0, 10);
+  // Free sample capped at 10 rows; unlocked Pro checkout delivers the entire live index
+  const isPro = String(req.query.unlocked || '') === 'pro';
+  const sample = isPro ? rows : rows.slice(0, 10);
   const header = [
     'domain',
     'title',
@@ -73,7 +74,7 @@ export default function handler(req, res) {
 
   const csv = [header, ...lines].join('\n');
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="storepulse-sample-${segment}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="storepulse-${isPro ? 'full-pro' : 'sample'}-${segment}.csv"`);
   res.setHeader('Cache-Control', 'public, s-maxage=1800');
   res.status(200).send(csv);
 }
