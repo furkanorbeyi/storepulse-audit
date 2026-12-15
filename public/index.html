@@ -156,6 +156,20 @@
       </div>
     </div>
 
+    <section class="card section" id="benchmarkSection" style="margin-top:26px;display:none;">
+      <h2>📊 Live DTC Shopify Benchmark Index <span id="benchUpdated" class="sub"></span></h2>
+      <p class="sub" style="margin:0 0 14px;">Auto-updated daily by our tracking engine across top DTC Shopify brands. Click any brand to run a live audit.</p>
+      <div id="benchChanges" style="margin-bottom:14px;"></div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Brand</th><th>Score</th><th>Est. App Spend</th><th>Avg Price</th><th>OOS %</th><th>Detected Stack</th><th></th></tr>
+          </thead>
+          <tbody id="benchRows"></tbody>
+        </table>
+      </div>
+    </section>
+
     <section class="pro-banner" id="agency-pro">
       <div>
         <h3>Need to Audit 500–5,000 Shopify Prospects Automatically?</h3>
@@ -363,6 +377,39 @@ ${agency}`;
       e.preventDefault();
       if (storeInput.value.trim()) runAudit(storeInput.value.trim(), compInput.value.trim());
     });
+
+    // Load daily auto-updated Live DTC Benchmark Index (Data Moat)
+    (async function loadBenchmarkIndex() {
+      try {
+        const res = await fetch('/benchmark-index.json');
+        if (!res.ok) return;
+        const idx = await res.json();
+        if (!idx?.leaderboard?.length) return;
+        document.getElementById('benchmarkSection').style.display = 'block';
+        document.getElementById('benchUpdated').textContent = `Updated ${new Date(idx.updatedAt).toLocaleDateString()} · ${idx.brandsTracked} brands`;
+
+        if (idx.recentChanges && idx.recentChanges.length) {
+          document.getElementById('benchChanges').innerHTML = idx.recentChanges.slice(0, 4).map(ch => `
+            <div class="alert" style="margin-bottom:8px;">
+              <h4>🔔 Change Radar: ${esc(ch.domain)} (${esc(ch.type)})</h4>
+              <p>${ch.addedApps?.length ? 'Added: ' + esc(ch.addedApps.join(', ')) + ' ' : ''}${ch.removedApps?.length ? 'Removed: ' + esc(ch.removedApps.join(', ')) : ''}${ch.fromUsd ? `Avg price moved $${ch.fromUsd} → $${ch.toUsd}` : ''}</p>
+            </div>
+          `).join('');
+        }
+
+        document.getElementById('benchRows').innerHTML = idx.leaderboard.map(b => `
+          <tr>
+            <td><strong>${esc(b.domain)}</strong></td>
+            <td class="grade-${esc(b.grade)}"><strong>${b.score}/100 (${esc(b.grade)})</strong></td>
+            <td>$${b.estMinUsd}–$${b.estMaxUsd}/mo</td>
+            <td>${b.avgPrice ? '$' + b.avgPrice : '-'}</td>
+            <td>${b.oosPct}%</td>
+            <td style="font-size:0.82rem;color:var(--muted);">${esc((b.apps || []).slice(0, 4).join(', ') || 'Minimal/Custom')}</td>
+            <td><button class="btn" style="padding:4px 10px;font-size:0.78rem;" onclick="runDemo('${esc(b.domain)}','')">Audit</button></td>
+          </tr>
+        `).join('');
+      } catch {}
+    })();
   </script>
 </body>
 </html>
