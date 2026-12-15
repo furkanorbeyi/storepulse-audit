@@ -276,7 +276,10 @@ export default function handler(req, res) {
           <h3 style="margin:0 0 6px;">Export All ${matched.length} Stores + Full Unmasked Emails (CSV)</h3>
           <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Instant download for Shopify CRO, email, and paid media agencies. One-time $29 or $29/mo unlimited.</p>
         </div>
-        <a class="btn btn-primary" href="/pricing">Unlock CSV Export ($29)</a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="/pricing">Unlock Full CSV ($29)</a>
+          <a class="btn btn-secondary" href="/api/sample-csv?segment=${encodeURIComponent(slug)}">Download 10-Row Free Sample CSV</a>
+        </div>
       </div>
       <div class="card">${renderTable(matched)}</div>
     `;
