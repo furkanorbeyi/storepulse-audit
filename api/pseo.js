@@ -26,33 +26,33 @@ function slugify(s) {
 
 const LEAK_SEGMENTS = {
   'missing-email-marketing': {
-    title: 'Shopify Stores Missing Klaviyo & Email/SMS Marketing',
-    desc: 'Live list of active Shopify DTC brands with no detected Klaviyo, Omnisend, or SMS retention platform — ideal leads for email & retention agencies.',
+    title: 'Shopify Stores Without Lifecycle Email/SMS Automation',
+    desc: 'Benchmark of active Shopify DTC storefronts with no detected Klaviyo, Omnisend, or SMS retention script — highlighting retention architecture gaps.',
     filter: (r) => (r.leaks || []).some((l) => /Email \/ SMS/i.test(l.title)),
   },
   'missing-reviews': {
-    title: 'Shopify Stores Without a Dedicated Review App',
-    desc: 'Live list of Shopify stores missing Judge.me, Loox, Yotpo, or Okendo — high-converting leads for CRO & Shopify development agencies.',
+    title: 'Shopify Stores Without Product Review / UGC Widgets',
+    desc: 'Benchmark of Shopify storefronts running without Judge.me, Loox, Yotpo, or Okendo social-proof widgets on storefront templates.',
     filter: (r) => (r.leaks || []).some((l) => /Review App/i.test(l.title)),
   },
   'high-out-of-stock': {
-    title: 'Shopify Stores with High Out-of-Stock Rates (15%+)',
-    desc: 'Shopify brands losing paid ad spend on sold-out SKUs — prime prospects for merchandising, inventory, and back-in-stock agencies.',
+    title: 'Shopify Stores with High Out-of-Stock Catalog Ratios (15%+)',
+    desc: 'Catalog inventory benchmark tracking Shopify brands with 15%+ sold-out SKUs across sampled product feeds.',
     filter: (r) => (r.oosPct || 0) >= 15,
   },
   'overlapping-apps': {
-    title: 'Shopify Stores Wasting Budget on Overlapping Apps',
-    desc: 'Shopify stores running duplicate review, chat, heatmap, or email scripts — easy speed & cost-reduction pitch for Shopify consultants.',
+    title: 'Shopify Stores Running Overlapping Third-Party App Scripts',
+    desc: 'Performance benchmark of Shopify storefronts loading duplicate review, chat, heatmap, or analytics bundles.',
     filter: (r) => (r.conflictsCount || 0) > 0,
   },
   'heavy-script-bloat': {
-    title: 'Slow Shopify Stores with Heavy Script Bloat (35+ JS Files)',
-    desc: 'Shopify storefronts loading 35+ external JavaScript files — high-intent leads for Core Web Vitals & speed optimization agencies.',
+    title: 'Shopify Storefronts with Heavy External Script Bloat (35+ JS Files)',
+    desc: 'Core Web Vitals & frontend performance benchmark of Shopify storefronts loading 35+ external JavaScript files.',
     filter: (r) => (r.externalScripts || 0) >= 35,
   },
   'high-app-spend': {
-    title: 'High-Spend Shopify DTC Brands ($300+/mo App Stack)',
-    desc: 'Funded and scaling Shopify brands spending $300+ per month on apps — verified B2B buyer accounts with active software budgets.',
+    title: 'Enterprise Shopify DTC Tech Stacks ($300+/mo Est. App Spend)',
+    desc: 'Software stack benchmark of scaling Shopify DTC brands investing an estimated $300+/month in storefront SaaS tools.',
     filter: (r) => (r.estMaxUsd || 0) >= 300,
   },
 };
@@ -222,20 +222,19 @@ export default function handler(req, res) {
       </div>
 
       <div class="card">
-        <h2 style="margin-top:0;">Verified Contact & Social Signals</h2>
-        <p style="margin:6px 0;"><strong>Public Email:</strong> ${store.emailPreview ? `<code>${esc(store.emailPreview)}</code> <span class="badge badge-warn">Full email in CSV Lead Pack</span>` : '<span style="color:#9ca3af;">Available on live deep scan</span>'}</p>
-        <p style="margin:6px 0;"><strong>Social Channels:</strong>
-          ${Object.entries(store.socials || {}).filter(([, v]) => v).map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" class="badge">${esc(k)}</a>`).join('') || '<span style="color:#9ca3af;">None indexed</span>'}
+        <h2 style="margin-top:0;">Public Storefront Social Channels</h2>
+        <p style="margin:6px 0;"><strong>Social Links Detected:</strong>
+          ${Object.entries(store.socials || {}).filter(([, v]) => v).map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" class="badge">${esc(k)}</a>`).join('') || '<span style="color:#9ca3af;">None detected on homepage</span>'}
         </p>
       </div>
 
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Want a CSV of ${index.brandsTracked}+ Shopify Stores Like ${esc(store.domain)}?</h3>
-          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Skip Store Leads' $250/mo paywall. Export verified apps, spend estimates, revenue leaks & contacts for $29.</p>
+          <h3 style="margin:0 0 6px;">Need the Full ${index.brandsTracked}+ Storefront Tech-Stack Benchmark CSV?</h3>
+          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Compare installed Shopify apps, estimated software stack costs, and performance bottlenecks across ${index.brandsTracked}+ DTC brands for $29.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="/pricing">Get CSV Lead Pack ($29)</a>
+          <a class="btn btn-primary" href="/pricing">Get Benchmark CSV ($29)</a>
           <a class="btn btn-secondary" href="/?domain=${encodeURIComponent(store.domain)}">Re-Run Live Audit</a>
         </div>
       </div>
@@ -262,22 +261,22 @@ export default function handler(req, res) {
     return;
   }
 
-  // 2. Leak Segment pSEO Page: /leaks/:slug
+  // 2. Performance Segment pSEO Page: /leaks/:slug
   if (type === 'leak' && LEAK_SEGMENTS[slug]) {
     const seg = LEAK_SEGMENTS[slug];
     const matched = rows.filter(seg.filter);
-    const title = `${seg.title} (${matched.length} Live Leads) | StorePulse`;
+    const title = `${seg.title} (${matched.length} Audited Stores) | StorePulse`;
     const body = `
-      <div style="font-size:0.85rem;color:#9ca3af;margin-bottom:8px;"><a href="/directory">Shopify Directory</a> / Agency Lead Lists</div>
+      <div style="font-size:0.85rem;color:#9ca3af;margin-bottom:8px;"><a href="/directory">Shopify Directory</a> / Performance Benchmarks</div>
       <h1 style="margin:0 0 8px;">${esc(seg.title)}</h1>
       <p style="color:#9ca3af;margin-top:0;">${esc(seg.desc)}</p>
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Export All ${matched.length} Stores + Full Unmasked Emails (CSV)</h3>
-          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Instant download for Shopify CRO, email, and paid media agencies. One-time $29 or $29/mo unlimited.</p>
+          <h3 style="margin:0 0 6px;">Export All ${matched.length} Storefront Tech-Stack Benchmarks (CSV)</h3>
+          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Instant technical benchmark dataset with installed apps, monthly software spend estimates, and catalog metrics ($29).</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="/pricing">Unlock Full CSV ($29)</a>
+          <a class="btn btn-primary" href="/pricing">Unlock Full Benchmark CSV ($29)</a>
           <a class="btn btn-secondary" href="/api/sample-csv?segment=${encodeURIComponent(slug)}">Download 10-Row Free Sample CSV</a>
         </div>
       </div>
@@ -291,18 +290,18 @@ export default function handler(req, res) {
   if (type === 'app' && slug) {
     const matched = rows.filter((r) => (r.apps || []).some((a) => slugify(a) === slug));
     const displayName = matched[0]?.apps?.find((a) => slugify(a) === slug) || slug.replace(/-/g, ' ');
-    const title = `Shopify Stores Using ${displayName} (${matched.length} Verified Brands) | StorePulse`;
-    const desc = `Live directory of ${matched.length} Shopify DTC brands using ${displayName}, including estimated monthly app spend, average order price, and conversion leaks.`;
+    const title = `Shopify Stores Using ${displayName} (${matched.length} Audited Brands) | StorePulse`;
+    const desc = `Live technical directory of ${matched.length} Shopify DTC brands using ${displayName}, including estimated monthly app spend, average product price, and storefront health scores.`;
     const body = `
       <div style="font-size:0.85rem;color:#9ca3af;margin-bottom:8px;"><a href="/directory">Shopify Directory</a> / Apps / ${esc(displayName)}</div>
       <h1 style="margin:0 0 8px;">Shopify Stores Using ${esc(displayName)}</h1>
       <p style="color:#9ca3af;margin-top:0;">${esc(desc)}</p>
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Target ${esc(displayName)} Users for Your Agency or SaaS</h3>
-          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Export the full verified CSV with contacts & tech-stack signals for $29 (vs $250/mo on Store Leads).</p>
+          <h3 style="margin:0 0 6px;">Benchmark ${esc(displayName)} Adoption Across DTC Brands</h3>
+          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Export the full technical benchmark CSV with app stacks, catalog economics & performance scores for $29.</p>
         </div>
-        <a class="btn btn-primary" href="/pricing">Export CSV List ($29)</a>
+        <a class="btn btn-primary" href="/pricing">Export Benchmark CSV ($29)</a>
       </div>
       <div class="card">${renderTable(matched)}</div>
     `;
@@ -312,21 +311,21 @@ export default function handler(req, res) {
 
   // 4. High-Intent Comparison Page: /vs/store-leads-alternative
   if (type === 'vs') {
-    const title = 'StorePulse vs Store Leads ($250/mo) & BuiltWith ($295/mo) — Affordable Shopify Lead Database';
-    const desc = 'Compare StorePulse ($29) vs Store Leads ($250/mo) and BuiltWith ($295/mo) for Shopify agency prospecting, app spend estimation, and revenue leak detection.';
+    const title = 'StorePulse vs Store Leads ($250/mo) & BuiltWith ($295/mo) — Shopify Tech-Stack Analytics';
+    const desc = 'Compare StorePulse ($29) vs Store Leads ($250/mo) and BuiltWith ($295/mo) for Shopify technology benchmarking, app spend estimation, and storefront speed auditing.';
     const body = `
-      <h1>The Affordable Store Leads & BuiltWith Alternative for Shopify Agencies</h1>
-      <p style="color:#9ca3af;">Why pay $250–$295/month just to export a Shopify lead list? StorePulse combines live app detection, revenue-leak scoring, and ready-to-send agency audits starting at $29.</p>
+      <h1>The Lightweight Store Leads & BuiltWith Alternative for Shopify Tech Analytics</h1>
+      <p style="color:#9ca3af;">Why pay $250–$295/month just to benchmark Shopify technology stacks? StorePulse combines 3-second live app detection, software cost estimation, and white-label PDF performance audits starting at $29.</p>
       <div class="card" style="overflow-x:auto;">
         <table>
           <thead>
             <tr><th>Feature</th><th style="color:#34d399;">StorePulse Pro</th><th>Store Leads</th><th>BuiltWith</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>CSV Export Entry Price</strong></td><td style="color:#34d399;font-weight:800;">$29 one-time or $29/mo</td><td>$250/mo</td><td>$295/mo</td></tr>
+            <tr><td><strong>Benchmark CSV Entry Price</strong></td><td style="color:#34d399;font-weight:800;">$29 one-time or $29/mo</td><td>$250/mo</td><td>$295/mo</td></tr>
             <tr><td><strong>3-Second Live Store Audit</strong></td><td>Included (Free)</td><td>No</td><td>Basic</td></tr>
-            <tr><td><strong>Revenue Leak & Conflict Detection</strong></td><td>Yes (Missing Klaviyo, OOS %, Bloat)</td><td>No</td><td>No</td></tr>
-            <tr><td><strong>White-Label Agency PDF Report</strong></td><td>Yes (1-Click)</td><td>No</td><td>No</td></tr>
+            <tr><td><strong>Script Bloat & App Conflict Audit</strong></td><td>Yes (App Overlap, OOS %, TTFB)</td><td>No</td><td>No</td></tr>
+            <tr><td><strong>White-Label PDF Audit Report</strong></td><td>Yes (1-Click)</td><td>No</td><td>No</td></tr>
             <tr><td><strong>Weekly Tech-Stack Change Radar</strong></td><td>Yes (App Added/Removed Alerts)</td><td>Enterprise</td><td>Yes</td></tr>
             <tr><td><strong>REST API (RapidAPI)</strong></td><td>Included ($0–$29/mo)</td><td>$250+/mo</td><td>$495+/mo</td></tr>
           </tbody>
@@ -334,7 +333,7 @@ export default function handler(req, res) {
       </div>
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Start Auditing Free or Grab Your First Lead Pack for $29</h3>
+          <h3 style="margin:0 0 6px;">Start Auditing Free or Export the Benchmark Dataset for $29</h3>
           <p style="margin:0;color:#cbd5e1;">No annual lock-in. 14-day refund guarantee.</p>
         </div>
         <div style="display:flex;gap:10px;">
@@ -348,20 +347,20 @@ export default function handler(req, res) {
   }
 
   // 5. Default: Full Shopify Directory Hub (/directory)
-  const title = `Live Shopify DTC Tech Stack & Agency Lead Directory (${rows.length} Brands) | StorePulse`;
-  const desc = `Browse ${rows.length}+ continuously audited Shopify stores with installed apps, monthly app spend estimates, and conversion leaks.`;
+  const title = `Live Shopify DTC Tech Stack & Performance Benchmark Directory (${rows.length} Brands) | StorePulse`;
+  const desc = `Browse ${rows.length}+ continuously audited Shopify stores with installed apps, monthly software spend estimates, and storefront health scores.`;
   const body = `
-    <h1>Live Shopify DTC Tech Stack & Lead Directory</h1>
-    <p style="color:#9ca3af;">Continuously crawled and updated by StorePulse autonomous agents. Last sweep: ${esc((index.updatedAt || '').slice(0, 16).replace('T', ' '))} UTC.</p>
+    <h1>Live Shopify DTC Tech Stack & Performance Directory</h1>
+    <p style="color:#9ca3af;">Continuously audited by StorePulse automated analytics agents. Last sweep: ${esc((index.updatedAt || '').slice(0, 16).replace('T', ' '))} UTC.</p>
 
     <div class="card">
-      <h2 style="margin-top:0;">🔥 High-Intent Agency Lead Lists (By Revenue Leak)</h2>
+      <h2 style="margin-top:0;">📊 Storefront Performance & Architecture Segments</h2>
       <div class="grid">
         ${Object.entries(LEAK_SEGMENTS).map(([k, v]) => `
           <a href="/leaks/${k}" class="stat" style="display:block;">
-            <div class="stat-label">Lead Segment</div>
+            <div class="stat-label">Benchmark Segment</div>
             <div style="font-weight:700;color:#fff;margin:6px 0;">${esc(v.title)}</div>
-            <div style="color:#34d399;font-size:0.85rem;">View live stores →</div>
+            <div style="color:#34d399;font-size:0.85rem;">View benchmarked stores →</div>
           </a>
         `).join('')}
       </div>
