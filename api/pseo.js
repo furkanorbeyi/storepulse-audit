@@ -131,25 +131,31 @@ function renderTable(rows) {
   if (!rows.length) return `<p style="color:#9ca3af;">No stores matched this filter yet — our StoreCrawler agent indexes new brands daily.</p>`;
   return `
   <div style="overflow-x:auto;">
-    <table>
+    <table id="dirTable">
       <thead>
         <tr>
           <th>Store</th>
           <th>Score</th>
+          <th>Theme</th>
           <th>Est. App Spend</th>
           <th>Apps Detected</th>
-          <th>Revenue Leaks</th>
+          <th>Bottlenecks</th>
           <th>Avg Price</th>
         </tr>
       </thead>
       <tbody>
         ${rows.map((r) => `
-          <tr>
+          <tr class="dir-row"
+              data-search="${esc((r.domain + ' ' + (r.title || '') + ' ' + (r.themeName || '') + ' ' + (r.apps || []).join(' ')).toLowerCase())}"
+              data-grade="${esc(r.grade)}"
+              data-spend="${r.estMaxUsd || 0}"
+              data-oos="${r.oosPct || 0}">
             <td><a href="/store/${encodeURIComponent(r.domain)}" style="font-weight:700;">${esc(r.domain)}</a></td>
             <td><span class="badge ${r.score >= 80 ? 'badge-green' : r.score >= 65 ? 'badge-warn' : 'badge-red'}">${r.score}/100 (${esc(r.grade)})</span></td>
+            <td style="font-size:0.82rem;color:#cbd5e1;">${esc(r.themeName || 'Custom OS 2.0')}</td>
             <td>$${r.estMinUsd}–$${r.estMaxUsd}/mo</td>
             <td>${(r.apps || []).slice(0, 4).map((a) => `<span class="badge">${esc(a)}</span>`).join('')}${(r.apps || []).length > 4 ? ` +${r.apps.length - 4}` : ''}</td>
-            <td>${r.leaksCount} leaks</td>
+            <td>${r.leaksCount} gaps</td>
             <td>${r.avgPrice ? '$' + r.avgPrice : '—'}</td>
           </tr>
         `).join('')}
@@ -193,7 +199,10 @@ export default function handler(req, res) {
       <div style="font-size:0.85rem;color:#9ca3af;margin-bottom:8px;">
         <a href="/directory">Shopify Directory</a> / ${esc(store.domain)}
       </div>
-      <h1 style="margin:0 0 8px;">${esc(store.domain)} — Shopify Tech Stack & Revenue Audit</h1>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <h1 style="margin:0 0 8px;">${esc(store.domain)} — Shopify Tech Stack &amp; Performance Audit</h1>
+        <img src="/api/badge?domain=${encodeURIComponent(store.domain)}" alt="StorePulse Score Badge" height="20" />
+      </div>
       <p style="color:#9ca3af;margin-top:0;">${esc(store.title)} · Last verified by StoreCrawler: ${esc((store.updatedAt || index.updatedAt || '').slice(0, 10))}</p>
 
       <div class="grid">
@@ -375,9 +384,52 @@ export default function handler(req, res) {
     </div>
 
     <div class="card">
-      <h2 style="margin-top:0;">🏆 All Indexed Shopify Brands (${rows.length})</h2>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+        <h2 style="margin:0;">🏆 All Benchmarked Shopify Brands (<span id="visibleCount">${rows.length}</span>)</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn btn-secondary" style="padding:8px 14px;font-size:0.84rem;" href="/api/sample-csv?segment=all">⬇ Free 10-Row Sample CSV</a>
+          <a class="btn btn-primary" style="padding:8px 14px;font-size:0.84rem;" href="/pricing">⚡ Export Full ${rows.length}-Brand CSV ($29)</a>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+        <input id="dirSearch" type="search" placeholder="Search ${rows.length}+ brands, apps (e.g. klaviyo, yotpo, gorgias), or themes..." style="flex:1;min-width:240px;background:#0c1220;border:1px solid #334155;color:#fff;padding:10px 14px;border-radius:8px;font-size:0.92rem;outline:none;" />
+        <button type="button" class="badge badge-green" style="border:none;cursor:pointer;padding:8px 12px;" onclick="setQuickFilter('all')">All (${rows.length})</button>
+        <button type="button" class="badge" style="border:none;cursor:pointer;padding:8px 12px;" onclick="setQuickFilter('highspend')">$300+/mo Spend</button>
+        <button type="button" class="badge" style="border:none;cursor:pointer;padding:8px 12px;" onclick="setQuickFilter('gradea')">Grade A</button>
+        <button type="button" class="badge" style="border:none;cursor:pointer;padding:8px 12px;" onclick="setQuickFilter('klaviyo')">Uses Klaviyo</button>
+        <button type="button" class="badge" style="border:none;cursor:pointer;padding:8px 12px;" onclick="setQuickFilter('highoos')">15%+ Out-of-Stock</button>
+      </div>
       ${renderTable(rows)}
     </div>
+    <script>
+      let activeMode = 'all';
+      const searchEl = document.getElementById('dirSearch');
+      const countEl = document.getElementById('visibleCount');
+      const allRows = [...document.querySelectorAll('.dir-row')];
+      function applyDirFilter() {
+        const q = (searchEl.value || '').trim().toLowerCase();
+        let shown = 0;
+        for (const tr of allRows) {
+          const hay = tr.dataset.search || '';
+          const spend = Number(tr.dataset.spend || 0);
+          const oos = Number(tr.dataset.oos || 0);
+          const grade = tr.dataset.grade || '';
+          let ok = !q || hay.includes(q);
+          if (ok && activeMode === 'highspend') ok = spend >= 300;
+          if (ok && activeMode === 'gradea') ok = grade === 'A';
+          if (ok && activeMode === 'klaviyo') ok = hay.includes('klaviyo');
+          if (ok && activeMode === 'highoos') ok = oos >= 15;
+          tr.style.display = ok ? '' : 'none';
+          if (ok) shown++;
+        }
+        if (countEl) countEl.textContent = shown;
+      }
+      function setQuickFilter(mode) {
+        activeMode = mode;
+        applyDirFilter();
+      }
+      if (searchEl) searchEl.addEventListener('input', applyDirFilter);
+    </script>
   `;
 
   res.status(200).send(layout({ title, description: desc, canonical: `${SITE_URL}/directory`, body }));
