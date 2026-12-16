@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-16T13:19:49.211Z",
+  "updatedAt": "2026-12-16T13:19:56.030Z",
   "brandsTracked": 237,
   "totalSeedPool": 378,
-  "newlyDiscoveredSeeds": 12,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
     "missingEmailSms": 46,
     "missingReviews": 89,
     "highOutOfStock": 68,
     "heavyScriptBloat": 88,
     "overlappingApps": 35,
-    "highAppSpend": 185
+    "highAppSpend": 188
   },
   "topApps": [
     {
@@ -27,8 +27,8 @@
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 101,
-      "adoptionPct": 43
+      "count": 105,
+      "adoptionPct": 44
     },
     {
       "name": "Yotpo",
@@ -69,8 +69,8 @@
     {
       "name": "Elevar Tracking",
       "slug": "elevar-tracking",
-      "count": 24,
-      "adoptionPct": 10
+      "count": 27,
+      "adoptionPct": 11
     },
     {
       "name": "Postscript SMS",
@@ -105,39 +105,162 @@
   ],
   "recentChanges": [
     {
-      "domain": "gymshark.com",
+      "domain": "versedskin.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Zendesk",
+        "Hotjar",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:00.922Z"
+    },
+    {
+      "domain": "verbproducts.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Klaviyo",
+        "Yotpo",
+        "Okendo Reviews",
+        "Zendesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:01.476Z"
+    },
+    {
+      "domain": "vervecoffee.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Klaviyo",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:01.722Z"
+    },
+    {
+      "domain": "weswoo.com",
       "type": "app_stack_change",
       "addedApps": [],
       "removedApps": [
-        "Shop Pay / Shop App"
+        "Google Analytics / GTM"
       ],
-      "detectedAt": "2026-12-16T13:19:46.015Z"
+      "detectedAt": "2026-12-16T13:19:19.573Z"
     },
     {
-      "domain": "chubbiesshorts.com",
+      "domain": "gymshark.com",
       "type": "app_stack_change",
       "addedApps": [
         "Shop Pay / Shop App"
       ],
       "removedApps": [],
-      "detectedAt": "2026-12-16T13:19:47.893Z"
+      "detectedAt": "2026-12-16T13:19:34.105Z"
     },
     {
-      "domain": "fashionnova.com",
+      "domain": "allbirds.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:34.484Z"
+    },
+    {
+      "domain": "tentree.com",
+      "type": "app_stack_change",
+      "addedApps": [],
+      "removedApps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Okendo Reviews",
+        "Google Analytics / GTM"
+      ],
+      "detectedAt": "2026-12-16T13:19:45.839Z"
+    },
+    {
+      "domain": "aloyoga.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:48.037Z"
+    },
+    {
+      "domain": "aloyoga.com",
+      "type": "price_shift",
+      "fromUsd": 7388.61,
+      "toUsd": 6979.71,
+      "detectedAt": "2026-12-16T13:19:48.038Z"
+    },
+    {
+      "domain": "rothys.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:48.428Z"
+    },
+    {
+      "domain": "kith.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:50.588Z"
+    },
+    {
+      "domain": "mvmt.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:52.965Z"
+    },
+    {
+      "domain": "untuckit.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:53.506Z"
+    },
+    {
+      "domain": "skims.com",
       "type": "app_stack_change",
       "addedApps": [
         "Klarna BNPL",
-        "Afterpay BNPL"
+        "Algolia Search"
       ],
       "removedApps": [],
-      "detectedAt": "2026-12-16T13:19:49.157Z"
+      "detectedAt": "2026-12-16T13:19:53.893Z"
     },
     {
-      "domain": "fashionnova.com",
-      "type": "price_shift",
-      "fromUsd": 31.01,
-      "toUsd": 60.55,
-      "detectedAt": "2026-12-16T13:19:49.157Z"
+      "domain": "puravidabracelets.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-16T13:19:56.018Z"
     }
   ],
   "leaderboard": [
@@ -1366,53 +1489,6 @@
       "updatedAt": "2026-12-15 20:36:53"
     },
     {
-      "domain": "puravidabracelets.com",
-      "url": "https://puravidabracelets.com",
-      "title": "Pura Vida Bracelets®: Jewelry Made of Friendship Material",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 83,
-      "grade": "B",
-      "appsCount": 4,
-      "estMinUsd": 60,
-      "estMaxUsd": 265,
-      "estSavingsUsd": 0,
-      "avgPrice": 12.44,
-      "sampledProducts": 250,
-      "oosPct": 7,
-      "apps": [
-        "Klaviyo",
-        "Judge.me Reviews",
-        "Microsoft Clarity",
-        "Google Analytics / GTM"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/puravida",
-        "tiktok": "https://www.tiktok.com/@puravida",
-        "facebook": "https://www.facebook.com/puravidabracelets",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/channel/UCXn__ZGnbA8ZfOGKtYF6pGQ"
-      },
-      "ttfbMs": 1689,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-15 14:53:33"
-    },
-    {
       "domain": "beardbrand.com",
       "url": "https://beardbrand.com",
       "title": "Beard Products – Beardbrand",
@@ -1555,6 +1631,52 @@
       "updatedAt": "2026-12-15 22:38:31"
     },
     {
+      "domain": "untuckit.com",
+      "url": "https://untuckit.com",
+      "title": "UNTUCKit | Casual Shirts & More with the Perfect Fit",
+      "themeName": "UTK | 30% Off Sitewide 12.16.26",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 80,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 418,
+      "estMaxUsd": 1598,
+      "estSavingsUsd": 0,
+      "avgPrice": 93.63,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [
+        "Attentive SMS",
+        "Yotpo",
+        "Shogun",
+        "TikTok Pixel",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 1,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "qu***@untuckit.com",
+      "socials": {
+        "instagram": "http://instagram.com/UNTUCKit",
+        "tiktok": "https://www.tiktok.com/@untuckit",
+        "facebook": "https://www.facebook.com/UNTUCKit",
+        "twitter": "https://x.com/untuckit",
+        "youtube": ""
+      },
+      "ttfbMs": 2376,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-16 13:19:53"
+    },
+    {
       "domain": "glowrecipe.com",
       "url": "https://glowrecipe.com",
       "title": "Glow Recipe | Fruit-Forward. Clinically Effective. Glowing Skin",
@@ -1604,50 +1726,6 @@
       "ttfbMs": 1042,
       "externalScripts": 49,
       "updatedAt": "2026-12-15 16:14:56"
-    },
-    {
-      "domain": "untuckit.com",
-      "url": "https://untuckit.com",
-      "title": "UNTUCKit | Casual Shirts & More with the Perfect Fit",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 80,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 268,
-      "estMaxUsd": 1048,
-      "estSavingsUsd": 0,
-      "avgPrice": 96.39,
-      "sampledProducts": 250,
-      "oosPct": 1,
-      "apps": [
-        "Attentive SMS",
-        "Yotpo",
-        "Shogun",
-        "TikTok Pixel",
-        "Google Analytics / GTM"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 1,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "qu***@untuckit.com",
-      "socials": {
-        "instagram": "http://instagram.com/UNTUCKit",
-        "tiktok": "https://www.tiktok.com/@untuckit",
-        "facebook": "https://www.facebook.com/UNTUCKit",
-        "twitter": "https://x.com/untuckit",
-        "youtube": ""
-      },
-      "ttfbMs": 2096,
-      "externalScripts": 25,
-      "updatedAt": "2026-12-15 14:53:31"
     },
     {
       "domain": "loftie.com",
@@ -3180,6 +3258,55 @@
       "ttfbMs": 1791,
       "externalScripts": 22,
       "updatedAt": "2026-12-15 16:09:49"
+    },
+    {
+      "domain": "puravidabracelets.com",
+      "url": "https://puravidabracelets.com",
+      "title": "Pura Vida Bracelets®: Jewelry Made of Friendship Material",
+      "themeName": "Production",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 210,
+      "estMaxUsd": 815,
+      "estSavingsUsd": 0,
+      "avgPrice": 12.44,
+      "sampledProducts": 250,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/puravida",
+        "tiktok": "https://www.tiktok.com/@puravida",
+        "facebook": "https://www.facebook.com/puravidabracelets",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCXn__ZGnbA8ZfOGKtYF6pGQ"
+      },
+      "ttfbMs": 3330,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-16 13:19:56"
     },
     {
       "domain": "brooklinen.com",
@@ -7585,59 +7712,6 @@
       "updatedAt": "2026-12-16 13:19:48"
     },
     {
-      "domain": "vuoriclothing.com",
-      "url": "https://vuoriclothing.com",
-      "title": "Athletic Clothing & Activewear Apparel for Performance – Vuori",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 2,
-      "estMinUsd": 79,
-      "estMaxUsd": 299,
-      "estSavingsUsd": 0,
-      "avgPrice": null,
-      "sampledProducts": 0,
-      "oosPct": 0,
-      "apps": [
-        "Yotpo",
-        "Google Analytics / GTM"
-      ],
-      "leaks": [
-        {
-          "severity": "high",
-          "title": "No Lifecycle Email / SMS Retention Platform Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (45 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "su***@vuori.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/vuoriclothing",
-        "tiktok": "https://www.tiktok.com/@vuoriclothing",
-        "facebook": "https://www.facebook.com/vuoriclothing",
-        "twitter": "https://x.com/vuoriclothing",
-        "youtube": "https://www.youtube.com/@Vuoriclothing"
-      },
-      "ttfbMs": 1073,
-      "externalScripts": 45,
-      "updatedAt": "2026-12-15 14:53:32"
-    },
-    {
       "domain": "ooni.com",
       "url": "https://ooni.com",
       "title": "Pizza Ovens: Outdoor, Gas & Electric | Save 20% | Ooni US — Ooni USA",
@@ -7741,56 +7815,6 @@
       "ttfbMs": 1215,
       "externalScripts": 0,
       "updatedAt": "2026-12-16 13:19:47"
-    },
-    {
-      "domain": "skims.com",
-      "url": "https://skims.com",
-      "title": "SKIMS | Solutions For Every Body",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 0,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "estSavingsUsd": 0,
-      "avgPrice": null,
-      "sampledProducts": 0,
-      "oosPct": 0,
-      "apps": [],
-      "leaks": [
-        {
-          "severity": "high",
-          "title": "No Lifecycle Email / SMS Retention Platform Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "he***@skims.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/skims",
-        "tiktok": "https://www.tiktok.com/@skims",
-        "facebook": "https://www.facebook.com/skimsbody",
-        "twitter": "https://x.com/skims",
-        "youtube": "https://www.youtube.com/c/skims"
-      },
-      "ttfbMs": 1286,
-      "externalScripts": 6,
-      "updatedAt": "2026-12-15 14:53:33"
     },
     {
       "domain": "buckmason.com",
@@ -9110,21 +9134,23 @@
       "domain": "mvmt.com",
       "url": "https://mvmt.com",
       "title": "MVMT Watches, Eyewear & Accessories | 95K+ 5-Star Reviews",
-      "themeName": null,
+      "themeName": "MOVADO - MVMT PROD [11-16-26]",
       "currency": "USD",
       "isShopify": true,
       "score": 63,
       "grade": "C",
-      "appsCount": 2,
-      "estMinUsd": 79,
-      "estMaxUsd": 299,
+      "appsCount": 4,
+      "estMinUsd": 229,
+      "estMaxUsd": 849,
       "estSavingsUsd": 0,
       "avgPrice": 112.33,
       "sampledProducts": 250,
       "oosPct": 100,
       "apps": [
         "Yotpo",
-        "Google Analytics / GTM"
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
       ],
       "leaks": [
         {
@@ -9155,9 +9181,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 852,
+      "ttfbMs": 1690,
       "externalScripts": 21,
-      "updatedAt": "2026-12-15 14:53:32"
+      "updatedAt": "2026-12-16 13:19:52"
     },
     {
       "domain": "cutsclothing.com",
@@ -9932,21 +9958,22 @@
       "domain": "kith.com",
       "url": "https://kith.com",
       "title": "Kith\n – Homepage",
-      "themeName": null,
+      "themeName": "12\\/11 - Homepage Refresh (NIKE)",
       "currency": "USD",
       "isShopify": true,
       "score": 61,
       "grade": "C",
-      "appsCount": 2,
+      "appsCount": 3,
       "estMinUsd": 105,
       "estMaxUsd": 610,
       "estSavingsUsd": 0,
-      "avgPrice": 487.94,
+      "avgPrice": 442.72,
       "sampledProducts": 250,
-      "oosPct": 28,
+      "oosPct": 30,
       "apps": [
         "Klaviyo",
-        "Gorgias Helpdesk"
+        "Gorgias Helpdesk",
+        "Shop Pay / Shop App"
       ],
       "leaks": [
         {
@@ -9963,7 +9990,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (30% of sampled catalog)"
         },
         {
           "severity": "medium",
@@ -9981,9 +10008,9 @@
         "twitter": "https://x.com/kith",
         "youtube": "https://www.youtube.com/@KithMedia"
       },
-      "ttfbMs": 1517,
+      "ttfbMs": 1652,
       "externalScripts": 78,
-      "updatedAt": "2026-12-15 14:53:31"
+      "updatedAt": "2026-12-16 13:19:50"
     },
     {
       "domain": "lacolombe.com",
@@ -10095,6 +10122,59 @@
       "updatedAt": "2026-12-16 13:19:48"
     },
     {
+      "domain": "skims.com",
+      "url": "https://skims.com",
+      "title": "SKIMS | Solutions For Every Body",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 50,
+      "estMaxUsd": 400,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klarna BNPL",
+        "Algolia Search"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@skims.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/skims",
+        "tiktok": "https://www.tiktok.com/@skims",
+        "facebook": "https://www.facebook.com/skimsbody",
+        "twitter": "https://x.com/skims",
+        "youtube": "https://www.youtube.com/c/skims"
+      },
+      "ttfbMs": 2376,
+      "externalScripts": 6,
+      "updatedAt": "2026-12-16 13:19:53"
+    },
+    {
       "domain": "drsquatch.com",
       "url": "https://drsquatch.com",
       "title": "Men’s Soap & Grooming Products",
@@ -10146,6 +10226,59 @@
       "ttfbMs": 1985,
       "externalScripts": 2,
       "updatedAt": "2026-12-15 14:55:24"
+    },
+    {
+      "domain": "vuoriclothing.com",
+      "url": "https://vuoriclothing.com",
+      "title": "Athletic Clothing & Activewear Apparel for Performance – Vuori",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 79,
+      "estMaxUsd": 299,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Yotpo",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (45 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@vuori.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/vuoriclothing",
+        "tiktok": "https://www.tiktok.com/@vuoriclothing",
+        "facebook": "https://www.facebook.com/vuoriclothing",
+        "twitter": "https://x.com/vuoriclothing",
+        "youtube": "https://www.youtube.com/@Vuoriclothing"
+      },
+      "ttfbMs": 1899,
+      "externalScripts": 45,
+      "updatedAt": "2026-12-16 13:19:53"
     },
     {
       "domain": "loungeunderwear.com",
@@ -11496,7 +11629,7 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1504,
+      "ttfbMs": 1089,
       "externalScripts": 1,
       "updatedAt": "2026-12-16 13:19:49"
     },
