@@ -120,8 +120,10 @@
 
       <div class="actions-bar">
         <button class="btn primary" onclick="printReport()">📄 Download White-Label PDF Report</button>
-        <button class="btn" onclick="copyPitch()">✉️ Copy Personalized Agency Outreach Email</button>
-        <a class="btn" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">⚡ Bulk Audit 1,000+ Stores ($9/mo)</a>
+        <button class="btn" onclick="copyShareLink()">🔗 Copy Shareable Report Link</button>
+        <button class="btn" onclick="copyPitch()">📋 Copy Actionable Fix Roadmap</button>
+        <button class="btn" onclick="downloadStoreJson()">⬇ Export JSON</button>
+        <a class="btn" href="/pricing">⚡ Full 280+ Brand CSV ($29)</a>
       </div>
 
       <div class="top-grid" id="kpis"></div>
@@ -146,13 +148,18 @@
         <div class="apps-grid" id="apps"></div>
       </div>
 
+      <div class="section card" id="productsCard" style="display:none;">
+        <h2>🛍️ Live Sampled Product Catalog &amp; Pricing <span id="prodCountBadge" class="sub"></span></h2>
+        <div id="productsGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;"></div>
+      </div>
+
       <div class="section card">
-        <h2>Catalog Economics &amp; Store Contacts</h2>
+        <h2>Catalog Architecture &amp; Public Store Metadata</h2>
         <div id="catalogInfo" class="sub" style="line-height:1.8;color:var(--text);"></div>
       </div>
 
       <div class="section card" id="outreachCard">
-        <h2>Ready-to-Send Agency Cold Outreach Email <button class="btn" style="padding:5px 10px;font-size:0.8rem;" onclick="copyPitch()">Copy</button></h2>
+        <h2>📋 Priority Technical &amp; Conversion Optimization Roadmap <button class="btn" style="padding:5px 10px;font-size:0.8rem;" onclick="copyPitch()">Copy Summary</button></h2>
         <textarea id="pitchBox" class="pitch" readonly></textarea>
       </div>
     </div>
@@ -236,30 +243,37 @@
       }
     }
 
-    function buildOutreachEmail(d, c) {
+    let lastAuditData = null;
+
+    function buildOptimizationRoadmap(d, c) {
       const brand = d.domain.replace(/^https?:\/\/(www\.)?/, '');
-      const agency = agencyInput.value.trim() || '[Your Agency Name]';
-      const topLeaks = d.leaks.slice(0, 3).map(l => `- ${l.title}`).join('\n');
+      const topLeaks = d.leaks.map((l, idx) => `${idx + 1}. [${l.severity.toUpperCase()}] ${l.title} — ${l.impact}`).join('\n');
       const compLine = c
-        ? `\nWe also benchmarked ${brand} (${d.score}/100) against ${c.domain.replace(/^https?:\/\/(www\.)?/, '')} (${c.score}/100) and spotted clear conversion gaps.`
+        ? `\nCompetitor Benchmark: ${brand} (${d.score}/100, $${d.appStack.estMinMonthlyUsd}-$${d.appStack.estMaxMonthlyUsd}/mo) vs ${c.domain.replace(/^https?:\/\/(www\.)?/, '')} (${c.score}/100, $${c.appStack.estMinMonthlyUsd}-$${c.appStack.estMaxMonthlyUsd}/mo).`
         : '';
 
-      return `Subject: Quick technical audit for ${brand} (${d.leaks.length} conversion gaps found)
+      return `StorePulse Technical & Conversion Roadmap — ${brand}
+Health Score: ${d.score}/100 (Grade ${d.grade}) | Theme: ${d.themeName || 'Custom / OS 2.0'} | Currency: ${d.activeCurrency || 'USD'}
+Detected Apps (${d.appStack.count}): ${d.appStack.apps.map(a => a.name).join(', ') || 'Minimal / Custom'}
+Est. Monthly App Stack Spend: $${d.appStack.estMinMonthlyUsd}–$${d.appStack.estMaxMonthlyUsd}/mo | External JS: ${d.performance.externalScripts} files (TTFB ${d.performance.ttfbMs}ms)
 
-Hi ${brand} team,
+Priority Action Items:
+${topLeaks || '1. Storefront script hygiene and core retention pixels look healthy.'}${compLine}
 
-I ran a quick storefront & app-stack audit on ${d.domain} (StorePulse Score: ${d.score}/100, ${d.appStack.count} detected apps, est. $${d.appStack.estMinMonthlyUsd}-$${d.appStack.estMaxMonthlyUsd}/mo spend).
-
-A few immediate revenue & speed opportunities stood out:
-${topLeaks || '- Store stack looks clean, with room to optimize retention & attribution flows.'}${compLine}
-
-I put together a 1-page PDF breakdown with exact recommendations. Mind if I send it over?
-
-Best,
-${agency}`;
+Live Interactive Report: ${window.location.origin}/?domain=${encodeURIComponent(brand)}`;
     }
 
     function renderReport(d, c) {
+      lastAuditData = d;
+      const cleanBrand = d.domain.replace(/^https?:\/\/(www\.)?/, '');
+      try {
+        const u = new URL(window.location.href);
+        u.searchParams.set('domain', cleanBrand);
+        if (c) u.searchParams.set('comp', c.domain.replace(/^https?:\/\/(www\.)?/, ''));
+        else u.searchParams.delete('comp');
+        window.history.replaceState({}, '', u.toString());
+      } catch {}
+
       const agency = agencyInput.value.trim();
       document.getElementById('printHeader').innerHTML = `
         <h2 style="margin:0;">Shopify Storefront Audit Report — ${esc(d.domain)}</h2>
@@ -272,7 +286,7 @@ ${agency}`;
         <div class="card">
           <div class="label">StorePulse Score</div>
           <div class="val grade-${esc(d.grade)}">${d.score}/100 (${esc(d.grade)})</div>
-          <div class="sub">${d.isShopify ? 'Verified Shopify Store' : 'Custom / Non-Shopify'}</div>
+          <div class="sub">${d.isShopify ? 'Verified Shopify' : 'Custom Storefront'} · Theme: <strong>${esc(d.themeName || 'Custom OS 2.0')}</strong></div>
         </div>
         <div class="card">
           <div class="label">Est. Monthly App Spend</div>
@@ -282,7 +296,7 @@ ${agency}`;
         <div class="card">
           <div class="label">Catalog Avg Price</div>
           <div class="val">${d.catalog.avgPrice ? '$' + d.catalog.avgPrice : 'N/A'}</div>
-          <div class="sub">${d.catalog.sampledProducts} sampled SKUs · ${d.catalog.outOfStockPct}% OOS</div>
+          <div class="sub">${d.catalog.sampledProducts} sampled SKUs · ${d.catalog.outOfStockPct}% OOS · ${esc(d.activeCurrency || 'USD')}</div>
         </div>
         <div class="card">
           <div class="label">Scripts &amp; Speed</div>
@@ -347,14 +361,52 @@ ${agency}`;
         .map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" style="color:#93c5fd;margin-right:10px;">${esc(k)}</a>`)
         .join('');
 
+      const topProds = d.catalog.topProducts || [];
+      const prodCard = document.getElementById('productsCard');
+      if (topProds.length > 0) {
+        prodCard.style.display = 'block';
+        document.getElementById('prodCountBadge').textContent = `Showing ${topProds.length} of ${d.catalog.sampledProducts} sampled items`;
+        document.getElementById('productsGrid').innerHTML = topProds.map(p => `
+          <a href="${esc(p.url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:10px;display:flex;gap:10px;align-items:center;">
+            ${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" style="width:48px;height:48px;object-fit:cover;border-radius:8px;flex-shrink:0;" />` : ''}
+            <div style="min-width:0;">
+              <div style="font-size:0.84rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(p.title)}</div>
+              <div style="font-size:0.8rem;color:#a5b4fc;margin-top:2px;">
+                ${p.price !== null ? '$' + p.price : 'N/A'}
+                ${p.compareAtPrice ? `<span style="text-decoration:line-through;color:var(--muted);font-size:0.75rem;">$${p.compareAtPrice}</span>` : ''}
+                · <span style="color:${p.inStock ? '#4ade80' : '#f87171'};">${p.inStock ? 'In Stock' : 'Sold Out'}</span>
+              </div>
+            </div>
+          </a>
+        `).join('');
+      } else {
+        prodCard.style.display = 'none';
+      }
+
       document.getElementById('catalogInfo').innerHTML = `
         <div><strong>Store Title:</strong> ${esc(d.storeTitle)}</div>
-        <div><strong>Price Range:</strong> ${d.catalog.minPrice !== null ? `$${d.catalog.minPrice} – $${d.catalog.maxPrice}` : 'N/A'} (${d.catalog.discountedPct}% discounted)</div>
-        <div><strong>Public Contact Emails:</strong> ${d.contacts.emails.length ? esc(d.contacts.emails.join(', ')) : 'None exposed on homepage'}</div>
-        <div><strong>Social Profiles:</strong> ${socialsList || 'None detected'}</div>
+        <div><strong>Detected Theme:</strong> ${esc(d.themeName || 'Custom / OS 2.0')} · <strong>Currency:</strong> ${esc(d.activeCurrency || 'USD')}</div>
+        <div><strong>Price Range:</strong> ${d.catalog.minPrice !== null ? `$${d.catalog.minPrice} – $${d.catalog.maxPrice}` : 'N/A'} (${d.catalog.discountedPct}% on sale)</div>
+        ${(d.catalog.productTypes || []).length ? `<div><strong>Product Categories:</strong> ${esc(d.catalog.productTypes.join(', '))}</div>` : ''}
+        <div><strong>Social Channels:</strong> ${socialsList || 'None detected'}</div>
+        <div style="margin-top:6px;"><strong>Embeddable Health Badge (Markdown):</strong> <code style="background:#0b1120;padding:3px 7px;border-radius:6px;font-size:0.78rem;">[![StorePulse](https://storepulse-audit.vercel.app/api/badge?domain=${esc(cleanBrand)})](https://storepulse-audit.vercel.app/store/${esc(cleanBrand)})</code></div>
       `;
 
-      document.getElementById('pitchBox').value = buildOutreachEmail(d, c);
+      document.getElementById('pitchBox').value = buildOptimizationRoadmap(d, c);
+    }
+
+    function copyShareLink() {
+      navigator.clipboard.writeText(window.location.href);
+      statusEl.textContent = '🔗 Shareable live report URL copied to clipboard!';
+    }
+
+    function downloadStoreJson() {
+      if (!lastAuditData) return;
+      const blob = new Blob([JSON.stringify(lastAuditData, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `storepulse-${lastAuditData.domain.replace(/^https?:\/\/(www\.)?/, '')}.json`;
+      a.click();
     }
 
     function printReport() {
@@ -371,7 +423,7 @@ ${agency}`;
     function copyPitch() {
       const box = document.getElementById('pitchBox');
       navigator.clipboard.writeText(box.value);
-      statusEl.textContent = 'Outreach email copied to clipboard!';
+      statusEl.textContent = '📋 Technical optimization roadmap copied to clipboard!';
     }
 
     form.addEventListener('submit', (e) => {
