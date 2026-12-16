@@ -1,106 +1,106 @@
 {
-  "updatedAt": "2026-12-16T13:24:20.139Z",
-  "brandsTracked": 281,
-  "totalSeedPool": 564,
-  "newlyDiscoveredSeeds": 186,
+  "updatedAt": "2026-12-16T13:40:47.023Z",
+  "brandsTracked": 333,
+  "totalSeedPool": 567,
+  "newlyDiscoveredSeeds": 3,
   "segments": {
-    "missingEmailSms": 52,
-    "missingReviews": 106,
-    "highOutOfStock": 86,
-    "heavyScriptBloat": 103,
-    "overlappingApps": 45,
-    "highAppSpend": 224
+    "missingEmailSms": 61,
+    "missingReviews": 125,
+    "highOutOfStock": 107,
+    "heavyScriptBloat": 116,
+    "overlappingApps": 53,
+    "highAppSpend": 264
   },
   "topApps": [
     {
       "name": "Klaviyo",
       "slug": "klaviyo",
-      "count": 206,
-      "adoptionPct": 73
+      "count": 246,
+      "adoptionPct": 74
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 171,
-      "adoptionPct": 61
+      "count": 200,
+      "adoptionPct": 60
     },
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 141,
-      "adoptionPct": 50
-    },
-    {
-      "name": "Yotpo",
-      "slug": "yotpo",
-      "count": 92,
-      "adoptionPct": 33
+      "count": 181,
+      "adoptionPct": 54
     },
     {
       "name": "Microsoft Clarity",
       "slug": "microsoft-clarity",
-      "count": 89,
+      "count": 108,
       "adoptionPct": 32
+    },
+    {
+      "name": "Yotpo",
+      "slug": "yotpo",
+      "count": 102,
+      "adoptionPct": 31
     },
     {
       "name": "Gorgias Helpdesk",
       "slug": "gorgias-helpdesk",
-      "count": 85,
-      "adoptionPct": 30
+      "count": 102,
+      "adoptionPct": 31
     },
     {
       "name": "Attentive SMS",
       "slug": "attentive-sms",
-      "count": 80,
+      "count": 92,
       "adoptionPct": 28
     },
     {
       "name": "Okendo Reviews",
       "slug": "okendo-reviews",
-      "count": 71,
-      "adoptionPct": 25
+      "count": 81,
+      "adoptionPct": 24
     },
     {
       "name": "Elevar Tracking",
       "slug": "elevar-tracking",
-      "count": 40,
-      "adoptionPct": 14
+      "count": 49,
+      "adoptionPct": 15
     },
     {
       "name": "Rebuy Personalization",
       "slug": "rebuy-personalization",
-      "count": 39,
+      "count": 48,
       "adoptionPct": 14
-    },
-    {
-      "name": "TikTok Pixel",
-      "slug": "tiktok-pixel",
-      "count": 23,
-      "adoptionPct": 8
-    },
-    {
-      "name": "Postscript SMS",
-      "slug": "postscript-sms",
-      "count": 22,
-      "adoptionPct": 8
-    },
-    {
-      "name": "Afterpay BNPL",
-      "slug": "afterpay-bnpl",
-      "count": 21,
-      "adoptionPct": 7
     },
     {
       "name": "Judge.me Reviews",
       "slug": "judge-me-reviews",
-      "count": 21,
-      "adoptionPct": 7
+      "count": 33,
+      "adoptionPct": 10
+    },
+    {
+      "name": "Postscript SMS",
+      "slug": "postscript-sms",
+      "count": 26,
+      "adoptionPct": 8
+    },
+    {
+      "name": "Zendesk",
+      "slug": "zendesk",
+      "count": 26,
+      "adoptionPct": 8
+    },
+    {
+      "name": "TikTok Pixel",
+      "slug": "tiktok-pixel",
+      "count": 25,
+      "adoptionPct": 8
     },
     {
       "name": "Hotjar",
       "slug": "hotjar",
-      "count": 21,
-      "adoptionPct": 7
+      "count": 25,
+      "adoptionPct": 8
     }
   ],
   "recentChanges": [],
@@ -433,6 +433,55 @@
       "ttfbMs": 1142,
       "externalScripts": 22,
       "updatedAt": "2026-12-15 20:39:53"
+    },
+    {
+      "domain": "insideweather.com",
+      "url": "https://insideweather.com",
+      "title": "Inside Weather: Shop the Best-Selling Cloud-like Bondi Sofa.",
+      "themeName": "[Sept 2026] Dropship Product Launch",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 718,
+      "estMaxUsd": 1949,
+      "estSavingsUsd": 0,
+      "avgPrice": 1641.74,
+      "sampledProducts": 250,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Stamped.io",
+        "Microsoft Clarity",
+        "Elevar Tracking",
+        "Northbeam Attribution",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/insideweather",
+        "tiktok": "https://www.tiktok.com/@insideweather",
+        "facebook": "https://www.facebook.com/insideweatherdesign",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 672,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-16 13:39:54"
     },
     {
       "domain": "colorwowhair.com",
@@ -870,6 +919,53 @@
       "updatedAt": "2026-12-15 22:38:46"
     },
     {
+      "domain": "katinusa.com",
+      "url": "https://katinusa.com",
+      "title": "Katin USA: Quality Surf Apparel & Men's Trunks Since 1954",
+      "themeName": "[SC] Stretch - Main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 274,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 60.38,
+      "sampledProducts": 249,
+      "oosPct": 6,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/katinusa",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/KatinUSA",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@katinusa"
+      },
+      "ttfbMs": 736,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-16 13:40:00"
+    },
+    {
       "domain": "mejuri.com",
       "url": "https://mejuri.com",
       "title": "Fine Jewelry For Every Day  | Mejuri",
@@ -1196,6 +1292,53 @@
       "updatedAt": "2026-12-15 16:10:07"
     },
     {
+      "domain": "mous.co",
+      "url": "https://mous.co",
+      "title": "Mous | Protective Phone Cases",
+      "themeName": "mous\\/production-us",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 210,
+      "estMaxUsd": 815,
+      "estSavingsUsd": 0,
+      "avgPrice": 86.79,
+      "sampledProducts": 250,
+      "oosPct": 2,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/mouscase",
+        "tiktok": "https://www.tiktok.com/@mouscase",
+        "facebook": "https://www.facebook.com/mous",
+        "twitter": "https://www.x.com/mouscase",
+        "youtube": ""
+      },
+      "ttfbMs": 988,
+      "externalScripts": 27,
+      "updatedAt": "2026-12-16 13:40:15"
+    },
+    {
       "domain": "nativecos.com",
       "url": "https://nativecos.com",
       "title": "Holiday Sale on Deodorant, Body & Hair Care | Native",
@@ -1334,6 +1477,54 @@
       "ttfbMs": 1794,
       "externalScripts": 31,
       "updatedAt": "2026-12-16 13:24:14"
+    },
+    {
+      "domain": "rouje.com",
+      "url": "https://rouje.com",
+      "title": "Rouje | Allure féminine et sensuelle - Née à Paris",
+      "themeName": "Rouje - [PROD]",
+      "currency": "EUR",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 120,
+      "estMaxUsd": 625,
+      "estSavingsUsd": 0,
+      "avgPrice": 147.89,
+      "sampledProducts": 250,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/rouje",
+        "tiktok": "https://www.tiktok.com/@rouje",
+        "facebook": "https://www.facebook.com/roujejeannedamas",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1622,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-16 13:40:47"
     },
     {
       "domain": "gorjana.com",
@@ -1566,6 +1757,148 @@
       "updatedAt": "2026-12-16 13:23:54"
     },
     {
+      "domain": "maidenhome.com",
+      "url": "https://maidenhome.com",
+      "title": "Maiden Home® Official Site | Discover the Collection",
+      "themeName": "Brand Refresh Prod (synced to github)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 60,
+      "estMaxUsd": 265,
+      "estSavingsUsd": 0,
+      "avgPrice": 5605.33,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Affirm BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 3,
+      "emailPreview": "tr***@maidenhome.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/maidenhome",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/maidenhome",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@maiden-home"
+      },
+      "ttfbMs": 415,
+      "externalScripts": 27,
+      "updatedAt": "2026-12-16 13:40:11"
+    },
+    {
+      "domain": "july.com",
+      "url": "https://july.com",
+      "title": "Luggage Bags & Travel Suitcases | July",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Meta Pixel",
+        "Google Analytics / GTM",
+        "Pinterest Tag"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "yo***@email.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/july",
+        "tiktok": "https://www.tiktok.com/@july",
+        "facebook": "https://www.facebook.com/julytravel",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1764,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-16 13:39:57"
+    },
+    {
+      "domain": "lofree.co",
+      "url": "https://lofree.co",
+      "title": "Lofree | Fun 2㎡ Designer for Mechanical Keyboard",
+      "themeName": "Lofree",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 65,
+      "estMaxUsd": 205,
+      "estSavingsUsd": 0,
+      "avgPrice": 73.07,
+      "sampledProducts": 122,
+      "oosPct": 8,
+      "apps": [
+        "Mailchimp",
+        "Privy",
+        "Judge.me Reviews",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 3,
+      "emailPreview": "su***@lofree.co",
+      "socials": {
+        "instagram": "https://www.instagram.com/lofree.co",
+        "tiktok": "https://www.tiktok.com/@lofree_official",
+        "facebook": "https://www.facebook.com/groups",
+        "twitter": "https://x.com/lofreeco",
+        "youtube": "https://www.youtube.com/channel/UC9C5RXNJ0bGnxebRGsNO6CA"
+      },
+      "ttfbMs": 1417,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-16 13:40:08"
+    },
+    {
       "domain": "simplemodern.com",
       "url": "https://simplemodern.com",
       "title": "Stylish Water Bottles, Travel Mugs, Food Storage, and Backpacks\n    \n    \n     – Simple Modern",
@@ -1707,6 +2040,55 @@
       "ttfbMs": 2376,
       "externalScripts": 25,
       "updatedAt": "2026-12-16 13:19:53"
+    },
+    {
+      "domain": "maap.cc",
+      "url": "https://maap.cc",
+      "title": "MAAP | Performance Cycling Apparel & Cycling Kits",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 80,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 399,
+      "estMaxUsd": 1499,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Zendesk",
+        "TikTok Pixel",
+        "Google Analytics / GTM",
+        "Pinterest Tag",
+        "Nosto Personalization"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/maap.cc",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/maap.cc",
+        "twitter": "https://twitter.com/maap_cc",
+        "youtube": "https://www.youtube.com/c/MAAP_Apparel"
+      },
+      "ttfbMs": 1744,
+      "externalScripts": 31,
+      "updatedAt": "2026-12-16 13:40:09"
     },
     {
       "domain": "glowrecipe.com",
@@ -2160,6 +2542,60 @@
       "updatedAt": "2026-12-15 20:39:07"
     },
     {
+      "domain": "misen.com",
+      "url": "https://misen.com",
+      "title": "Premium Kitchen Knives & Cookware | Misen",
+      "themeName": "Misen v1.6.7 ECI Sale Hero",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 523,
+      "estMaxUsd": 2458,
+      "estSavingsUsd": 0,
+      "avgPrice": 192.55,
+      "sampledProducts": 233,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Elevar Tracking",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (63 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/misenkitchen",
+        "tiktok": "https://www.tiktok.com/@misenkitchen",
+        "facebook": "https://facebook.com/misenkitchen",
+        "twitter": "https://twitter.com/misenkitchen",
+        "youtube": "https://www.youtube.com/@misenkitchen"
+      },
+      "ttfbMs": 1617,
+      "externalScripts": 63,
+      "updatedAt": "2026-12-16 13:40:14"
+    },
+    {
       "domain": "thursdayboots.com",
       "url": "https://thursdayboots.com",
       "title": "Thursday Boot Company | Handcrafted with Integrity",
@@ -2523,6 +2959,55 @@
       "updatedAt": "2026-12-15 14:53:45"
     },
     {
+      "domain": "graza.co",
+      "url": "https://graza.co",
+      "title": "GRAZA | High Quality Olive Oil\n | Graza",
+      "themeName": "baggy – production",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 314,
+      "estMaxUsd": 1449,
+      "estSavingsUsd": 0,
+      "avgPrice": 50.25,
+      "sampledProducts": 81,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Postscript SMS",
+        "Okendo Reviews",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@graza.co",
+      "socials": {
+        "instagram": "https://www.instagram.com/getgraza",
+        "tiktok": "https://www.tiktok.com/@getgraza",
+        "facebook": "https://www.facebook.com/getgraza",
+        "twitter": "https://twitter.com/getgraza",
+        "youtube": ""
+      },
+      "ttfbMs": 2382,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-16 13:39:28"
+    },
+    {
       "domain": "kytebaby.com",
       "url": "https://kytebaby.com",
       "title": "Kyte Baby | The Original Bamboo Sleep Bag™",
@@ -2623,6 +3108,58 @@
       "ttfbMs": 934,
       "externalScripts": 51,
       "updatedAt": "2026-12-15 16:15:07"
+    },
+    {
+      "domain": "manieredevoir.com",
+      "url": "https://manieredevoir.com",
+      "title": "MDV | Manière De Voir — For The Tastemakers.",
+      "themeName": "MDV Dec Home 20261204",
+      "currency": "GBP",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 334,
+      "estMaxUsd": 1409,
+      "estSavingsUsd": 0,
+      "avgPrice": 152.32,
+      "sampledProducts": 250,
+      "oosPct": 1,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (36 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/mdv",
+        "tiktok": "https://www.tiktok.com/@manieredevoir",
+        "facebook": "https://www.facebook.com/manieredevoirltd",
+        "twitter": "https://twitter.com/ManiereDeVoir",
+        "youtube": ""
+      },
+      "ttfbMs": 843,
+      "externalScripts": 36,
+      "updatedAt": "2026-12-16 13:40:10"
     },
     {
       "domain": "beyondyoga.com",
@@ -2782,6 +3319,55 @@
       "ttfbMs": 1115,
       "externalScripts": 27,
       "updatedAt": "2026-12-15 14:55:57"
+    },
+    {
+      "domain": "goruck.com",
+      "url": "https://goruck.com",
+      "title": "GORUCK | The Rucking Company | Rucksacks, Footwear, & Apparel",
+      "themeName": "SHOPIFY_STORE\\/master-us",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 334,
+      "estMaxUsd": 1299,
+      "estSavingsUsd": 0,
+      "avgPrice": 103.13,
+      "sampledProducts": 250,
+      "oosPct": 6,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Zendesk",
+        "Microsoft Clarity",
+        "Loop Returns",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "te***@goruck.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/goruck",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/GORUCK",
+        "twitter": "https://www.x.com/GORUCK",
+        "youtube": ""
+      },
+      "ttfbMs": 2409,
+      "externalScripts": 27,
+      "updatedAt": "2026-12-16 13:39:28"
     },
     {
       "domain": "nanit.com",
@@ -3187,6 +3773,54 @@
       "updatedAt": "2026-12-15 16:14:53"
     },
     {
+      "domain": "loopycases.com",
+      "url": "https://loopycases.com",
+      "title": "LoopyCases® | The Original Finger Grip Case to StoptheDrop® – Loopy®Cases",
+      "themeName": "loopycases.com\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 214,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 36.34,
+      "sampledProducts": 243,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Okendo Reviews",
+        "Microsoft Clarity",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/loopycases",
+        "tiktok": "https://www.tiktok.com/@loopycases",
+        "facebook": "https://www.facebook.com/LoopyCases",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@loopycases7118"
+      },
+      "ttfbMs": 1805,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-16 13:40:09"
+    },
+    {
       "domain": "cafune.ca",
       "url": "https://cafune.ca",
       "title": "CAFUNĒ | Specialty Coffee, Brewing Equipment & Accessories",
@@ -3286,6 +3920,57 @@
       "updatedAt": "2026-12-15 16:15:01"
     },
     {
+      "domain": "kinto-usa.com",
+      "url": "https://kinto-usa.com",
+      "title": "KINTO USA: Official site of Japanese tableware & lifestyle brand KINTO\n      \n      \n       – KINTO USA, Inc",
+      "themeName": "kinto-us.myshopify.com\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 250,
+      "estMaxUsd": 1000,
+      "estSavingsUsd": 0,
+      "avgPrice": 47.45,
+      "sampledProducts": 250,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Zendesk",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/kintousa",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/kintoUS",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1290,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-16 13:40:02"
+    },
+    {
       "domain": "sunski.com",
       "url": "https://sunski.com",
       "title": "Sunski | Modern Sunglasses for Outdoor Enthusiasts",
@@ -3338,6 +4023,58 @@
       "updatedAt": "2026-12-16 00:23:29"
     },
     {
+      "domain": "mcgeeandco.com",
+      "url": "https://mcgeeandco.com",
+      "title": "Create Beautiful Spaces for Inspired Living - McGee & Co.",
+      "themeName": "prestige\\/master",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 223,
+      "estMaxUsd": 948,
+      "estSavingsUsd": 0,
+      "avgPrice": 556.37,
+      "sampledProducts": 250,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "LoyaltyLion",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (51 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/mcgeeandco",
+        "tiktok": "https://www.tiktok.com/@studio.mcgee",
+        "facebook": "https://facebook.com/McGeeAndCo",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/StudioMcGeeDesign"
+      },
+      "ttfbMs": 870,
+      "externalScripts": 51,
+      "updatedAt": "2026-12-16 13:40:12"
+    },
+    {
       "domain": "davidprotein.com",
       "url": "https://davidprotein.com",
       "title": "David Protein",
@@ -3388,6 +4125,55 @@
       "ttfbMs": 839,
       "externalScripts": 111,
       "updatedAt": "2026-12-15 16:10:02"
+    },
+    {
+      "domain": "orbitkey.com",
+      "url": "https://orbitkey.com",
+      "title": "Clever Organisation for Better Living – Orbitkey",
+      "themeName": "Orbitkey | Christmas 2026",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 124,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 54.31,
+      "sampledProducts": 139,
+      "oosPct": 10,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/orbitkey",
+        "tiktok": "https://www.tiktok.com/@orbitkey",
+        "facebook": "https://www.facebook.com/orbitkey",
+        "twitter": "https://twitter.com/orbitkey",
+        "youtube": ""
+      },
+      "ttfbMs": 8316,
+      "externalScripts": 33,
+      "updatedAt": "2026-12-16 13:40:25"
     },
     {
       "domain": "branchfurniture.com",
@@ -3790,6 +4576,57 @@
       "ttfbMs": 709,
       "externalScripts": 25,
       "updatedAt": "2026-12-15 22:38:25"
+    },
+    {
+      "domain": "perfectsnacks.com",
+      "url": "https://perfectsnacks.com",
+      "title": "Perfect Snacks",
+      "themeName": "perfectsnacks.com\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 144,
+      "estMaxUsd": 749,
+      "estSavingsUsd": 0,
+      "avgPrice": 28.18,
+      "sampledProducts": 27,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/feelgooddietitian",
+        "tiktok": "https://www.tiktok.com/@perfectbar",
+        "facebook": "https://www.facebook.com/perfectbar.co",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1381,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-16 13:40:34"
     },
     {
       "domain": "pescience.com",
@@ -5000,6 +5837,61 @@
       "updatedAt": "2026-12-16 00:22:54"
     },
     {
+      "domain": "roka.com",
+      "url": "https://roka.com",
+      "title": "ROKA: Performance Sunglasses, Eyewear & Apparel",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 74,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 584,
+      "estMaxUsd": 1349,
+      "estSavingsUsd": 0,
+      "avgPrice": 114.54,
+      "sampledProducts": 250,
+      "oosPct": 2,
+      "apps": [
+        "Klaviyo",
+        "Hotjar",
+        "Google Analytics / GTM",
+        "Northbeam Attribution"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/roka",
+        "tiktok": "https://www.tiktok.com/@roka",
+        "facebook": "https://www.facebook.com/ROKA",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1614,
+      "externalScripts": 13,
+      "updatedAt": "2026-12-16 13:40:46"
+    },
+    {
       "domain": "apothekary.co",
       "url": "https://apothekary.co",
       "title": "https://apothekary.co",
@@ -5151,9 +6043,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 898,
+      "ttfbMs": 679,
       "externalScripts": 10,
-      "updatedAt": "2026-12-16 13:18:29"
+      "updatedAt": "2026-12-16 13:39:51"
     },
     {
       "domain": "nvgtn.com",
@@ -5208,6 +6100,63 @@
       "updatedAt": "2026-12-15 14:53:42"
     },
     {
+      "domain": "outerknown.com",
+      "url": "https://outerknown.com",
+      "title": "Outerknown | Born In The Ocean To Feel Better Everywhere",
+      "themeName": "RC 12.07.26 - ADA Fixes",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 10,
+      "estMinUsd": 1033,
+      "estMaxUsd": 3958,
+      "estSavingsUsd": 0,
+      "avgPrice": 88.4,
+      "sampledProducts": 250,
+      "oosPct": 20,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Nosto Personalization",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App",
+        "Tapcart Mobile App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/outerknown",
+        "tiktok": "https://www.tiktok.com/@outerknown_official",
+        "facebook": "https://www.facebook.com/oknwn",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1233,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-16 13:40:24"
+    },
+    {
       "domain": "spiritualgangster.com",
       "url": "https://spiritualgangster.com",
       "title": "Shop Women's Activewear Yoga Wear and Spiritual Clothing | Spiritual Gangster",
@@ -5260,6 +6209,114 @@
       "ttfbMs": 1493,
       "externalScripts": 31,
       "updatedAt": "2026-12-16 00:23:08"
+    },
+    {
+      "domain": "kuiu.com",
+      "url": "https://kuiu.com",
+      "title": "KUIU | Performance Hunting Gear & Clothing",
+      "themeName": "KUIU Current | 12\\/11 12 AM",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 802,
+      "estMaxUsd": 2007,
+      "estSavingsUsd": 0,
+      "avgPrice": 79.38,
+      "sampledProducts": 250,
+      "oosPct": 35,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App",
+        "Searchspring",
+        "PushOwl Web Push"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (35% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 5,
+      "emailPreview": "se***@kuiu.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/kuiu_official",
+        "tiktok": "https://www.tiktok.com/@kuiu_official",
+        "facebook": "https://www.facebook.com/KUIUultralight",
+        "twitter": "https://x.com/KUIU",
+        "youtube": ""
+      },
+      "ttfbMs": 1461,
+      "externalScripts": 16,
+      "updatedAt": "2026-12-16 13:40:02"
+    },
+    {
+      "domain": "matchabar.co",
+      "url": "https://matchabar.co",
+      "title": "MatchaBar",
+      "themeName": "MatchaBar 2.1 [rebuy checkout] [9\\/9\\/25]",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 7,
+      "estMinUsd": 513,
+      "estMaxUsd": 1828,
+      "estSavingsUsd": 0,
+      "avgPrice": 27.42,
+      "sampledProducts": 8,
+      "oosPct": 25,
+      "apps": [
+        "Klaviyo",
+        "Loox Reviews",
+        "Skio Subscriptions",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (25% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/hustle",
+        "tiktok": "https://www.tiktok.com/@matchabarhustle",
+        "facebook": "https://www.facebook.com/HustleByMatchaBar",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 971,
+      "externalScripts": 27,
+      "updatedAt": "2026-12-16 13:40:10"
     },
     {
       "domain": "summerfridays.com",
@@ -5365,6 +6422,59 @@
       "ttfbMs": 1193,
       "externalScripts": 22,
       "updatedAt": "2026-12-15 14:53:48"
+    },
+    {
+      "domain": "helinox.com",
+      "url": "https://helinox.com",
+      "title": "Helinox Official | Ultra Lightweight Outdoor Gear",
+      "themeName": "Gift_Guide_Dec_1_2026",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 283,
+      "estMaxUsd": 1408,
+      "estSavingsUsd": 0,
+      "avgPrice": 94.6,
+      "sampledProducts": 160,
+      "oosPct": 20,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "jo***@helinox.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/helinox",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/Helinox",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 773,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-16 13:39:51"
     },
     {
       "domain": "eachandevery.com",
@@ -5831,6 +6941,109 @@
       "updatedAt": "2026-12-16 13:24:20"
     },
     {
+      "domain": "matadorup.com",
+      "url": "https://matadorup.com",
+      "title": "Matador Travel Equipment",
+      "themeName": "LIVE (DON'T UNPUBLISH)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 159,
+      "estMaxUsd": 764,
+      "estSavingsUsd": 0,
+      "avgPrice": 128.63,
+      "sampledProducts": 197,
+      "oosPct": 50,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (50% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/matadorequipment",
+        "tiktok": "https://www.tiktok.com/@matadorequipment",
+        "facebook": "https://www.facebook.com/MatadorTravelEquipment",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCt74XhA7X0Q6EojB3AhoRtg"
+      },
+      "ttfbMs": 1166,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-16 13:40:11"
+    },
+    {
+      "domain": "memobottle.com",
+      "url": "https://memobottle.com",
+      "title": "memobottle™ | Slim premium reusable water bottles",
+      "themeName": "BF BAU Main Sale Banner + memobento PDP",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "estSavingsUsd": 0,
+      "avgPrice": 43.1,
+      "sampledProducts": 162,
+      "oosPct": 28,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Meta Pixel",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "in***@theflank.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/memobottle",
+        "tiktok": "https://www.tiktok.com/@memobottleaustralia",
+        "facebook": "https://www.facebook.com/memobottle",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 999,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-16 13:40:12"
+    },
+    {
       "domain": "lalo.com",
       "url": "https://lalo.com",
       "title": "LALO – LALO USA",
@@ -6028,6 +7241,55 @@
       "ttfbMs": 814,
       "externalScripts": 26,
       "updatedAt": "2026-12-15 16:14:59"
+    },
+    {
+      "domain": "karaskustoms.com",
+      "url": "https://karaskustoms.com",
+      "title": "Karas Pen Co",
+      "themeName": "Updated copy of Updated copy of Concept",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 73,
+      "grade": "B",
+      "appsCount": 2,
+      "estMinUsd": 15,
+      "estMaxUsd": 15,
+      "estSavingsUsd": 0,
+      "avgPrice": 85.84,
+      "sampledProducts": 47,
+      "oosPct": 6,
+      "apps": [
+        "Judge.me Reviews",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/karaspencov2",
+        "tiktok": "https://www.tiktok.com/@karaspencompany",
+        "facebook": "https://www.facebook.com/karaskustoms",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@KarasPenCompany"
+      },
+      "ttfbMs": 1724,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-16 13:39:57"
     },
     {
       "domain": "cadenlane.com",
@@ -6922,6 +8184,58 @@
       "updatedAt": "2026-12-16 00:23:36"
     },
     {
+      "domain": "loandsons.com",
+      "url": "https://loandsons.com",
+      "title": "Travel Bags Designed Thoughtfully & Sustainably Made - Lo & Sons",
+      "themeName": "Summer Kickoff Sale 2026 - Pitch 4.1.5",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 274,
+      "estMaxUsd": 1099,
+      "estSavingsUsd": 0,
+      "avgPrice": 179.77,
+      "sampledProducts": 139,
+      "oosPct": 14,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Elevar Tracking",
+        "Shop Pay / Shop App",
+        "Shopify Inbox Chat"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (59 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@loandsons.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/loandsons",
+        "tiktok": "https://www.tiktok.com/@lo_and_sons",
+        "facebook": "https://www.facebook.com/loandsons",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2489,
+      "externalScripts": 59,
+      "updatedAt": "2026-12-16 13:40:06"
+    },
+    {
       "domain": "peachandlily.com",
       "url": "https://peachandlily.com",
       "title": "Peach & Lily | Korean Skin Care and K-Beauty Products",
@@ -6973,6 +8287,59 @@
       "ttfbMs": 1865,
       "externalScripts": 74,
       "updatedAt": "2026-12-15 22:38:29"
+    },
+    {
+      "domain": "lodgecastiron.com",
+      "url": "https://lodgecastiron.com",
+      "title": "Lodge Cast Iron | USA Made Cookware, Bakeware, Pans & More",
+      "themeName": "shopify-lodge-cast-iron\\/theme-concept",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 6,
+      "estMinUsd": 348,
+      "estMaxUsd": 998,
+      "estSavingsUsd": 0,
+      "avgPrice": 41.69,
+      "sampledProducts": 250,
+      "oosPct": 7,
+      "apps": [
+        "Attentive SMS",
+        "LoyaltyLion",
+        "Hotjar",
+        "Google Analytics / GTM",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "in***@lodgecastiron.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/lodgecastiron",
+        "tiktok": "https://www.tiktok.com/@lodgecastiron",
+        "facebook": "https://www.facebook.com/LodgeCastIron",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1832,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-16 13:40:09"
     },
     {
       "domain": "pipettebaby.com",
@@ -8183,6 +9550,62 @@
       "updatedAt": "2026-12-15 20:36:14"
     },
     {
+      "domain": "paravel.com",
+      "url": "https://paravel.com",
+      "title": "Paravel | The New Era of Classic American Travel",
+      "themeName": "Paravel - Production",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 274,
+      "estMaxUsd": 1099,
+      "estSavingsUsd": 0,
+      "avgPrice": 597.83,
+      "sampledProducts": 57,
+      "oosPct": 100,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Microsoft Clarity",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (40 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "cu***@paravel.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/paravelofficial",
+        "tiktok": "https://www.tiktok.com/@paravelofficial",
+        "facebook": "https://www.facebook.com/paravelofficial",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@ParavelOfficial"
+      },
+      "ttfbMs": 836,
+      "externalScripts": 40,
+      "updatedAt": "2026-12-16 13:40:17"
+    },
+    {
       "domain": "fellowproducts.com",
       "url": "https://fellowproducts.com",
       "title": "Fellow - Everyday Magic.™",
@@ -8395,6 +9818,58 @@
       "updatedAt": "2026-12-15 14:55:27"
     },
     {
+      "domain": "hedleyandbennett.com",
+      "url": "https://hedleyandbennett.com",
+      "title": "Hedley & Bennett",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 124,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 119.72,
+      "sampledProducts": 250,
+      "oosPct": 48,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Pinterest Tag"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (48% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "in***@hedleyb.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/hedleyandbennett",
+        "tiktok": "https://www.tiktok.com/@hedleyandbennett",
+        "facebook": "https://www.facebook.com/hedleyandbennett",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 3088,
+      "externalScripts": 2,
+      "updatedAt": "2026-12-16 13:39:53"
+    },
+    {
       "domain": "andar.com",
       "url": "https://andar.com",
       "title": "Every Day Carry | Leather Goods | Andar",
@@ -8501,6 +9976,62 @@
       "ttfbMs": 1739,
       "externalScripts": 16,
       "updatedAt": "2026-12-15 20:36:36"
+    },
+    {
+      "domain": "knockaround.com",
+      "url": "https://knockaround.com",
+      "title": "Knockaround® | Affordable Sunglasses from San Diego",
+      "themeName": "knockaround\\/live",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 159,
+      "estMaxUsd": 859,
+      "estSavingsUsd": 0,
+      "avgPrice": 21.99,
+      "sampledProducts": 111,
+      "oosPct": 5,
+      "apps": [
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/knockaround",
+        "tiktok": "https://www.tiktok.com/@knockaroundsunglasses",
+        "facebook": "https://www.facebook.com/knockaround",
+        "twitter": "https://twitter.com/knockaround",
+        "youtube": ""
+      },
+      "ttfbMs": 1676,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-16 13:40:02"
     },
     {
       "domain": "demellierlondon.com",
@@ -8614,6 +10145,62 @@
       "updatedAt": "2026-12-15 14:53:46"
     },
     {
+      "domain": "hukitchen.com",
+      "url": "https://hukitchen.com",
+      "title": "Organic Chocolate and Snacks | Hu Kitchen",
+      "themeName": "shopify-theme\\/shopify",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "estSavingsUsd": 0,
+      "avgPrice": 37.57,
+      "sampledProducts": 28,
+      "oosPct": 89,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (89% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@hukitchen.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/hukitchen",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/HuKitchen",
+        "twitter": "https://twitter.com/hukitchen",
+        "youtube": "https://www.youtube.com/channel/UCP7dyaZBHPSaBjvAQbc2oFg"
+      },
+      "ttfbMs": 410,
+      "externalScripts": 16,
+      "updatedAt": "2026-12-16 13:39:54"
+    },
+    {
       "domain": "rhodeskin.com",
       "url": "https://rhodeskin.com",
       "title": "rhode skin by hailey rhode bieber",
@@ -8716,6 +10303,57 @@
       "ttfbMs": 1546,
       "externalScripts": 58,
       "updatedAt": "2026-12-15 14:55:53"
+    },
+    {
+      "domain": "lesserevil.com",
+      "url": "https://lesserevil.com",
+      "title": "LesserEvil Snacks | The Upgrade Your Pantry Deserves",
+      "themeName": "lesserevil-shopify-theme\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 64,
+      "estMaxUsd": 549,
+      "estSavingsUsd": 0,
+      "avgPrice": 5.31,
+      "sampledProducts": 27,
+      "oosPct": 93,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (93% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/lesserevilsnacks",
+        "tiktok": "https://www.tiktok.com/@lesserevilsnacks",
+        "facebook": "https://www.facebook.com/LesserEvilSnacks",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1952,
+      "externalScripts": 12,
+      "updatedAt": "2026-12-16 13:40:06"
     },
     {
       "domain": "joovv.com",
@@ -8829,6 +10467,62 @@
       "updatedAt": "2026-12-15 20:36:39"
     },
     {
+      "domain": "keychron.com",
+      "url": "https://keychron.com",
+      "title": "Keychron | Custom Mechanical Keyboards for Mac, Windows and Phones",
+      "themeName": "dev-enterprise230_keychron",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 84,
+      "estMaxUsd": 364,
+      "estSavingsUsd": 0,
+      "avgPrice": 104.16,
+      "sampledProducts": 250,
+      "oosPct": 28,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "PageFly",
+        "Microsoft Clarity",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (52 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/keychron",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/keychron",
+        "twitter": "https://twitter.com/KeychronMK",
+        "youtube": "https://www.youtube.com/@KeychronKeyboard"
+      },
+      "ttfbMs": 1489,
+      "externalScripts": 52,
+      "updatedAt": "2026-12-16 13:40:04"
+    },
+    {
       "domain": "rothys.com",
       "url": "https://rothys.com",
       "title": "Rothy's | Washable Shoes & Bags For Women, Men & Kids",
@@ -8933,6 +10627,109 @@
       "ttfbMs": 1044,
       "externalScripts": 56,
       "updatedAt": "2026-12-15 16:15:07"
+    },
+    {
+      "domain": "ironflask.com",
+      "url": "https://ironflask.com",
+      "title": "Shop Insulated Water Bottles in Stainless Steel | Iron Flask",
+      "themeName": "IRO CYBER MONDAY 11-30 extra 10pct over 30",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 14.68,
+      "sampledProducts": 15,
+      "oosPct": 20,
+      "apps": [
+        "Klaviyo",
+        "Microsoft Clarity",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1780,
+      "externalScripts": 19,
+      "updatedAt": "2026-12-16 13:39:55"
+    },
+    {
+      "domain": "hario-usa.com",
+      "url": "https://hario-usa.com",
+      "title": "Hario USA",
+      "themeName": "Happy Hariodays",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 15,
+      "estMaxUsd": 15,
+      "estSavingsUsd": 0,
+      "avgPrice": 44.59,
+      "sampledProducts": 227,
+      "oosPct": 11,
+      "apps": [
+        "Judge.me Reviews",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/hariousa",
+        "tiktok": "https://tiktok.com/@hariousa",
+        "facebook": "https://www.facebook.com/people",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@HarioUSA"
+      },
+      "ttfbMs": 2448,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-16 13:39:31"
     },
     {
       "domain": "chubbiesshorts.com",
@@ -9449,6 +11246,58 @@
       "updatedAt": "2026-12-15 20:39:31"
     },
     {
+      "domain": "madeincookware.com",
+      "url": "https://madeincookware.com",
+      "title": "Professional-Quality Cookware, Non Stick, Carbon Steel, and Knives - Made In",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/madein",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/madeincookware",
+        "twitter": "https://twitter.com/madeincookware",
+        "youtube": "https://www.youtube.com/channel/UC7DtPpBFDPilyPLVQUa2SQw"
+      },
+      "ttfbMs": 502,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-16 13:40:11"
+    },
+    {
       "domain": "knix.com",
       "url": "https://knix.com",
       "title": "Buy The Most Comfortable Wireless Bras & Seamless Underwear Online\n – Knix",
@@ -9664,6 +11513,65 @@
       "ttfbMs": 2539,
       "externalScripts": 58,
       "updatedAt": "2026-12-15 20:36:47"
+    },
+    {
+      "domain": "roark.com",
+      "url": "https://roark.com",
+      "title": "Roark Adventure-Ready Men's & Women's Clothing – Tops, Bottoms & Gear",
+      "themeName": "Christmas Timer | 12\\/16-12\\/19",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 65,
+      "grade": "C",
+      "appsCount": 8,
+      "estMinUsd": 360,
+      "estMaxUsd": 1460,
+      "estSavingsUsd": 0,
+      "avgPrice": 53.87,
+      "sampledProducts": 248,
+      "oosPct": 1,
+      "apps": [
+        "Klaviyo",
+        "Postscript SMS",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Pinterest Tag",
+        "Loop Returns",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (42 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/roark",
+        "tiktok": "https://www.tiktok.com/@roarkrevival",
+        "facebook": "https://www.facebook.com/RoarkRevival",
+        "twitter": "https://twitter.com/Roarkrevival",
+        "youtube": "https://www.youtube.com/@RoarkRevival"
+      },
+      "ttfbMs": 2228,
+      "externalScripts": 42,
+      "updatedAt": "2026-12-16 13:40:43"
     },
     {
       "domain": "igkhair.com",
@@ -10452,6 +12360,60 @@
       "updatedAt": "2026-12-15 22:37:52"
     },
     {
+      "domain": "meshki.com.au",
+      "url": "https://meshki.com.au",
+      "title": "https://meshki.com.au",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 207.27,
+      "sampledProducts": 250,
+      "oosPct": 2,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 780,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-16 13:40:12"
+    },
+    {
       "domain": "mvmt.com",
       "url": "https://mvmt.com",
       "title": "MVMT Watches, Eyewear & Accessories | 95K+ 5-Star Reviews",
@@ -10664,6 +12626,59 @@
       "ttfbMs": 953,
       "externalScripts": 26,
       "updatedAt": "2026-12-16 13:23:10"
+    },
+    {
+      "domain": "ippodotea.com",
+      "url": "https://ippodotea.com",
+      "title": "Ippodo Tea – Kyoto Matcha and Japanese Green Tea (USA & CA)",
+      "themeName": "Ippodo Tea 4.0",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 63,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 15,
+      "estMaxUsd": 15,
+      "estSavingsUsd": 0,
+      "avgPrice": 57.04,
+      "sampledProducts": 93,
+      "oosPct": 17,
+      "apps": [
+        "Judge.me Reviews",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "sh***@ippodotea.com",
+      "socials": {
+        "instagram": "https://instagram.com/ippodoteausa",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/IPPODOTEA.NY",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 820,
+      "externalScripts": 10,
+      "updatedAt": "2026-12-16 13:39:54"
     },
     {
       "domain": "taftclothing.com",
@@ -11501,6 +13516,62 @@
       "updatedAt": "2026-12-15 20:39:15"
     },
     {
+      "domain": "jackery.com",
+      "url": "https://jackery.com",
+      "title": "Jackery® | No.1 Solar Generator Brand & Essential Home Backup",
+      "themeName": "US3.0\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 115,
+      "estMaxUsd": 515,
+      "estSavingsUsd": 0,
+      "avgPrice": 1005.87,
+      "sampledProducts": 158,
+      "oosPct": 53,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Zendesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (53% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (76 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 5,
+      "emailPreview": "he***@jackery.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/jackeryusa",
+        "tiktok": "https://www.tiktok.com/@jackery.inc",
+        "facebook": "https://www.facebook.com/jackery.inc",
+        "twitter": "https://twitter.com/jackeryinc",
+        "youtube": "https://www.youtube.com/c/JackeryInc"
+      },
+      "ttfbMs": 2768,
+      "externalScripts": 76,
+      "updatedAt": "2026-12-16 13:39:58"
+    },
+    {
       "domain": "aloyoga.com",
       "url": "https://aloyoga.com",
       "title": "ALO | Yoga leggings, clothes, and accessories for studio to street",
@@ -11990,6 +14061,111 @@
       "updatedAt": "2026-12-15 16:15:01"
     },
     {
+      "domain": "polene-paris.com",
+      "url": "https://polene-paris.com",
+      "title": "Polène - Maison de Maroquinerie Parisienne | E-shop\n\n\t\t\t\t\n– Polène FR",
+      "themeName": "polene\\/store\\/polene-paris",
+      "currency": "EUR",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 2,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 335.78,
+      "sampledProducts": 250,
+      "oosPct": 20,
+      "apps": [
+        "Klaviyo",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "co***@polene-paris.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/polene_paris",
+        "tiktok": "https://www.tiktok.com/@polene_paris",
+        "facebook": "https://www.facebook.com/poleneparis",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@polene-paris"
+      },
+      "ttfbMs": 2538,
+      "externalScripts": 16,
+      "updatedAt": "2026-12-16 13:40:35"
+    },
+    {
+      "domain": "revivalrugs.com",
+      "url": "https://revivalrugs.com",
+      "title": "Revival Rugs | Better Rugs, Made With Intention.",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 1,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 2702.79,
+      "sampledProducts": 250,
+      "oosPct": 100,
+      "apps": [
+        "Klaviyo"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "he***@revivalrugs.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/revivalrugs",
+        "tiktok": "https://www.tiktok.com/@revivalrugs",
+        "facebook": "https://www.facebook.com/revivalrugs",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@revivalrugs"
+      },
+      "ttfbMs": 2885,
+      "externalScripts": 5,
+      "updatedAt": "2026-12-16 13:40:44"
+    },
+    {
       "domain": "ruggable.com",
       "url": "https://ruggable.com",
       "title": "Washable Rugs & Washable Area Rugs by Ruggable | Ruggable US",
@@ -12306,6 +14482,58 @@
       "updatedAt": "2026-12-16 13:18:59"
     },
     {
+      "domain": "pela.earth",
+      "url": "https://pela.earth",
+      "title": "Kitchen Countertop Food Recycler | Lomi",
+      "themeName": "FM 1.3 | BFCM OTP discounting",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 59,
+      "grade": "C",
+      "appsCount": 9,
+      "estMinUsd": 993,
+      "estMaxUsd": 2998,
+      "estSavingsUsd": 120,
+      "avgPrice": 149.49,
+      "sampledProducts": 32,
+      "oosPct": 3,
+      "apps": [
+        "Klaviyo",
+        "Mailchimp",
+        "Attentive SMS",
+        "Postscript SMS",
+        "Yotpo",
+        "Microsoft Clarity",
+        "Northbeam Attribution",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 2,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/getlomi",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1753,
+      "externalScripts": 22,
+      "updatedAt": "2026-12-16 13:40:34"
+    },
+    {
       "domain": "antler.com",
       "url": "https://antler.com",
       "title": "Antler® Luggage Store | Premium Suitcases & Travel Bags\n – Antler USA",
@@ -12473,6 +14701,62 @@
       "ttfbMs": 1945,
       "externalScripts": 45,
       "updatedAt": "2026-12-16 00:22:53"
+    },
+    {
+      "domain": "rumpl.com",
+      "url": "https://rumpl.com",
+      "title": "Rumpl Outdoor Blankets | Made for Whatever Unfolds.",
+      "themeName": "Rumpl\\/Main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 59,
+      "grade": "C",
+      "appsCount": 9,
+      "estMinUsd": 473,
+      "estMaxUsd": 2258,
+      "estSavingsUsd": 100,
+      "avgPrice": 83.55,
+      "sampledProducts": 121,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Postscript SMS",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (44 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 1,
+      "emailsCount": 1,
+      "emailPreview": "in***@rumpl.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/gorumpl",
+        "tiktok": "https://www.tiktok.com/@rumpl",
+        "facebook": "https://www.facebook.com/gorumpl",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@Gorumpl"
+      },
+      "ttfbMs": 2222,
+      "externalScripts": 44,
+      "updatedAt": "2026-12-16 13:40:46"
     },
     {
       "domain": "theinkeylist.com",
@@ -13517,6 +15801,66 @@
       "updatedAt": "2026-12-15 20:39:52"
     },
     {
+      "domain": "representclo.com",
+      "url": "https://representclo.com",
+      "title": "Luxury British Streetwear | Official US Store®\n        | REPRESENT",
+      "themeName": "represent-us\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 9,
+      "estMinUsd": 888,
+      "estMaxUsd": 2847,
+      "estSavingsUsd": 250,
+      "avgPrice": 181.74,
+      "sampledProducts": 250,
+      "oosPct": 33,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Zendesk",
+        "LoyaltyLion",
+        "Microsoft Clarity",
+        "Elevar Tracking",
+        "Shop Pay / Shop App",
+        "Trustpilot Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (33% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (48 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 3,
+      "emailPreview": "in***@representclothing.co.uk",
+      "socials": {
+        "instagram": "https://www.instagram.com/representclo",
+        "tiktok": "https://www.tiktok.com/@representclo",
+        "facebook": "https://www.facebook.com/Representclo",
+        "twitter": "https://x.com/representclo",
+        "youtube": "https://www.youtube.com/@representclo"
+      },
+      "ttfbMs": 872,
+      "externalScripts": 48,
+      "updatedAt": "2026-12-16 13:40:41"
+    },
+    {
       "domain": "saltandstone.com",
       "url": "https://saltandstone.com",
       "title": "SALT & STONE - Aluminum-Free Deodorant, Body & Skincare",
@@ -13571,6 +15915,124 @@
       "ttfbMs": 2434,
       "externalScripts": 30,
       "updatedAt": "2026-12-15 22:38:46"
+    },
+    {
+      "domain": "ohpolly.co.uk",
+      "url": "https://ohpolly.co.uk",
+      "title": "Oh Polly Official Site │ Elevate Every Occasion\n– Oh Polly UK",
+      "themeName": "Oh Polly UK by BAO Production 16\\/26",
+      "currency": "GBP",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 8,
+      "estMinUsd": 782,
+      "estMaxUsd": 2546,
+      "estSavingsUsd": 250,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Okendo Reviews",
+        "Zendesk",
+        "LoyaltyLion",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Nosto Personalization",
+        "Shop Pay / Shop App",
+        "Trustpilot Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (91 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/ohpolly",
+        "tiktok": "https://www.tiktok.com/@ohpolly",
+        "facebook": "",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCQwf9pTxhiZdGF6m2Ugcsag"
+      },
+      "ttfbMs": 1147,
+      "externalScripts": 91,
+      "updatedAt": "2026-12-16 13:40:24"
+    },
+    {
+      "domain": "luluandgeorgia.com",
+      "url": "https://luluandgeorgia.com",
+      "title": "Lulu and Georgia",
+      "themeName": "L+G \\u003c\\u003e Marqo | October 28",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 8,
+      "estMinUsd": 665,
+      "estMaxUsd": 2164,
+      "estSavingsUsd": 250,
+      "avgPrice": 1376.77,
+      "sampledProducts": 250,
+      "oosPct": 22,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Judge.me Reviews",
+        "Zendesk",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App",
+        "Trustpilot Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (22% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (44 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/luluandgeorgia",
+        "tiktok": "https://www.tiktok.com/@luluandgeorgia",
+        "facebook": "https://www.facebook.com/Luluandgeorgia",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1767,
+      "externalScripts": 44,
+      "updatedAt": "2026-12-16 13:40:09"
     },
     {
       "domain": "colourpop.com",
@@ -13921,6 +16383,64 @@
       "updatedAt": "2026-12-15 20:36:10"
     },
     {
+      "domain": "pasnormalstudios.com",
+      "url": "https://pasnormalstudios.com",
+      "title": "Pas Normal Studios | Premium Cycling Apparel",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 60,
+      "estMaxUsd": 360,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Klarna BNPL"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (42 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 5,
+      "emailPreview": "yo***@email.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/pasnormalstudios",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/pasnormalstudios",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/internationalcyclingclub"
+      },
+      "ttfbMs": 1995,
+      "externalScripts": 42,
+      "updatedAt": "2026-12-16 13:40:35"
+    },
+    {
       "domain": "awaytravel.com",
       "url": "https://awaytravel.com",
       "title": "Away: Built for modern travel",
@@ -14258,6 +16778,58 @@
       "updatedAt": "2026-12-15 20:35:38"
     },
     {
+      "domain": "roamluggage.com",
+      "url": "https://roamluggage.com",
+      "title": "ROAM Luggage - Premium Built-to-Order Luggage",
+      "themeName": "12_11_25 New Theme Launch",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 53,
+      "grade": "D",
+      "appsCount": 9,
+      "estMinUsd": 328,
+      "estMaxUsd": 1523,
+      "estSavingsUsd": 19,
+      "avgPrice": 490.61,
+      "sampledProducts": 155,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Judge.me Reviews",
+        "Okendo Reviews",
+        "Gorgias Helpdesk",
+        "Hotjar",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 2,
+      "emailsCount": 1,
+      "emailPreview": "su***@roamluggage.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/roamluggage",
+        "tiktok": "https://www.tiktok.com/@roamluggage",
+        "facebook": "https://www.facebook.com/roamluggage",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@roamluggage"
+      },
+      "ttfbMs": 2901,
+      "externalScripts": 34,
+      "updatedAt": "2026-12-16 13:40:43"
+    },
+    {
       "domain": "cafeducycliste.com",
       "url": "https://cafeducycliste.com",
       "title": "Premium Cycling & Outdoor Apparel | Café du Cycliste\n | TR",
@@ -14368,6 +16940,62 @@
       "ttfbMs": 961,
       "externalScripts": 35,
       "updatedAt": "2026-12-15 16:15:01"
+    },
+    {
+      "domain": "pitviper.com",
+      "url": "https://pitviper.com",
+      "title": "Pit Viper Sunglasses: The Optimal Blend of Style and Performance",
+      "themeName": "Release-2.7.4",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 52,
+      "grade": "D",
+      "appsCount": 9,
+      "estMinUsd": 243,
+      "estMaxUsd": 1208,
+      "estSavingsUsd": 0,
+      "avgPrice": 89.38,
+      "sampledProducts": 249,
+      "oosPct": 16,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Hotjar",
+        "Microsoft Clarity",
+        "TikTok Pixel",
+        "Google Analytics / GTM",
+        "Pinterest Tag",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (16% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/pitviper",
+        "tiktok": "https://www.tiktok.com/@pitvipersunglasses",
+        "facebook": "https://www.facebook.com/pitviperlifestyle",
+        "twitter": "https://twitter.com/pitvipershades",
+        "youtube": ""
+      },
+      "ttfbMs": 2663,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-16 13:40:35"
     },
     {
       "domain": "cometeer.com",
@@ -14545,6 +17173,62 @@
       "updatedAt": "2026-12-16 13:23:41"
     },
     {
+      "domain": "level8cases.com",
+      "url": "https://level8cases.com",
+      "title": "LEVEL8: Travel with Style",
+      "themeName": "Motion\\/线上主题",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 49,
+      "grade": "D",
+      "appsCount": 5,
+      "estMinUsd": 60,
+      "estMaxUsd": 349,
+      "estSavingsUsd": 20,
+      "avgPrice": 263.17,
+      "sampledProducts": 94,
+      "oosPct": 34,
+      "apps": [
+        "Omnisend",
+        "Mailchimp",
+        "PageFly",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (34% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/level8_official",
+        "tiktok": "https://www.tiktok.com/@level8cases",
+        "facebook": "https://www.facebook.com/Level8Group",
+        "twitter": "https://x.com/Level8Group",
+        "youtube": "https://www.youtube.com/@LEVEL8Luggage"
+      },
+      "ttfbMs": 2390,
+      "externalScripts": 34,
+      "updatedAt": "2026-12-16 13:40:06"
+    },
+    {
       "domain": "albaoptics.cc",
       "url": "https://albaoptics.cc",
       "title": "Alba Optics\n – albaoptics",
@@ -14660,6 +17344,64 @@
       "ttfbMs": 27150,
       "externalScripts": 0,
       "updatedAt": "2026-12-15 22:38:23"
+    },
+    {
+      "domain": "harney.com",
+      "url": "https://harney.com",
+      "title": "https://harney.com",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 48,
+      "grade": "D",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 38.25,
+      "sampledProducts": 250,
+      "oosPct": 21,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (21% of sampled catalog)"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 6,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1923,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-16 13:39:30"
     },
     {
       "domain": "higherdose.com",
