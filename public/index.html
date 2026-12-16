@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StorePulse — Shopify App Cost, Speed &amp; Competitor Analytics SaaS</title>
-  <meta name="description" content="Audit any Shopify store or compare against competitors in 3 seconds: detect 30+ apps & pixels, estimate monthly app spend, catch performance bottlenecks, and export white-label PDF reports." />
+  <title>StorePulse — Shopify App Cost, Theme, Speed &amp; Competitor Analytics SaaS</title>
+  <meta name="description" content="Audit any Shopify store or compare up to 5 stores in 3 seconds: detect 48+ apps & pixels, active Shopify theme, monthly app spend, live catalog pricing, and export white-label PDF reports." />
+  <meta property="og:title" content="StorePulse — 3-Second Shopify App Spend, Theme &amp; Speed Auditor" />
+  <meta property="og:description" content="Detect 48+ Shopify apps, active theme, monthly software spend, script bloat, and live catalog pricing across 280+ DTC brands." />
+  <meta property="og:image" content="https://storepulse-audit.vercel.app/api/og" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://storepulse-audit.vercel.app/api/og" />
   <style>
     :root {
       --bg:#090d16; --panel:#111827; --panel2:#0f1624; --border:#1f2b42;
@@ -91,9 +96,13 @@
     </nav>
 
     <section class="hero">
-      <div class="pill">Free 3-Second Shopify Tech-Stack, App Cost &amp; Performance Auditor</div>
-      <h1>Audit Any Shopify Store's App Spend, Conflicts &amp; Performance</h1>
-      <p>Detect 30+ installed apps &amp; pixels, benchmark head-to-head against a competitor, spot overlapping script bloat, and export clean PDF audit reports in seconds.</p>
+      <div class="pill">Free 3-Second Shopify Tech-Stack, Theme, App Cost &amp; Batch Auditor</div>
+      <h1>Audit Any Shopify Store's App Spend, Theme &amp; Performance</h1>
+      <p>Detect 48+ installed apps &amp; pixels, reveal active Shopify themes, benchmark up to 5 stores in batch mode, and export clean PDF/CSV audit reports in seconds.</p>
+      <div style="display:inline-flex;gap:6px;background:#0f1624;border:1px solid var(--border);padding:5px;border-radius:11px;margin-bottom:12px;">
+        <button type="button" id="tabSingle" onclick="switchMode('single')" style="background:var(--accent);color:#fff;border:none;padding:7px 15px;border-radius:8px;font-weight:700;cursor:pointer;font-size:0.86rem;">🔍 Single / 1v1 Audit</button>
+        <button type="button" id="tabBatch" onclick="switchMode('batch')" style="background:transparent;color:var(--muted);border:none;padding:7px 15px;border-radius:8px;font-weight:700;cursor:pointer;font-size:0.86rem;">⚡ Bulk Batch Mode (Up to 5 Free)</button>
+      </div>
       <form class="form-card" id="auditForm">
         <div class="input-row">
           <input id="storeInput" type="text" placeholder="Primary Store (e.g. allbirds.com)" required />
@@ -102,9 +111,20 @@
         </div>
         <div class="agency-row">
           <span>White-Label PDF Branding (Optional):</span>
-          <input id="agencyInput" type="text" placeholder="Prepared by: Your Agency Name" />
+          <input id="agencyInput" type="text" placeholder="Prepared by: Your Brand / Team" />
         </div>
       </form>
+      <div class="form-card" id="batchForm" style="display:none;text-align:left;">
+        <div style="font-size:0.86rem;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+          <span>Paste Shopify domains (comma or newline — <strong>up to 5 free per batch</strong>; 6–5,000 unlocked in Pro):</span>
+          <button type="button" onclick="loadSampleBatch()" style="background:#1e293b;border:1px solid #334155;color:#cbd5e1;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.8rem;">Load 5 Sample Brands</button>
+        </div>
+        <textarea id="batchInput" rows="3" placeholder="allbirds.com, gymshark.com, brooklinen.com, colourpop.com, ridge.com" style="width:100%;background:#0b1120;border:1px solid var(--border);color:var(--text);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:0.92rem;outline:none;"></textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;flex-wrap:wrap;gap:10px;">
+          <span style="font-size:0.82rem;color:#a5b4fc;">Need 300+ pre-audited brands immediately? <a href="/pricing" style="color:#4ade80;font-weight:700;">Download Full CSV ($29) →</a></span>
+          <button type="button" id="batchBtn" class="submit-btn" onclick="runBatchAudit()">Run Batch Audit (5 Free) →</button>
+        </div>
+      </div>
       <div class="demos">
         <span>Try live demo:</span>
         <button type="button" onclick="runDemo('allbirds.com','')">Audit allbirds.com</button>
@@ -114,6 +134,25 @@
     </section>
 
     <div id="status"></div>
+
+    <div id="batchReport" class="card section" style="display:none;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+        <h2 style="margin:0;">⚡ Multi-Store Batch Benchmark Results</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn" onclick="exportBatchCsv()">⬇ Export Batch CSV</button>
+          <a class="btn primary" href="/pricing">🔒 Unlock Unlimited Bulk + Full 280+ Brand Dataset ($29) →</a>
+        </div>
+      </div>
+      <div id="batchUpgradeNotice" class="alert" style="display:none;margin-bottom:12px;"></div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Store</th><th>Score</th><th>Theme</th><th>Est. App Spend</th><th>Apps Detected</th><th>Avg Price</th><th>OOS %</th><th>Bottlenecks</th></tr>
+          </thead>
+          <tbody id="batchRows"></tbody>
+        </table>
+      </div>
+    </div>
 
     <div id="report">
       <div class="print-header" id="printHeader"></div>
@@ -406,6 +445,87 @@ Live Interactive Report: ${window.location.origin}/?domain=${encodeURIComponent(
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = `storepulse-${lastAuditData.domain.replace(/^https?:\/\/(www\.)?/, '')}.json`;
+      a.click();
+    }
+
+    let lastBatchResults = [];
+    function switchMode(mode) {
+      const isBatch = mode === 'batch';
+      document.getElementById('auditForm').style.display = isBatch ? 'none' : 'block';
+      document.getElementById('batchForm').style.display = isBatch ? 'block' : 'none';
+      document.getElementById('tabSingle').style.background = isBatch ? 'transparent' : 'var(--accent)';
+      document.getElementById('tabSingle').style.color = isBatch ? 'var(--muted)' : '#fff';
+      document.getElementById('tabBatch').style.background = isBatch ? 'var(--accent)' : 'transparent';
+      document.getElementById('tabBatch').style.color = isBatch ? '#fff' : 'var(--muted)';
+    }
+
+    function loadSampleBatch() {
+      document.getElementById('batchInput').value = 'allbirds.com, gymshark.com, brooklinen.com, colourpop.com, ridge.com';
+    }
+
+    async function runBatchAudit() {
+      const raw = document.getElementById('batchInput').value || '';
+      const domains = [...new Set(raw.split(/[\n,;]+/).map(s => s.trim()).filter(Boolean))];
+      if (!domains.length) return;
+      const batchBtn = document.getElementById('batchBtn');
+      const notice = document.getElementById('batchUpgradeNotice');
+      const overLimit = domains.length > 5;
+      const slice = domains.slice(0, 5);
+
+      batchBtn.disabled = true;
+      batchBtn.textContent = `Auditing ${slice.length} stores...`;
+      statusEl.textContent = `Running parallel zero-browser audit across ${slice.length} Shopify storefronts...`;
+      reportEl.style.display = 'none';
+
+      try {
+        const settled = await Promise.all(slice.map(d => fetchAudit(d).catch(e => ({ ok: false, domain: d, error: e.message }))));
+        lastBatchResults = settled.filter(r => r && r.ok);
+        lastBatchResults.sort((a, b) => b.score - a.score);
+
+        if (overLimit) {
+          notice.style.display = 'block';
+          notice.innerHTML = `<h4>🔒 Free Batch Cap Reached (Audited first 5 of ${domains.length} stores)</h4><p>Unlock 5,000 monthly bulk API calls or download our complete pre-audited Shopify DTC dataset for <strong>$29</strong> on <a href="/pricing" style="color:#4ade80;font-weight:700;">StorePulse Pro</a>.</p>`;
+        } else {
+          notice.style.display = 'none';
+        }
+
+        document.getElementById('batchRows').innerHTML = lastBatchResults.map(r => {
+          const clean = r.domain.replace(/^https?:\/\/(www\.)?/, '');
+          return `<tr>
+            <td><a href="/?domain=${encodeURIComponent(clean)}" style="color:#fff;font-weight:700;">${esc(clean)}</a></td>
+            <td class="grade-${esc(r.grade)}"><strong>${r.score}/100 (${esc(r.grade)})</strong></td>
+            <td>${esc(r.themeName || 'Custom OS 2.0')}</td>
+            <td>$${r.appStack.estMinMonthlyUsd}–$${r.appStack.estMaxMonthlyUsd}/mo</td>
+            <td style="font-size:0.82rem;">${esc(r.appStack.apps.slice(0,4).map(a=>a.name).join(', ') || 'Minimal')}</td>
+            <td>${r.catalog.avgPrice ? '$' + r.catalog.avgPrice : '—'}</td>
+            <td>${r.catalog.outOfStockPct}%</td>
+            <td>${r.leaks.length} gaps</td>
+          </tr>`;
+        }).join('');
+
+        document.getElementById('batchReport').style.display = 'block';
+        statusEl.textContent = `✅ Batch audit completed (${lastBatchResults.length}/${slice.length} stores).`;
+      } finally {
+        batchBtn.disabled = false;
+        batchBtn.textContent = 'Run Batch Audit (5 Free) →';
+      }
+    }
+
+    function exportBatchCsv() {
+      if (!lastBatchResults.length) return;
+      const escCsv = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const hdr = 'domain,score,grade,theme,est_min_usd,est_max_usd,apps_count,apps,avg_price,oos_pct,bottlenecks';
+      const rows = lastBatchResults.map(r => [
+        r.domain.replace(/^https?:\/\/(www\.)?/, ''),
+        r.score, r.grade, r.themeName || 'Custom OS 2.0',
+        r.appStack.estMinMonthlyUsd, r.appStack.estMaxMonthlyUsd,
+        r.appStack.count, r.appStack.apps.map(a => a.name).join(' | '),
+        r.catalog.avgPrice ?? '', r.catalog.outOfStockPct, r.leaks.length
+      ].map(escCsv).join(','));
+      const blob = new Blob([[hdr, ...rows].join('\n')], { type: 'text/csv;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'storepulse-batch-audit.csv';
       a.click();
     }
 
