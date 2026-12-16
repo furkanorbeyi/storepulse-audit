@@ -70,6 +70,8 @@ function layout({ title, description, canonical, body, jsonLd }) {
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonical)}" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="${SITE_URL}/api/og${canonical.includes('/store/') ? '?domain=' + encodeURIComponent(canonical.split('/store/')[1]) : ''}" />
+  <meta name="twitter:card" content="summary_large_image" />
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
   <style>
     :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; --warn:#f59e0b; --danger:#ef4444; }
