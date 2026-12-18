@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2026 Shopify Profit Margin &amp; Transaction Fee Calculator | StorePulse</title>
+  <meta name="description" content="Free 2026 Shopify profit margin, payment processing fee, and break-even ROAS calculator for Shopify Basic, Grow, Advanced, and Plus plans." />
+  <link rel="canonical" href="https://storepulse-audit.vercel.app/tools/shopify-profit-calculator" />
+  <meta property="og:title" content="2026 Shopify Profit Margin &amp; Fee Calculator | StorePulse" />
+  <meta property="og:image" content="https://storepulse-audit.vercel.app/api/og" />
+  <style>
+    :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent2); text-decoration:none; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:16px 24px; border-bottom:1px solid var(--border); background:#0c1220; }
+    .nav-brand { font-weight:800; font-size:1.1rem; color:#fff; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:0.9rem; }
+    .wrap { max-width:960px; margin:0 auto; padding:36px 20px 70px; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    @media (max-width:740px) { .grid2 { grid-template-columns:1fr; } }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; margin-bottom:20px; }
+    label { display:block; font-size:0.84rem; color:var(--muted); margin:12px 0 5px; }
+    input, select { width:100%; background:#0c1220; border:1px solid #334155; color:#fff; padding:10px 12px; border-radius:8px; font-size:0.96rem; }
+    .kpi { background:#0c1220; border:1px solid var(--border); border-radius:10px; padding:14px; margin-bottom:10px; display:flex; justify-content:space-between; align-items:center; }
+    .kpi strong { font-size:1.25rem; }
+    .cta { background:linear-gradient(135deg,rgba(16,185,129,0.12),rgba(56,189,248,0.12)); border:1px solid rgba(16,185,129,0.4); border-radius:14px; padding:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+    .btn { background:var(--accent); color:#042f2e; padding:11px 18px; border-radius:9px; font-weight:800; }
+    footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:var(--muted); font-size:0.85rem; }
+    footer a { color:var(--muted); margin:0 10px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">⚡ StorePulse <span style="color:#10b981;font-size:0.8rem;">TOOLS</span></a>
+    <div class="nav-links">
+      <a href="/">Full Auditor</a>
+      <a href="/tools/shopify-theme-detector">Theme Detector</a>
+      <a href="/tools/shopify-app-detector">App Detector</a>
+      <a href="/directory">340+ Brand Directory</a>
+      <a href="/pricing" style="color:#34d399;font-weight:700;">Pro ($29)</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <h1 style="margin:0 0 8px;">2026 Shopify Profit Margin, Fee &amp; Break-Even ROAS Calculator</h1>
+    <p style="color:var(--muted);margin-top:0 0 24px;">Calculate exact per-order net profit, Shopify Payments fees, third-party gateway fees, and break-even ROAS across Shopify plans.</p>
+
+    <div class="grid2">
+      <div class="box">
+        <h2 style="margin-top:0;">Order &amp; Cost Inputs</h2>
+        <label>Shopify Plan</label>
+        <select id="plan" onchange="calc()">
+          <option value="2.9|0.30|2.0">Basic Shopify (2.9% + $0.30 · 2% 3rd-party)</option>
+          <option value="2.7|0.30|1.0">Shopify Grow (2.7% + $0.30 · 1% 3rd-party)</option>
+          <option value="2.5|0.30|0.6">Advanced Shopify (2.5% + $0.30 · 0.6% 3rd-party)</option>
+          <option value="2.25|0.30|0.2">Shopify Plus (2.25% + $0.30 · 0.2% 3rd-party)</option>
+        </select>
+        <label>Payment Processor</label>
+        <select id="gateway" onchange="calc()">
+          <option value="shopify">Shopify Payments (0% extra transaction fee)</option>
+          <option value="thirdparty">Third-Party Gateway (PayPal / External)</option>
+        </select>
+        <label>Selling Price + Shipping Charged ($)</label>
+        <input id="price" type="number" step="0.01" value="68.00" oninput="calc()" />
+        <label>Product COGS ($)</label>
+        <input id="cogs" type="number" step="0.01" value="18.00" oninput="calc()" />
+        <label>Shipping &amp; Packaging Cost ($)</label>
+        <input id="ship" type="number" step="0.01" value="6.50" oninput="calc()" />
+        <label>Ad Spend / CPA per Order ($)</label>
+        <input id="cpa" type="number" step="0.01" value="16.00" oninput="calc()" />
+        <label>Monthly Shopify App Stack Overhead per Order ($)</label>
+        <input id="appCost" type="number" step="0.01" value="1.50" oninput="calc()" />
+      </div>
+
+      <div class="box">
+        <h2 style="margin-top:0;">Live Profit Breakdown</h2>
+        <div class="kpi"><span>Net Profit per Order</span><strong id="outProfit" style="color:#34d399;">$0.00</strong></div>
+        <div class="kpi"><span>Net Profit Margin</span><strong id="outMargin" style="color:#38bdf8;">0%</strong></div>
+        <div class="kpi"><span>Total Shopify &amp; Card Fees</span><strong id="outFees">$0.00</strong></div>
+        <div class="kpi"><span>Break-Even ROAS (Before Ads)</span><strong id="outRoas">0.00x</strong></div>
+        <div class="kpi"><span>Monthly Net @ 500 Orders</span><strong id="outMonthly" style="color:#34d399;">$0</strong></div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <div>
+        <h3 style="margin:0 0 4px;">Are Overlapping Shopify Apps Secretly Eating Your Margin?</h3>
+        <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Audit your store free in 3 seconds to detect duplicate review, SMS, and heatmap scripts + estimate your monthly app bill.</p>
+      </div>
+      <a class="btn" href="/">Run Free 3-Sec Store Audit →</a>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">Home</a> <a href="/tools/shopify-theme-detector">Theme Detector</a> <a href="/tools/shopify-app-detector">App Detector</a> <a href="/directory">Directory</a> <a href="/pricing">Pricing</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a>
+  </footer>
+
+  <script>
+    function calc() {
+      const [pct, fixed, third] = document.getElementById('plan').value.split('|').map(Number);
+      const isThird = document.getElementById('gateway').value === 'thirdparty';
+      const price = Number(document.getElementById('price').value) || 0;
+      const cogs = Number(document.getElementById('cogs').value) || 0;
+      const ship = Number(document.getElementById('ship').value) || 0;
+      const cpa = Number(document.getElementById('cpa').value) || 0;
+      const appCost = Number(document.getElementById('appCost').value) || 0;
+
+      const cardFee = price > 0 ? (price * (pct / 100) + fixed) : 0;
+      const extraFee = isThird ? (price * (third / 100)) : 0;
+      const totalFees = cardFee + extraFee;
+      const preAdProfit = price - cogs - ship - appCost - totalFees;
+      const netProfit = preAdProfit - cpa;
+      const margin = price > 0 ? (netProfit / price) * 100 : 0;
+      const beRoas = preAdProfit > 0 ? price / preAdProfit : 0;
+
+      document.getElementById('outProfit').textContent = (netProfit >= 0 ? '$' : '-$') + Math.abs(netProfit).toFixed(2);
+      document.getElementById('outProfit').style.color = netProfit >= 0 ? '#34d399' : '#f87171';
+      document.getElementById('outMargin').textContent = margin.toFixed(1) + '%';
+      document.getElementById('outFees').textContent = '$' + totalFees.toFixed(2);
+      document.getElementById('outRoas').textContent = beRoas > 0 ? beRoas.toFixed(2) + 'x' : 'N/A';
+      document.getElementById('outMonthly').textContent = (netProfit >= 0 ? '$' : '-$') + Math.round(Math.abs(netProfit * 500)).toLocaleString();
+    }
+    calc();
+  </script>
+</body>
+</html>
