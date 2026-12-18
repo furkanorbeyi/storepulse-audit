@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Shopify App Detector (48+ Apps &amp; Spend Estimator) | StorePulse</title>
+  <meta name="description" content="Detect 48+ installed Shopify apps & pixels (Klaviyo, Yotpo, Gorgias, ReCharge, Elevar, Triple Whale, Attentive) and estimate monthly app stack cost in 3 seconds." />
+  <link rel="canonical" href="https://storepulse-audit.vercel.app/tools/shopify-app-detector" />
+  <meta property="og:title" content="Free Shopify App Detector &amp; Monthly Cost Estimator | StorePulse" />
+  <meta property="og:image" content="https://storepulse-audit.vercel.app/api/og" />
+  <style>
+    :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent2); text-decoration:none; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:16px 24px; border-bottom:1px solid var(--border); background:#0c1220; }
+    .nav-brand { font-weight:800; font-size:1.1rem; color:#fff; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:0.9rem; }
+    .wrap { max-width:920px; margin:0 auto; padding:36px 20px 70px; }
+    .hero { text-align:center; margin-bottom:28px; }
+    .hero h1 { font-size:clamp(1.7rem,4vw,2.5rem); margin:0 0 10px; }
+    .hero p { color:var(--muted); margin:0 auto 20px; max-width:680px; }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px; }
+    .row { display:flex; gap:10px; flex-wrap:wrap; }
+    input { flex:1; min-width:220px; background:#0c1220; border:1px solid #334155; color:#fff; padding:13px 14px; border-radius:10px; font-size:1rem; outline:none; }
+    button.primary { background:var(--accent); color:#042f2e; border:none; padding:13px 22px; border-radius:10px; font-weight:800; font-size:0.96rem; cursor:pointer; }
+    .apps-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; margin-top:14px; }
+    .chip { background:#0c1220; border:1px solid var(--border); border-radius:10px; padding:11px; display:flex; justify-content:space-between; font-size:0.9rem; }
+    footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:var(--muted); font-size:0.85rem; }
+    footer a { color:var(--muted); margin:0 10px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">⚡ StorePulse <span style="color:#10b981;font-size:0.8rem;">TOOLS</span></a>
+    <div class="nav-links">
+      <a href="/">Full Auditor</a>
+      <a href="/tools/shopify-theme-detector">Theme Detector</a>
+      <a href="/tools/shopify-profit-calculator">Fee Calculator</a>
+      <a href="/directory">340+ Brand Directory</a>
+      <a href="/pricing" style="color:#34d399;font-weight:700;">Pro ($29)</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>Free Shopify App Detector &amp; Monthly Stack Cost Estimator</h1>
+      <p>Reveal <strong>48+ installed Shopify apps &amp; tracking pixels</strong>, spot overlapping paid tools hurting speed, and estimate monthly SaaS app spend in 3 seconds.</p>
+      <div class="box">
+        <form id="appForm" class="row">
+          <input id="domainInput" type="text" placeholder="Enter any Shopify store (e.g. gymshark.com)" required />
+          <button id="scanBtn" class="primary" type="submit">Detect Installed Apps →</button>
+        </form>
+      </div>
+      <div id="status" style="color:#38bdf8;min-height:22px;"></div>
+    </div>
+
+    <div id="result" style="display:none;" class="box">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <h2 id="resTitle" style="margin:0;"></h2>
+          <div id="resSub" style="color:#34d399;font-weight:700;margin-top:4px;"></div>
+        </div>
+        <a id="fullLink" href="/" style="background:#10b981;color:#042f2e;padding:8px 14px;border-radius:8px;font-weight:700;font-size:0.88rem;">Full PDF &amp; Batch Audit →</a>
+      </div>
+      <div class="apps-grid" id="appsList"></div>
+    </div>
+
+    <div class="box">
+      <h2 style="margin-top:0;">48+ Shopify Apps &amp; Pixels Fingerprinted Automatically</h2>
+      <p style="color:var(--muted);">Email &amp; SMS (Klaviyo, Omnisend, Attentive, Postscript, Privy), Reviews &amp; UGC (Yotpo, Judge.me, Loox, Okendo, Stamped, Trustpilot), Subscriptions (ReCharge, Skio), Helpdesk (Gorgias, Zendesk, Intercom, Tidio, Shopify Inbox), Attribution &amp; Analytics (Triple Whale, Elevar, Northbeam, GA4, Hotjar, Clarity), Upsell &amp; Returns (Rebuy, Nosto, Loop Returns, ReturnGO), Search &amp; BNPL (Algolia, Searchspring, Klarna, Afterpay, Affirm, Shop Pay, Tapcart).</p>
+      <p style="margin-bottom:0;"><a href="/vs/store-leads-alternative">Compare StorePulse ($29) vs Store Leads ($250/mo) &amp; BuiltWith ($295/mo) →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">Home</a> <a href="/tools/shopify-theme-detector">Theme Detector</a> <a href="/tools/shopify-profit-calculator">Fee Calculator</a> <a href="/directory">Directory</a> <a href="/pricing">Pricing</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a>
+  </footer>
+
+  <script>
+    const input = document.getElementById('domainInput');
+    const statusEl = document.getElementById('status');
+    const resultEl = document.getElementById('result');
+    const btn = document.getElementById('scanBtn');
+    function esc(s) { return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+    async function run(dom) {
+      btn.disabled = true;
+      statusEl.textContent = `Scanning ${dom} for 48+ Shopify app signatures...`;
+      resultEl.style.display = 'none';
+      try {
+        const res = await fetch('/api/audit?url=' + encodeURIComponent(dom));
+        const d = await res.json();
+        if (!res.ok || !d.ok) throw new Error(d.error || 'Scan failed');
+        const clean = d.domain.replace(/^https?:\/\/(www\.)?/, '');
+        document.getElementById('resTitle').textContent = `${clean} — ${d.appStack.count} Apps Detected`;
+        document.getElementById('resSub').textContent = `Estimated Monthly App Spend: $${d.appStack.estMinMonthlyUsd} – $${d.appStack.estMaxMonthlyUsd}/month · Health Score: ${d.score}/100`;
+        document.getElementById('fullLink').href = `/?domain=${encodeURIComponent(clean)}`;
+        document.getElementById('appsList').innerHTML = (d.appStack.apps || []).length
+          ? d.appStack.apps.map(a => `<div class="chip"><span>${esc(a.name)}</span><span style="color:#34d399;font-weight:700;">${a.minUsd > 0 ? '$' + a.minUsd + '+/mo' : 'Free'}</span></div>`).join('')
+          : '<div style="color:#9ca3af;">No public app signatures detected.</div>';
+        resultEl.style.display = 'block';
+        statusEl.textContent = `✅ Scan completed in ${(d.performance.auditDurationMs / 1000).toFixed(1)}s`;
+      } catch (err) {
+        statusEl.textContent = 'Error: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+    document.getElementById('appForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (input.value.trim()) run(input.value.trim());
+    });
+  </script>
+</body>
+</html>
