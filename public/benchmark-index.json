@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:23:55.971Z",
+  "updatedAt": "2026-12-18T23:29:54.226Z",
   "brandsTracked": 342,
   "totalSeedPool": 617,
   "newlyDiscoveredSeeds": 0,
@@ -103,7 +103,50 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "domain": "thursdayboots.com",
+      "type": "price_shift",
+      "fromUsd": 7534.81,
+      "toUsd": 7867.59,
+      "detectedAt": "2026-12-18T23:29:41.292Z"
+    },
+    {
+      "domain": "thirdlove.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Loop Returns"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-18T23:29:41.854Z"
+    },
+    {
+      "domain": "roasexpert.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Meta Pixel",
+        "Google Analytics / GTM"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-18T23:29:48.130Z"
+    },
+    {
+      "domain": "vansh.nyc",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Google Analytics / GTM"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-18T23:29:49.756Z"
+    },
+    {
+      "domain": "verbproducts.com",
+      "type": "price_shift",
+      "fromUsd": 29.5,
+      "toUsd": 33.89,
+      "detectedAt": "2026-12-18T23:29:51.597Z"
+    }
+  ],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -415,7 +458,7 @@
       "estMinUsd": 837,
       "estMaxUsd": 2807,
       "estSavingsUsd": 0,
-      "avgPrice": 52.59,
+      "avgPrice": 52.41,
       "sampledProducts": 103,
       "oosPct": 1,
       "apps": [
@@ -448,9 +491,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/channel/UCAMzLDnk93o1g3I1AENlAfQ"
       },
-      "ttfbMs": 890,
-      "externalScripts": 28,
-      "updatedAt": "2026-12-16 00:23:32"
+      "ttfbMs": 1339,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-18 23:29:15"
     },
     {
       "domain": "mudwtr.com",
@@ -2992,7 +3035,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (44 external JS files on homepage)"
+          "title": "Heavy Script Bloat (45 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -3006,9 +3049,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1450,
-      "externalScripts": 44,
-      "updatedAt": "2026-12-16 13:19:05"
+      "ttfbMs": 1230,
+      "externalScripts": 45,
+      "updatedAt": "2026-12-18 23:29:53"
     },
     {
       "domain": "dissh.com",
@@ -3193,9 +3236,9 @@
       "estMinUsd": 750,
       "estMaxUsd": 2000,
       "estSavingsUsd": 0,
-      "avgPrice": 7534.81,
+      "avgPrice": 7867.59,
       "sampledProducts": 250,
-      "oosPct": 8,
+      "oosPct": 6,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -3228,9 +3271,9 @@
         "twitter": "https://twitter.com/ThursdayBootCo",
         "youtube": "https://www.youtube.com/c/Thursdayboots"
       },
-      "ttfbMs": 783,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 00:23:38"
+      "ttfbMs": 1225,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-18 23:29:41"
     },
     {
       "domain": "k18hair.com",
@@ -5150,7 +5193,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (72 external JS files on homepage)"
+          "title": "Heavy Script Bloat (73 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -5164,9 +5207,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 354,
-      "externalScripts": 72,
-      "updatedAt": "2026-12-16 13:19:00"
+      "ttfbMs": 1086,
+      "externalScripts": 73,
+      "updatedAt": "2026-12-18 23:29:50"
     },
     {
       "domain": "puravidabracelets.com",
@@ -6613,7 +6656,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (51 external JS files on homepage)"
+          "title": "Heavy Script Bloat (52 external JS files on homepage)"
         }
       ],
       "leaksCount": 2,
@@ -6627,9 +6670,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/channel/UCVZTzxFOTySeTpmzJ5ufgBQ"
       },
-      "ttfbMs": 2528,
-      "externalScripts": 51,
-      "updatedAt": "2026-12-16 00:23:40"
+      "ttfbMs": 2126,
+      "externalScripts": 52,
+      "updatedAt": "2026-12-18 23:29:44"
     },
     {
       "domain": "schoolhouse.com",
@@ -6737,9 +6780,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 990,
+      "ttfbMs": 731,
       "externalScripts": 11,
-      "updatedAt": "2026-12-18 23:23:32"
+      "updatedAt": "2026-12-18 23:29:15"
     },
     {
       "domain": "nvgtn.com",
@@ -7422,9 +7465,9 @@
       "estMinUsd": 219,
       "estMaxUsd": 1124,
       "estSavingsUsd": 0,
-      "avgPrice": 222.44,
+      "avgPrice": 222.38,
       "sampledProducts": 250,
-      "oosPct": 20,
+      "oosPct": 22,
       "apps": [
         "Klaviyo",
         "Judge.me Reviews",
@@ -7445,7 +7488,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (22% of sampled catalog)"
         }
       ],
       "leaksCount": 3,
@@ -7459,9 +7502,9 @@
         "twitter": "https://twitter.com/vincerowatches",
         "youtube": "https://www.youtube.com/channel/UCpdrlrcXemuQWSBCyTd_36w"
       },
-      "ttfbMs": 656,
+      "ttfbMs": 1296,
       "externalScripts": 34,
-      "updatedAt": "2026-12-16 13:19:05"
+      "updatedAt": "2026-12-18 23:29:53"
     },
     {
       "domain": "ember.com",
@@ -8517,29 +8560,27 @@
       "updatedAt": "2026-12-18 19:28:29"
     },
     {
-      "domain": "verbproducts.com",
-      "url": "https://verbproducts.com",
-      "title": "VERB Products | Haircare For Every Version of You",
-      "themeName": "verb-shopify\\/ holiday",
+      "domain": "thirdlove.com",
+      "url": "https://thirdlove.com",
+      "title": "Thirdlove - Bras and Underwear for Every Body",
+      "themeName": "shopify-rebrand\\/production\\/osano-launch-2026-12-14",
       "currency": "USD",
       "isShopify": true,
       "score": 71,
       "grade": "B",
-      "appsCount": 8,
-      "estMinUsd": 297,
-      "estMaxUsd": 1597,
-      "estSavingsUsd": 19,
-      "avgPrice": 29.5,
-      "sampledProducts": 101,
+      "appsCount": 6,
+      "estMinUsd": 429,
+      "estMaxUsd": 1599,
+      "estSavingsUsd": 0,
+      "avgPrice": 40.88,
+      "sampledProducts": 250,
       "oosPct": 1,
       "apps": [
         "Klaviyo",
         "Yotpo",
-        "Okendo Reviews",
-        "Zendesk",
-        "Microsoft Clarity",
         "Google Analytics / GTM",
-        "Rebuy Personalization",
+        "Elevar Tracking",
+        "Loop Returns",
         "Shop Pay / Shop App"
       ],
       "leaks": [
@@ -8550,22 +8591,26 @@
         {
           "severity": "low",
           "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (63 external JS files on homepage)"
         }
       ],
-      "leaksCount": 2,
-      "conflictsCount": 1,
+      "leaksCount": 3,
+      "conflictsCount": 0,
       "emailsCount": 0,
       "emailPreview": "",
       "socials": {
-        "instagram": "https://www.instagram.com/verbproducts",
-        "tiktok": "https://www.tiktok.com/@verbproducts",
-        "facebook": "https://www.facebook.com/verbproducts",
+        "instagram": "https://www.instagram.com/thirdlove",
+        "tiktok": "https://www.tiktok.com/@thirdlove",
+        "facebook": "https://www.facebook.com/thirdlove",
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1225,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:19:01"
+      "ttfbMs": 2025,
+      "externalScripts": 63,
+      "updatedAt": "2026-12-18 23:29:41"
     },
     {
       "domain": "faithfullthebrand.com",
@@ -9017,58 +9062,6 @@
       "ttfbMs": 1557,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 23:23:34"
-    },
-    {
-      "domain": "thirdlove.com",
-      "url": "https://thirdlove.com",
-      "title": "Thirdlove - Bras and Underwear for Every Body",
-      "themeName": "shopify-rebrand\\/production\\/osano-launch-2026-12-14",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 71,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 274,
-      "estMaxUsd": 1099,
-      "estSavingsUsd": 0,
-      "avgPrice": 40.87,
-      "sampledProducts": 250,
-      "oosPct": 1,
-      "apps": [
-        "Klaviyo",
-        "Yotpo",
-        "Google Analytics / GTM",
-        "Elevar Tracking",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (63 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/thirdlove",
-        "tiktok": "https://www.tiktok.com/@thirdlove",
-        "facebook": "https://www.facebook.com/thirdlove",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 2001,
-      "externalScripts": 63,
-      "updatedAt": "2026-12-16 00:23:36"
     },
     {
       "domain": "loandsons.com",
@@ -10616,62 +10609,6 @@
       "updatedAt": "2026-12-16 23:25:35"
     },
     {
-      "domain": "vervecoffee.com",
-      "url": "https://vervecoffee.com",
-      "title": "Order Coffee Online | Fresh Roasted Daily | Verve Coffee Roasters",
-      "themeName": "vervecoffeeroasters\\/main",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 5,
-      "estMinUsd": 294,
-      "estMaxUsd": 1299,
-      "estSavingsUsd": 0,
-      "avgPrice": 26.76,
-      "sampledProducts": 185,
-      "oosPct": 54,
-      "apps": [
-        "Klaviyo",
-        "Google Analytics / GTM",
-        "Elevar Tracking",
-        "Rebuy Personalization",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (54% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "su***@vervecoffee.com",
-      "socials": {
-        "instagram": "http://instagram.com/vervecoffee",
-        "tiktok": "",
-        "facebook": "https://facebook.com/vervecoffee",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1233,
-      "externalScripts": 26,
-      "updatedAt": "2026-12-16 13:19:01"
-    },
-    {
       "domain": "liquiddeath.com",
       "url": "https://liquiddeath.com",
       "title": "https://liquiddeath.com",
@@ -10977,7 +10914,7 @@
       "estMinUsd": 274,
       "estMaxUsd": 1049,
       "estSavingsUsd": 0,
-      "avgPrice": 196.55,
+      "avgPrice": 197.91,
       "sampledProducts": 250,
       "oosPct": 100,
       "apps": [
@@ -11012,9 +10949,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 11438,
+      "ttfbMs": 2066,
       "externalScripts": 5,
-      "updatedAt": "2026-12-16 13:19:01"
+      "updatedAt": "2026-12-18 23:29:51"
     },
     {
       "domain": "soldejaneiro.com",
@@ -12595,6 +12532,56 @@
       "updatedAt": "2026-12-18 19:29:51"
     },
     {
+      "domain": "vacation.inc",
+      "url": "https://vacation.inc",
+      "title": "Vacation® The World's Best-Smelling Sunscreen",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 3,
+      "emailPreview": "va***@vacation.inc",
+      "socials": {
+        "instagram": "https://www.instagram.com/vacationinc",
+        "tiktok": "https://www.tiktok.com/@vacationinc",
+        "facebook": "",
+        "twitter": "https://twitter.com/vacation_inc",
+        "youtube": ""
+      },
+      "ttfbMs": 1098,
+      "externalScripts": 6,
+      "updatedAt": "2026-12-18 23:29:50"
+    },
+    {
       "domain": "madeincookware.com",
       "url": "https://madeincookware.com",
       "title": "Professional-Quality Cookware, Non Stick, Carbon Steel, and Knives - Made In",
@@ -12761,6 +12748,64 @@
       "updatedAt": "2026-12-18 19:28:33"
     },
     {
+      "domain": "tubbytodd.com",
+      "url": "https://tubbytodd.com",
+      "title": "Tubby Todd | Gentle Baby Skincare for Sensitive Skin",
+      "themeName": "Main Theme - Github",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 65,
+      "grade": "C",
+      "appsCount": 11,
+      "estMinUsd": 623,
+      "estMaxUsd": 2478,
+      "estSavingsUsd": 100,
+      "avgPrice": 31.93,
+      "sampledProducts": 67,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Postscript SMS",
+        "Loox Reviews",
+        "Gorgias Helpdesk",
+        "LoyaltyLion",
+        "Microsoft Clarity",
+        "Pinterest Tag",
+        "Rebuy Personalization",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (57 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 1,
+      "emailsCount": 1,
+      "emailPreview": "cu***@tubbytodd.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/tubbytodd",
+        "tiktok": "https://www.tiktok.com/@tubbytodd",
+        "facebook": "https://www.facebook.com/TubbyTodd",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UC3Y2R7E7DqvKky53lUS0--g"
+      },
+      "ttfbMs": 952,
+      "externalScripts": 57,
+      "updatedAt": "2026-12-18 23:29:43"
+    },
+    {
       "domain": "crownaffair.com",
       "url": "https://crownaffair.com",
       "title": "https://crownaffair.com",
@@ -12884,6 +12929,57 @@
       "ttfbMs": 4,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:33"
+    },
+    {
+      "domain": "verbproducts.com",
+      "url": "https://verbproducts.com",
+      "title": "VERB Products | Haircare For Every Version of You",
+      "themeName": "verb-shopify\\/ holiday",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 65,
+      "grade": "C",
+      "appsCount": 8,
+      "estMinUsd": 297,
+      "estMaxUsd": 1597,
+      "estSavingsUsd": 19,
+      "avgPrice": 33.89,
+      "sampledProducts": 100,
+      "oosPct": 1,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Okendo Reviews",
+        "Zendesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/verbproducts",
+        "tiktok": "https://www.tiktok.com/@verbproducts",
+        "facebook": "https://www.facebook.com/verbproducts",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2185,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-18 23:29:51"
     },
     {
       "domain": "roark.com",
@@ -13084,7 +13180,7 @@
       "estSavingsUsd": 19,
       "avgPrice": 52.9,
       "sampledProducts": 23,
-      "oosPct": 0,
+      "oosPct": 4,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -13103,7 +13199,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (52 external JS files on homepage)"
+          "title": "Heavy Script Bloat (54 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -13117,9 +13213,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 871,
-      "externalScripts": 52,
-      "updatedAt": "2026-12-16 00:23:34"
+      "ttfbMs": 1603,
+      "externalScripts": 54,
+      "updatedAt": "2026-12-18 23:29:37"
     },
     {
       "domain": "milkmakeup.com",
@@ -14001,7 +14097,7 @@
       "domain": "taftclothing.com",
       "url": "https://taftclothing.com",
       "title": "TAFT | Handcrafted Men's Designer Boots & Shoes",
-      "themeName": "Tuxedo 12.15",
+      "themeName": "PDP \\u0026 Nav of Tuxedo 12.15",
       "currency": "USD",
       "isShopify": true,
       "score": 61,
@@ -14010,7 +14106,7 @@
       "estMinUsd": 695,
       "estMaxUsd": 1797,
       "estSavingsUsd": 32,
-      "avgPrice": 203.21,
+      "avgPrice": 202.02,
       "sampledProducts": 250,
       "oosPct": 23,
       "apps": [
@@ -14048,9 +14144,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/channel/UCIETp_u72CRVC9LXv4eBicg"
       },
-      "ttfbMs": 1042,
-      "externalScripts": 32,
-      "updatedAt": "2026-12-16 00:23:32"
+      "ttfbMs": 1492,
+      "externalScripts": 33,
+      "updatedAt": "2026-12-18 23:29:16"
     },
     {
       "domain": "materialkitchen.com",
@@ -14234,7 +14330,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 143.95,
       "sampledProducts": 248,
-      "oosPct": 32,
+      "oosPct": 33,
       "apps": [
         "Klaviyo",
         "Microsoft Clarity",
@@ -14257,11 +14353,11 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (32% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (33% of sampled catalog)"
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (49 external JS files on homepage)"
+          "title": "Heavy Script Bloat (51 external JS files on homepage)"
         }
       ],
       "leaksCount": 5,
@@ -14275,9 +14371,65 @@
         "twitter": "https://twitter.com/vessifootwear",
         "youtube": "https://www.youtube.com/channel/UC_hdhj3pGU157Rz_1YTR1NA"
       },
-      "ttfbMs": 721,
-      "externalScripts": 49,
-      "updatedAt": "2026-12-16 13:19:03"
+      "ttfbMs": 991,
+      "externalScripts": 51,
+      "updatedAt": "2026-12-18 23:29:53"
+    },
+    {
+      "domain": "vervecoffee.com",
+      "url": "https://vervecoffee.com",
+      "title": "Order Coffee Online | Fresh Roasted Daily | Verve Coffee Roasters",
+      "themeName": "vervecoffeeroasters\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 294,
+      "estMaxUsd": 1299,
+      "estSavingsUsd": 0,
+      "avgPrice": 26.61,
+      "sampledProducts": 184,
+      "oosPct": 53,
+      "apps": [
+        "Klaviyo",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (53% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@vervecoffee.com",
+      "socials": {
+        "instagram": "http://instagram.com/vervecoffee",
+        "tiktok": "",
+        "facebook": "https://facebook.com/vervecoffee",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2058,
+      "externalScripts": 26,
+      "updatedAt": "2026-12-18 23:29:54"
     },
     {
       "domain": "satisfyrunning.com",
@@ -14436,7 +14588,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (38 external JS files on homepage)"
+          "title": "Heavy Script Bloat (39 external JS files on homepage)"
         }
       ],
       "leaksCount": 4,
@@ -14450,9 +14602,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 2557,
-      "externalScripts": 38,
-      "updatedAt": "2026-12-16 00:23:39"
+      "ttfbMs": 2455,
+      "externalScripts": 39,
+      "updatedAt": "2026-12-18 23:29:41"
     },
     {
       "domain": "tuftandneedle.com",
@@ -15793,56 +15945,6 @@
       "updatedAt": "2026-12-18 19:28:29"
     },
     {
-      "domain": "vacation.inc",
-      "url": "https://vacation.inc",
-      "title": "Vacation® The World's Best-Smelling Sunscreen",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 61,
-      "grade": "C",
-      "appsCount": 0,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "estSavingsUsd": 0,
-      "avgPrice": null,
-      "sampledProducts": 0,
-      "oosPct": 0,
-      "apps": [],
-      "leaks": [
-        {
-          "severity": "high",
-          "title": "No Lifecycle Email / SMS Retention Platform Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 3,
-      "emailPreview": "va***@vacation.inc",
-      "socials": {
-        "instagram": "https://www.instagram.com/vacationinc",
-        "tiktok": "https://www.tiktok.com/@vacationinc",
-        "facebook": "",
-        "twitter": "https://twitter.com/vacation_inc",
-        "youtube": ""
-      },
-      "ttfbMs": 2110,
-      "externalScripts": 6,
-      "updatedAt": "2026-12-16 13:18:59"
-    },
-    {
       "domain": "divauraa.com",
       "url": "https://divauraa.com",
       "title": "Divaura | Charm Bracelet Kits & Accessories",
@@ -16006,64 +16108,6 @@
       "updatedAt": "2026-12-16 13:23:19"
     },
     {
-      "domain": "tubbytodd.com",
-      "url": "https://tubbytodd.com",
-      "title": "Tubby Todd | Gentle Baby Skincare for Sensitive Skin",
-      "themeName": "Main Theme - Github",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 59,
-      "grade": "C",
-      "appsCount": 11,
-      "estMinUsd": 623,
-      "estMaxUsd": 2478,
-      "estSavingsUsd": 100,
-      "avgPrice": 32.05,
-      "sampledProducts": 68,
-      "oosPct": 9,
-      "apps": [
-        "Klaviyo",
-        "Attentive SMS",
-        "Postscript SMS",
-        "Loox Reviews",
-        "Gorgias Helpdesk",
-        "LoyaltyLion",
-        "Microsoft Clarity",
-        "Pinterest Tag",
-        "Rebuy Personalization",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (58 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 1,
-      "emailsCount": 1,
-      "emailPreview": "cu***@tubbytodd.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/tubbytodd",
-        "tiktok": "https://www.tiktok.com/@tubbytodd",
-        "facebook": "https://www.facebook.com/TubbyTodd",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/channel/UC3Y2R7E7DqvKky53lUS0--g"
-      },
-      "ttfbMs": 1983,
-      "externalScripts": 58,
-      "updatedAt": "2026-12-16 00:23:39"
-    },
-    {
       "domain": "scotchporter.com",
       "url": "https://scotchporter.com",
       "title": "Scotch Porter | For Hair. For Skin. For How You Show Up.",
@@ -16179,7 +16223,7 @@
       "domain": "theinkeylist.com",
       "url": "https://theinkeylist.com",
       "title": "The INKEY List | Free UK Delivery over £30",
-      "themeName": "BYOB Promo - 1.139.0",
+      "themeName": "BAU after BYOB Promo - 1.140.0",
       "currency": "GBP",
       "isShopify": true,
       "score": 59,
@@ -16190,7 +16234,7 @@
       "estSavingsUsd": 250,
       "avgPrice": 23.61,
       "sampledProducts": 119,
-      "oosPct": 11,
+      "oosPct": 9,
       "apps": [
         "Attentive SMS",
         "Okendo Reviews",
@@ -16211,7 +16255,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (37 external JS files on homepage)"
+          "title": "Heavy Script Bloat (38 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -16223,11 +16267,11 @@
         "tiktok": "https://www.tiktok.com/@theinkeylist",
         "facebook": "https://www.facebook.com/theinkeylist",
         "twitter": "https://twitter.com/theinkeylist",
-        "youtube": "https://www.youtube.com/channel/UClZXPJpT5UfyIfLdbvamfjQ"
+        "youtube": ""
       },
-      "ttfbMs": 1887,
-      "externalScripts": 37,
-      "updatedAt": "2026-12-16 00:23:32"
+      "ttfbMs": 2494,
+      "externalScripts": 38,
+      "updatedAt": "2026-12-18 23:29:38"
     },
     {
       "domain": "ekster.com",
@@ -18945,9 +18989,9 @@
       "estMinUsd": 133,
       "estMaxUsd": 413,
       "estSavingsUsd": 79,
-      "avgPrice": 313.86,
-      "sampledProducts": 135,
-      "oosPct": 27,
+      "avgPrice": 314.86,
+      "sampledProducts": 134,
+      "oosPct": 26,
       "apps": [
         "Judge.me Reviews",
         "Yotpo",
@@ -18970,11 +19014,11 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (27% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (26% of sampled catalog)"
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (46 external JS files on homepage)"
+          "title": "Heavy Script Bloat (47 external JS files on homepage)"
         }
       ],
       "leaksCount": 5,
@@ -18988,9 +19032,9 @@
         "twitter": "https://twitter.com/therabody",
         "youtube": "https://www.youtube.com/@Therabody"
       },
-      "ttfbMs": 2753,
-      "externalScripts": 46,
-      "updatedAt": "2026-12-16 00:23:36"
+      "ttfbMs": 3135,
+      "externalScripts": 47,
+      "updatedAt": "2026-12-18 23:29:39"
     }
   ]
 }
