@@ -12,6 +12,9 @@
     { "source": "/apps/:slug", "destination": "/api/pseo?type=app&slug=:slug" },
     { "source": "/vs/store-leads-alternative", "destination": "/api/pseo?type=vs" },
     { "source": "/pricing", "destination": "/pricing.html" },
+    { "source": "/tools/shopify-theme-detector", "destination": "/shopify-theme-detector.html" },
+    { "source": "/tools/shopify-app-detector", "destination": "/shopify-app-detector.html" },
+    { "source": "/tools/shopify-profit-calculator", "destination": "/shopify-profit-calculator.html" },
     { "source": "/terms", "destination": "/terms.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
     { "source": "/refund", "destination": "/refund.html" }
