@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Shopify Theme Detector (2026) — Check Any Store's Exact Theme in 3s | StorePulse</title>
+  <meta name="description" content="Instantly detect what Shopify theme any store is using, plus its active currency, 48+ installed apps, script count, and top catalog products. 100% free, no login required." />
+  <link rel="canonical" href="https://storepulse-audit.vercel.app/tools/shopify-theme-detector" />
+  <meta property="og:title" content="Free Shopify Theme Detector (2026) | StorePulse" />
+  <meta property="og:description" content="Find any Shopify store's exact theme name, installed apps, and monthly software spend in 3 seconds." />
+  <meta property="og:image" content="https://storepulse-audit.vercel.app/api/og" />
+  <style>
+    :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent2); text-decoration:none; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:16px 24px; border-bottom:1px solid var(--border); background:#0c1220; }
+    .nav-brand { font-weight:800; font-size:1.1rem; color:#fff; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:0.9rem; }
+    .wrap { max-width:920px; margin:0 auto; padding:36px 20px 70px; }
+    .hero { text-align:center; margin-bottom:28px; }
+    .hero h1 { font-size:clamp(1.7rem,4vw,2.5rem); margin:0 0 10px; }
+    .hero p { color:var(--muted); margin:0 auto 20px; max-width:680px; }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px; }
+    .row { display:flex; gap:10px; flex-wrap:wrap; }
+    input { flex:1; min-width:220px; background:#0c1220; border:1px solid #334155; color:#fff; padding:13px 14px; border-radius:10px; font-size:1rem; outline:none; }
+    button.primary { background:var(--accent); color:#042f2e; border:none; padding:13px 22px; border-radius:10px; font-weight:800; font-size:0.96rem; cursor:pointer; }
+    .demos { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:12px; }
+    .demos button { background:#1e293b; border:1px solid #334155; color:#cbd5e1; padding:5px 12px; border-radius:999px; cursor:pointer; font-size:0.82rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:16px 0; }
+    .stat { background:#0c1220; border:1px solid var(--border); border-radius:10px; padding:14px; }
+    .lbl { font-size:0.75rem; color:var(--muted); text-transform:uppercase; }
+    .val { font-size:1.3rem; font-weight:800; margin-top:4px; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:#1e293b; color:#e2e8f0; font-size:0.82rem; margin:3px 4px 3px 0; }
+    footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:var(--muted); font-size:0.85rem; }
+    footer a { color:var(--muted); margin:0 10px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">⚡ StorePulse <span style="color:#10b981;font-size:0.8rem;">TOOLS</span></a>
+    <div class="nav-links">
+      <a href="/">Full Auditor</a>
+      <a href="/tools/shopify-app-detector">App Detector</a>
+      <a href="/tools/shopify-profit-calculator">Fee Calculator</a>
+      <a href="/directory">340+ Brand Directory</a>
+      <a href="/pricing" style="color:#34d399;font-weight:700;">Pro ($29)</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>Free Shopify Theme Detector (Instant 3-Second Lookup)</h1>
+      <p>Enter any Shopify store domain to instantly detect its active <strong>Shopify theme name</strong>, currency, 48+ installed apps, and estimated monthly app spend.</p>
+      <div class="box">
+        <form id="themeForm" class="row">
+          <input id="domainInput" type="text" placeholder="Enter Shopify store (e.g. allbirds.com or gymshark.com)" required />
+          <button id="scanBtn" class="primary" type="submit">Detect Theme Free →</button>
+        </form>
+        <div class="demos">
+          <button type="button" onclick="checkTheme('allbirds.com')">allbirds.com</button>
+          <button type="button" onclick="checkTheme('gymshark.com')">gymshark.com</button>
+          <button type="button" onclick="checkTheme('brooklinen.com')">brooklinen.com</button>
+          <button type="button" onclick="checkTheme('colourpop.com')">colourpop.com</button>
+        </div>
+      </div>
+      <div id="status" style="color:#38bdf8;min-height:22px;"></div>
+    </div>
+
+    <div id="result" style="display:none;" class="box">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 id="resDomain" style="margin:0;"></h2>
+        <a id="fullReportLink" href="/" style="background:#10b981;color:#042f2e;padding:8px 14px;border-radius:8px;font-weight:700;font-size:0.88rem;">Open Full Audit + PDF →</a>
+      </div>
+      <div class="grid" id="resKpis"></div>
+      <div style="margin-top:14px;">
+        <strong>Detected Shopify Apps &amp; Pixels:</strong>
+        <div id="resApps" style="margin-top:8px;"></div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2 style="margin-top:0;">How StorePulse Detects Shopify Themes</h2>
+      <p style="color:var(--muted);">StorePulse inspects the public <code>Shopify.theme</code> object, asset bundles, and storefront metadata in ~3 seconds without spinning up slow headless browsers. If a store uses a custom-named Online Store 2.0 or Hydrogen headless build, StorePulse reports the exact custom theme string plus all 48+ detectable Shopify apps and pixels.</p>
+      <p style="margin-bottom:0;"><a href="/directory">Browse 340+ pre-audited Shopify DTC themes &amp; app stacks →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">Home</a> <a href="/tools/shopify-app-detector">App Detector</a> <a href="/tools/shopify-profit-calculator">Fee Calculator</a> <a href="/directory">Directory</a> <a href="/pricing">Pricing</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a>
+  </footer>
+
+  <script>
+    const input = document.getElementById('domainInput');
+    const statusEl = document.getElementById('status');
+    const resultEl = document.getElementById('result');
+    const btn = document.getElementById('scanBtn');
+
+    function esc(s) { return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+    async function checkTheme(dom) {
+      input.value = dom;
+      btn.disabled = true;
+      statusEl.textContent = `Inspecting ${dom} theme metadata...`;
+      resultEl.style.display = 'none';
+      try {
+        const res = await fetch('/api/audit?url=' + encodeURIComponent(dom));
+        const d = await res.json();
+        if (!res.ok || !d.ok) throw new Error(d.error || 'Could not inspect store');
+        const clean = d.domain.replace(/^https?:\/\/(www\.)?/, '');
+        document.getElementById('resDomain').textContent = `${clean} — Theme Result`;
+        document.getElementById('fullReportLink').href = `/?domain=${encodeURIComponent(clean)}`;
+        document.getElementById('resKpis').innerHTML = `
+          <div class="stat"><div class="lbl">Detected Shopify Theme</div><div class="val" style="color:#34d399;">${esc(d.themeName || 'Custom / Headless OS 2.0')}</div></div>
+          <div class="stat"><div class="lbl">Platform Verified</div><div class="val">${d.isShopify ? '✅ Shopify' : 'Custom'}</div></div>
+          <div class="stat"><div class="lbl">Active Currency</div><div class="val">${esc(d.activeCurrency || 'USD')}</div></div>
+          <div class="stat"><div class="lbl">Est. Monthly App Spend</div><div class="val">$${d.appStack.estMinMonthlyUsd}–$${d.appStack.estMaxMonthlyUsd}/mo</div></div>
+        `;
+        document.getElementById('resApps').innerHTML = (d.appStack.apps || []).length
+          ? d.appStack.apps.map(a => `<span class="badge">${esc(a.name)}</span>`).join('')
+          : '<span style="color:#9ca3af;">No public storefront scripts detected.</span>';
+        resultEl.style.display = 'block';
+        statusEl.textContent = `✅ Inspected in ${(d.performance.auditDurationMs / 1000).toFixed(1)}s`;
+      } catch (err) {
+        statusEl.textContent = 'Error: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    document.getElementById('themeForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (input.value.trim()) checkTheme(input.value.trim());
+    });
+  </script>
+</body>
+</html>
