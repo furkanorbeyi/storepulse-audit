@@ -29,6 +29,9 @@ export default function handler(req, res) {
     { loc: `${SITE_URL}/directory`, prio: '0.9' },
     { loc: `${SITE_URL}/pricing`, prio: '0.9' },
     { loc: `${SITE_URL}/vs/store-leads-alternative`, prio: '0.9' },
+    { loc: `${SITE_URL}/tools/shopify-theme-detector`, prio: '0.95' },
+    { loc: `${SITE_URL}/tools/shopify-app-detector`, prio: '0.95' },
+    { loc: `${SITE_URL}/tools/shopify-profit-calculator`, prio: '0.95' },
     ...LEAK_SLUGS.map((s) => ({ loc: `${SITE_URL}/leaks/${s}`, prio: '0.85' })),
     ...(index.topApps || []).map((a) => ({
       loc: `${SITE_URL}/apps/${a.slug || slugify(a.name)}`,
