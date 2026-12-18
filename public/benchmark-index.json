@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T19:32:25.874Z",
-  "brandsTracked": 220,
-  "totalSeedPool": 614,
-  "newlyDiscoveredSeeds": 0,
+  "updatedAt": "2026-12-18T21:29:32.452Z",
+  "brandsTracked": 221,
+  "totalSeedPool": 617,
+  "newlyDiscoveredSeeds": 3,
   "segments": {
     "missingEmailSms": 42,
     "missingReviews": 93,
     "highOutOfStock": 73,
     "heavyScriptBloat": 72,
     "overlappingApps": 35,
-    "highAppSpend": 175
+    "highAppSpend": 176
   },
   "topApps": [
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 173,
+      "count": 174,
       "adoptionPct": 79
     },
     {
       "name": "Klaviyo",
       "slug": "klaviyo",
-      "count": 164,
+      "count": 165,
       "adoptionPct": 75
     },
     {
@@ -34,7 +34,7 @@
       "name": "Microsoft Clarity",
       "slug": "microsoft-clarity",
       "count": 76,
-      "adoptionPct": 35
+      "adoptionPct": 34
     },
     {
       "name": "Gorgias Helpdesk",
@@ -45,8 +45,8 @@
     {
       "name": "Yotpo",
       "slug": "yotpo",
-      "count": 56,
-      "adoptionPct": 25
+      "count": 57,
+      "adoptionPct": 26
     },
     {
       "name": "Attentive SMS",
@@ -57,7 +57,7 @@
     {
       "name": "Elevar Tracking",
       "slug": "elevar-tracking",
-      "count": 54,
+      "count": 55,
       "adoptionPct": 25
     },
     {
@@ -69,7 +69,7 @@
     {
       "name": "Rebuy Personalization",
       "slug": "rebuy-personalization",
-      "count": 42,
+      "count": 43,
       "adoptionPct": 19
     },
     {
@@ -105,32 +105,18 @@
   ],
   "recentChanges": [
     {
-      "domain": "hismileteeth.com",
-      "type": "app_stack_change",
-      "addedApps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "removedApps": [],
-      "detectedAt": "2026-12-18T19:29:40.298Z"
-    },
-    {
-      "domain": "gablaxy.com",
-      "type": "app_stack_change",
-      "addedApps": [
-        "Shop Pay / Shop App"
-      ],
-      "removedApps": [],
-      "detectedAt": "2026-12-18T19:29:50.581Z"
-    },
-    {
-      "domain": "gablaxy.com",
+      "domain": "pe-nation.com",
       "type": "price_shift",
-      "fromUsd": 14.03,
-      "toUsd": 4.03,
-      "detectedAt": "2026-12-18T19:29:50.581Z"
+      "fromUsd": 98.95,
+      "toUsd": 76.45,
+      "detectedAt": "2026-12-18T21:28:48.573Z"
+    },
+    {
+      "domain": "poshpeanut.com",
+      "type": "price_shift",
+      "fromUsd": 56.15,
+      "toUsd": 19.6,
+      "detectedAt": "2026-12-18T21:28:50.399Z"
     }
   ],
   "leaderboard": [
@@ -689,9 +675,9 @@
       "estMinUsd": 214,
       "estMaxUsd": 1049,
       "estSavingsUsd": 0,
-      "avgPrice": 54.52,
-      "sampledProducts": 141,
-      "oosPct": 10,
+      "avgPrice": 54.68,
+      "sampledProducts": 140,
+      "oosPct": 9,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -719,57 +705,9 @@
         "twitter": "https://www.twitter.com/ruffwear",
         "youtube": ""
       },
-      "ttfbMs": 1158,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-15 22:38:45"
-    },
-    {
-      "domain": "saiehello.com",
-      "url": "https://saiehello.com",
-      "title": "Saie | Clean Makeup You'll Love",
-      "themeName": "Nov 14 — Form submit",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 83,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 274,
-      "estMaxUsd": 1049,
-      "estSavingsUsd": 0,
-      "avgPrice": 49.47,
-      "sampledProducts": 72,
-      "oosPct": 8,
-      "apps": [
-        "Klaviyo",
-        "Attentive SMS",
-        "Yotpo",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/saiebeauty",
-        "tiktok": "https://www.tiktok.com/@saiebeauty",
-        "facebook": "https://www.facebook.com/saiebeauty",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/c/Saiehello"
-      },
-      "ttfbMs": 1472,
-      "externalScripts": 25,
-      "updatedAt": "2026-12-15 22:38:46"
+      "ttfbMs": 1316,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-18 21:29:06"
     },
     {
       "domain": "katinusa.com",
@@ -961,6 +899,52 @@
       "ttfbMs": 1622,
       "externalScripts": 25,
       "updatedAt": "2026-12-16 13:40:47"
+    },
+    {
+      "domain": "soludos.com",
+      "url": "https://soludos.com",
+      "title": "Soludos - The Official Home of Soludos Espadrilles and Sneakers",
+      "themeName": "PAUSED SITE Dec 2026",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 3,
+      "estMinUsd": 64,
+      "estMaxUsd": 549,
+      "estSavingsUsd": 0,
+      "avgPrice": 105.14,
+      "sampledProducts": 98,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1301,
+      "externalScripts": 25,
+      "updatedAt": "2026-12-18 21:29:28"
     },
     {
       "domain": "espro.com",
@@ -1211,9 +1195,9 @@
       "estMinUsd": 571,
       "estMaxUsd": 2046,
       "estSavingsUsd": 0,
-      "avgPrice": 33.41,
-      "sampledProducts": 125,
-      "oosPct": 7,
+      "avgPrice": 33.32,
+      "sampledProducts": 121,
+      "oosPct": 9,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -1232,7 +1216,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (43 external JS files on homepage)"
+          "title": "Heavy Script Bloat (44 external JS files on homepage)"
         }
       ],
       "leaksCount": 2,
@@ -1246,9 +1230,9 @@
         "twitter": "https://x.com/pandpbuenohair",
         "youtube": "https://www.youtube.com/channel/UCzjPjGGubot-JzOaussq4Ng"
       },
-      "ttfbMs": 662,
-      "externalScripts": 43,
-      "updatedAt": "2026-12-15 22:38:31"
+      "ttfbMs": 730,
+      "externalScripts": 44,
+      "updatedAt": "2026-12-18 21:28:49"
     },
     {
       "domain": "untuckit.com",
@@ -2038,6 +2022,54 @@
       "updatedAt": "2026-12-16 21:25:25"
     },
     {
+      "domain": "openfarmpet.com",
+      "url": "https://openfarmpet.com",
+      "title": "Best Ethically Sourced Dog & Cat Food | Open Farm",
+      "themeName": "release\\/us\\/sprint-75",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 373,
+      "estMaxUsd": 1598,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Elevar Tracking",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@openfarmpet.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/openfarmpet",
+        "tiktok": "https://www.tiktok.com/@openfarmpet",
+        "facebook": "https://www.facebook.com/openfarmpet",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2275,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-18 19:32:32"
+    },
+    {
       "domain": "mielleorganics.com",
       "url": "https://mielleorganics.com",
       "title": "Natural & Organic Hair Care Products - MIELLE ORGANICS",
@@ -2397,7 +2429,7 @@
       "domain": "patternbeauty.com",
       "url": "https://patternbeauty.com",
       "title": "Curly and Natural Hair Care Products | PATTERN Beauty\n – Pattern Beauty",
-      "themeName": "12\\/10 Sale",
+      "themeName": "pattern-beauty-theme\\/ct-post-bfcm-1202",
       "currency": "USD",
       "isShopify": true,
       "score": 77,
@@ -2407,7 +2439,7 @@
       "estMaxUsd": 1298,
       "estSavingsUsd": 0,
       "avgPrice": 38.99,
-      "sampledProducts": 172,
+      "sampledProducts": 174,
       "oosPct": 3,
       "apps": [
         "Attentive SMS",
@@ -2428,7 +2460,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (40 external JS files on homepage)"
+          "title": "Heavy Script Bloat (39 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -2442,9 +2474,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@PATTERNBeauty"
       },
-      "ttfbMs": 1128,
-      "externalScripts": 40,
-      "updatedAt": "2026-12-15 22:38:28"
+      "ttfbMs": 864,
+      "externalScripts": 39,
+      "updatedAt": "2026-12-18 21:28:46"
     },
     {
       "domain": "hexclad.com",
@@ -2651,6 +2683,54 @@
       "ttfbMs": 1451,
       "externalScripts": 25,
       "updatedAt": "2026-12-16 13:19:35"
+    },
+    {
+      "domain": "saiehello.com",
+      "url": "https://saiehello.com",
+      "title": "Saie | Clean Makeup You'll Love",
+      "themeName": "Nov 14 — Form submit",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 274,
+      "estMaxUsd": 1049,
+      "estSavingsUsd": 0,
+      "avgPrice": 48.78,
+      "sampledProducts": 69,
+      "oosPct": 10,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/saiebeauty",
+        "tiktok": "https://www.tiktok.com/@saiebeauty",
+        "facebook": "https://www.facebook.com/saiebeauty",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/Saiehello"
+      },
+      "ttfbMs": 2111,
+      "externalScripts": 26,
+      "updatedAt": "2026-12-18 21:29:07"
     },
     {
       "domain": "loopycases.com",
@@ -3066,9 +3146,9 @@
       "estMinUsd": 195,
       "estMaxUsd": 750,
       "estSavingsUsd": 0,
-      "avgPrice": 26.66,
-      "sampledProducts": 197,
-      "oosPct": 10,
+      "avgPrice": 26.54,
+      "sampledProducts": 198,
+      "oosPct": 7,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -3101,9 +3181,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1077,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-15 22:38:45"
+      "ttfbMs": 1073,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-18 21:29:06"
     },
     {
       "domain": "bachans.com",
@@ -3221,7 +3301,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 33.61,
       "sampledProducts": 49,
-      "oosPct": 0,
+      "oosPct": 2,
       "apps": [
         "Omnisend",
         "Stamped.io",
@@ -3240,7 +3320,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (36 external JS files on homepage)"
+          "title": "Heavy Script Bloat (37 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -3254,9 +3334,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1451,
-      "externalScripts": 36,
-      "updatedAt": "2026-12-15 22:38:29"
+      "ttfbMs": 1237,
+      "externalScripts": 37,
+      "updatedAt": "2026-12-18 21:28:46"
     },
     {
       "domain": "wuffes.com",
@@ -3460,52 +3540,6 @@
       "updatedAt": "2026-12-18 19:29:46"
     },
     {
-      "domain": "soludos.com",
-      "url": "https://soludos.com",
-      "title": "Soludos - The Official Home of Soludos Espadrilles and Sneakers",
-      "themeName": "PAUSED SITE Dec 2026",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 77,
-      "grade": "B",
-      "appsCount": 3,
-      "estMinUsd": 64,
-      "estMaxUsd": 549,
-      "estSavingsUsd": 0,
-      "avgPrice": 105.14,
-      "sampledProducts": 98,
-      "oosPct": 0,
-      "apps": [
-        "Klaviyo",
-        "Okendo Reviews",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1818,
-      "externalScripts": 24,
-      "updatedAt": "2026-12-16 00:23:04"
-    },
-    {
       "domain": "ablecarry.com",
       "url": "https://ablecarry.com",
       "title": "Able Carry | Premium Lightweight & Minimal EDC Backpacks",
@@ -3606,58 +3640,6 @@
       "ttfbMs": 844,
       "externalScripts": 61,
       "updatedAt": "2026-12-16 13:23:51"
-    },
-    {
-      "domain": "pe-nation.com",
-      "url": "https://pe-nation.com",
-      "title": "Active Streetwear & Athleisure for Women | P.E Nation",
-      "themeName": "🚀 Redesign Master Theme (Auto Deploy)",
-      "currency": "AUD",
-      "isShopify": true,
-      "score": 77,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 100,
-      "estMaxUsd": 500,
-      "estSavingsUsd": 0,
-      "avgPrice": 98.95,
-      "sampledProducts": 250,
-      "oosPct": 4,
-      "apps": [
-        "Klaviyo",
-        "Zendesk",
-        "Microsoft Clarity",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/p.e.nation",
-        "tiktok": "https://www.tiktok.com/@p.e.nation",
-        "facebook": "https://www.facebook.com/penation80",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/@p.e.nation"
-      },
-      "ttfbMs": 1651,
-      "externalScripts": 28,
-      "updatedAt": "2026-12-15 22:38:29"
     },
     {
       "domain": "simplemodern.com",
@@ -3771,7 +3753,7 @@
       "estMinUsd": 313,
       "estMaxUsd": 1548,
       "estSavingsUsd": 0,
-      "avgPrice": 63.78,
+      "avgPrice": 64.16,
       "sampledProducts": 250,
       "oosPct": 12,
       "apps": [
@@ -3793,7 +3775,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (35 external JS files on homepage)"
+          "title": "Heavy Script Bloat (36 external JS files on homepage)"
         },
         {
           "severity": "low",
@@ -3811,9 +3793,9 @@
         "twitter": "https://x.com/set_active",
         "youtube": ""
       },
-      "ttfbMs": 1702,
-      "externalScripts": 35,
-      "updatedAt": "2026-12-16 00:22:54"
+      "ttfbMs": 1117,
+      "externalScripts": 36,
+      "updatedAt": "2026-12-18 21:29:19"
     },
     {
       "domain": "roka.com",
@@ -4080,9 +4062,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 671,
+      "ttfbMs": 1078,
       "externalScripts": 11,
-      "updatedAt": "2026-12-18 19:29:41"
+      "updatedAt": "2026-12-18 21:28:43"
     },
     {
       "domain": "outerknown.com",
@@ -4932,7 +4914,7 @@
       "domain": "poshpeanut.com",
       "url": "https://poshpeanut.com",
       "title": "Cute Baby Clothes, Kids & Matching Family Outfits: Posh Peanut",
-      "themeName": "S31 -12\\/15- 12 AM|TAKEDOWN POSHMAS|IncreaseVNI",
+      "themeName": "12\\/17- 8 AM| EOY SALE",
       "currency": "USD",
       "isShopify": true,
       "score": 71,
@@ -4941,9 +4923,9 @@
       "estMinUsd": 705,
       "estMaxUsd": 3006,
       "estSavingsUsd": 23,
-      "avgPrice": 56.15,
+      "avgPrice": 19.6,
       "sampledProducts": 250,
-      "oosPct": 0,
+      "oosPct": 1,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -4979,9 +4961,9 @@
         "twitter": "https://twitter.com/poshpeanut",
         "youtube": ""
       },
-      "ttfbMs": 1164,
+      "ttfbMs": 869,
       "externalScripts": 33,
-      "updatedAt": "2026-12-15 22:38:31"
+      "updatedAt": "2026-12-18 21:28:50"
     },
     {
       "domain": "stratiaskin.com",
@@ -5568,7 +5550,7 @@
       "domain": "peachandlily.com",
       "url": "https://peachandlily.com",
       "title": "Peach & Lily | Korean Skin Care and K-Beauty Products",
-      "themeName": "[RC] 1.28.0",
+      "themeName": "[RC] 1.29.0",
       "currency": "USD",
       "isShopify": true,
       "score": 71,
@@ -5599,7 +5581,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (74 external JS files on homepage)"
+          "title": "Heavy Script Bloat (75 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -5613,9 +5595,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1865,
-      "externalScripts": 74,
-      "updatedAt": "2026-12-15 22:38:29"
+      "ttfbMs": 2478,
+      "externalScripts": 75,
+      "updatedAt": "2026-12-18 21:28:48"
     },
     {
       "domain": "lodgecastiron.com",
@@ -5674,7 +5656,7 @@
       "domain": "pipettebaby.com",
       "url": "https://pipettebaby.com",
       "title": "Pipette | Baby & Sensitive Skin Skincare | Holiday Sale",
-      "themeName": "Copy of REDESIGN by Simplistic - 11\\/25 Content PM",
+      "themeName": "12\\/16 Content PM Do NOT Copy",
       "currency": "USD",
       "isShopify": true,
       "score": 71,
@@ -5718,9 +5700,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 2274,
+      "ttfbMs": 2272,
       "externalScripts": 40,
-      "updatedAt": "2026-12-15 22:38:32"
+      "updatedAt": "2026-12-18 21:28:51"
     },
     {
       "domain": "branchfurniture.com",
@@ -5979,6 +5961,58 @@
       "ttfbMs": 2033,
       "externalScripts": 25,
       "updatedAt": "2026-12-16 21:25:23"
+    },
+    {
+      "domain": "pe-nation.com",
+      "url": "https://pe-nation.com",
+      "title": "Active Streetwear & Athleisure for Women | P.E Nation",
+      "themeName": "🚀 Redesign Master Theme (Auto Deploy)",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 100,
+      "estMaxUsd": 500,
+      "estSavingsUsd": 0,
+      "avgPrice": 76.45,
+      "sampledProducts": 250,
+      "oosPct": 7,
+      "apps": [
+        "Klaviyo",
+        "Zendesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/p.e.nation",
+        "tiktok": "https://www.tiktok.com/@p.e.nation",
+        "facebook": "https://www.facebook.com/penation80",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@p.e.nation"
+      },
+      "ttfbMs": 2408,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-18 21:28:48"
     },
     {
       "domain": "ghostlifestyle.com",
@@ -6305,9 +6339,9 @@
       "estMinUsd": 472,
       "estMaxUsd": 2407,
       "estSavingsUsd": 0,
-      "avgPrice": 24.67,
-      "sampledProducts": 85,
-      "oosPct": 53,
+      "avgPrice": 24.71,
+      "sampledProducts": 86,
+      "oosPct": 52,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -6329,7 +6363,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (53% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (52% of sampled catalog)"
         }
       ],
       "leaksCount": 3,
@@ -6343,9 +6377,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/channel/UC4cr56ELj2mvfacmeZlrCuA"
       },
-      "ttfbMs": 2280,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-15 22:38:27"
+      "ttfbMs": 2412,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-18 21:28:45"
     },
     {
       "domain": "wildone.com",
@@ -7848,7 +7882,7 @@
       "domain": "skratchlabs.com",
       "url": "https://skratchlabs.com",
       "title": "Skratch Labs | Hydration, Nutrition, Recovery, Energy\n      -\n      Skratch Labs",
-      "themeName": "eHouse | PRODUCTION - Latest (216) + Dream Cart",
+      "themeName": "eHouse | PRODUCTION - Latest + Dream Cart-rollout",
       "currency": "USD",
       "isShopify": true,
       "score": 65,
@@ -7889,9 +7923,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1810,
-      "externalScripts": 24,
-      "updatedAt": "2026-12-16 00:23:04"
+      "ttfbMs": 1840,
+      "externalScripts": 27,
+      "updatedAt": "2026-12-18 21:29:30"
     },
     {
       "domain": "baronfig.com",
@@ -9841,7 +9875,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (45 external JS files on homepage)"
+          "title": "Heavy Script Bloat (44 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -9855,9 +9889,9 @@
         "twitter": "https://twitter.com/scotchporter",
         "youtube": "https://www.youtube.com/c/scotchporter"
       },
-      "ttfbMs": 1945,
-      "externalScripts": 45,
-      "updatedAt": "2026-12-16 00:22:53"
+      "ttfbMs": 2001,
+      "externalScripts": 44,
+      "updatedAt": "2026-12-18 21:29:20"
     },
     {
       "domain": "rumpl.com",
@@ -10601,8 +10635,8 @@
       "estMinUsd": 845,
       "estMaxUsd": 2747,
       "estSavingsUsd": 32,
-      "avgPrice": 50.33,
-      "sampledProducts": 41,
+      "avgPrice": 49.29,
+      "sampledProducts": 44,
       "oosPct": 100,
       "apps": [
         "Klaviyo",
@@ -10640,9 +10674,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 2434,
-      "externalScripts": 30,
-      "updatedAt": "2026-12-15 22:38:46"
+      "ttfbMs": 2701,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-18 21:29:08"
     },
     {
       "domain": "ohpolly.co.uk",
@@ -10775,7 +10809,7 @@
       "estMinUsd": 293,
       "estMaxUsd": 1348,
       "estSavingsUsd": 19,
-      "avgPrice": 31.07,
+      "avgPrice": 31.41,
       "sampledProducts": 250,
       "oosPct": 30,
       "apps": [
@@ -10801,7 +10835,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (46 external JS files on homepage)"
+          "title": "Heavy Script Bloat (47 external JS files on homepage)"
         }
       ],
       "leaksCount": 4,
@@ -10815,9 +10849,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@sokoglam"
       },
-      "ttfbMs": 1090,
-      "externalScripts": 46,
-      "updatedAt": "2026-12-16 00:23:00"
+      "ttfbMs": 1551,
+      "externalScripts": 47,
+      "updatedAt": "2026-12-18 21:29:19"
     },
     {
       "domain": "goalzero.com",
