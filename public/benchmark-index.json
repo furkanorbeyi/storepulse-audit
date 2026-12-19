@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T19:54:57.139Z",
+  "updatedAt": "2026-12-19T21:39:58.729Z",
   "brandsTracked": 342,
-  "totalSeedPool": 631,
-  "newlyDiscoveredSeeds": 0,
+  "totalSeedPool": 634,
+  "newlyDiscoveredSeeds": 3,
   "segments": {
     "missingEmailSms": 164,
     "missingReviews": 214,
-    "highOutOfStock": 106,
+    "highOutOfStock": 107,
     "heavyScriptBloat": 70,
     "overlappingApps": 36,
     "highAppSpend": 274
@@ -105,53 +105,18 @@
   ],
   "recentChanges": [
     {
-      "domain": "caudabe.com",
-      "type": "app_stack_change",
-      "addedApps": [],
-      "removedApps": [
-        "Microsoft Clarity",
-        "Pinterest Tag"
-      ],
-      "detectedAt": "2026-12-19T19:54:23.287Z"
-    },
-    {
-      "domain": "civivi.com",
-      "type": "app_stack_change",
-      "addedApps": [],
-      "removedApps": [
-        "Mailchimp",
-        "Google Analytics / GTM"
-      ],
-      "detectedAt": "2026-12-19T19:54:38.424Z"
-    },
-    {
-      "domain": "dagnedover.com",
-      "type": "app_stack_change",
-      "addedApps": [],
-      "removedApps": [
-        "Klaviyo",
-        "Yotpo",
-        "Microsoft Clarity",
-        "Google Analytics / GTM",
-        "Elevar Tracking",
-        "Loop Returns",
-        "Shop Pay / Shop App"
-      ],
-      "detectedAt": "2026-12-19T19:54:38.494Z"
-    },
-    {
-      "domain": "dagnedover.com",
+      "domain": "firstlite.com",
       "type": "price_shift",
-      "fromUsd": 9246.88,
-      "toUsd": 9279.39,
-      "detectedAt": "2026-12-19T19:54:38.494Z"
+      "fromUsd": 123.79,
+      "toUsd": 127.13,
+      "detectedAt": "2026-12-19T21:39:49.274Z"
     },
     {
-      "domain": "eastfork.com",
+      "domain": "filson.com",
       "type": "price_shift",
-      "fromUsd": 102.46,
-      "toUsd": 107.55,
-      "detectedAt": "2026-12-19T19:54:51.699Z"
+      "fromUsd": 271.06,
+      "toUsd": 203.02,
+      "detectedAt": "2026-12-19T21:39:49.507Z"
     }
   ],
   "leaderboard": [
@@ -1840,9 +1805,9 @@
       "estMinUsd": 120,
       "estMaxUsd": 625,
       "estSavingsUsd": 0,
-      "avgPrice": 123.79,
+      "avgPrice": 127.13,
       "sampledProducts": 250,
-      "oosPct": 14,
+      "oosPct": 13,
       "apps": [
         "Klaviyo",
         "Judge.me Reviews",
@@ -1872,9 +1837,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1794,
+      "ttfbMs": 1325,
       "externalScripts": 31,
-      "updatedAt": "2026-12-16 13:24:14"
+      "updatedAt": "2026-12-19 21:39:49"
     },
     {
       "domain": "rouje.com",
@@ -3069,7 +3034,7 @@
       "domain": "dissh.com",
       "url": "https://dissh.com",
       "title": "DISSH | Explore Women's Clothing, Designed in Australia",
-      "themeName": "DC Deployment 07\\/12 [main] - WK51",
+      "themeName": "DC Deployment 07\\/12 [main] - WK51 - 17\\/12 [main]",
       "currency": "USD",
       "isShopify": true,
       "score": 77,
@@ -3078,9 +3043,9 @@
       "estMinUsd": 805,
       "estMaxUsd": 2560,
       "estSavingsUsd": 0,
-      "avgPrice": 158.47,
+      "avgPrice": 159.31,
       "sampledProducts": 250,
-      "oosPct": 5,
+      "oosPct": 6,
       "apps": [
         "Klaviyo",
         "Gorgias Helpdesk",
@@ -3114,9 +3079,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1615,
-      "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:23:57"
+      "ttfbMs": 1608,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-19 21:39:38"
     },
     {
       "domain": "kravebeauty.com",
@@ -3902,8 +3867,8 @@
       "estMinUsd": 314,
       "estMaxUsd": 1449,
       "estSavingsUsd": 0,
-      "avgPrice": 50.25,
-      "sampledProducts": 81,
+      "avgPrice": 50.81,
+      "sampledProducts": 82,
       "oosPct": 0,
       "apps": [
         "Klaviyo",
@@ -3934,9 +3899,9 @@
         "twitter": "https://twitter.com/getgraza",
         "youtube": ""
       },
-      "ttfbMs": 2382,
+      "ttfbMs": 2684,
       "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:39:28"
+      "updatedAt": "2026-12-19 21:39:58"
     },
     {
       "domain": "kytebaby.com",
@@ -4340,9 +4305,9 @@
       "estMinUsd": 334,
       "estMaxUsd": 1299,
       "estSavingsUsd": 0,
-      "avgPrice": 103.13,
-      "sampledProducts": 250,
-      "oosPct": 6,
+      "avgPrice": 104.07,
+      "sampledProducts": 249,
+      "oosPct": 7,
       "apps": [
         "Klaviyo",
         "Yotpo",
@@ -4372,9 +4337,9 @@
         "twitter": "https://www.x.com/GORUCK",
         "youtube": ""
       },
-      "ttfbMs": 2409,
+      "ttfbMs": 2095,
       "externalScripts": 27,
-      "updatedAt": "2026-12-16 13:39:28"
+      "updatedAt": "2026-12-19 21:39:58"
     },
     {
       "domain": "nanit.com",
@@ -6889,9 +6854,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 890,
+      "ttfbMs": 1326,
       "externalScripts": 11,
-      "updatedAt": "2026-12-19 19:53:18"
+      "updatedAt": "2026-12-19 21:39:01"
     },
     {
       "domain": "nvgtn.com",
@@ -7718,62 +7683,9 @@
         "twitter": "https://twitter.com/thefieldcompany",
         "youtube": ""
       },
-      "ttfbMs": 4797,
+      "ttfbMs": 2361,
       "externalScripts": 22,
-      "updatedAt": "2026-12-16 13:24:12"
-    },
-    {
-      "domain": "gloriousgaming.com",
-      "url": "https://gloriousgaming.com",
-      "title": "Custom Mechanical Keyboards, Gaming Mice, and PC Gear",
-      "themeName": "E-Commerce | Live",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 73,
-      "grade": "B",
-      "appsCount": 6,
-      "estMinUsd": 184,
-      "estMaxUsd": 909,
-      "estSavingsUsd": 0,
-      "avgPrice": 63.41,
-      "sampledProducts": 236,
-      "oosPct": 99,
-      "apps": [
-        "Klaviyo",
-        "Yotpo",
-        "Gorgias Helpdesk",
-        "Microsoft Clarity",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (99% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/glorious",
-        "tiktok": "https://www.tiktok.com/@gloriouspcgaming",
-        "facebook": "",
-        "twitter": "https://twitter.com/Glorious",
-        "youtube": "https://www.youtube.com/channel/UCQ5p1lPCBwJgb4m4xTALVgg"
-      },
-      "ttfbMs": 1529,
-      "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:24:20"
+      "updatedAt": "2026-12-19 21:39:38"
     },
     {
       "domain": "matadorup.com",
@@ -9389,56 +9301,6 @@
       "ttfbMs": 5,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:29"
-    },
-    {
-      "domain": "filson.com",
-      "url": "https://filson.com",
-      "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
-      "themeName": "[BF] Production [12.10 Heritage Leather Bags]",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 71,
-      "grade": "B",
-      "appsCount": 3,
-      "estMinUsd": 195,
-      "estMaxUsd": 800,
-      "estSavingsUsd": 0,
-      "avgPrice": 271.06,
-      "sampledProducts": 250,
-      "oosPct": 5,
-      "apps": [
-        "Klaviyo",
-        "Elevar Tracking",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/filson1897",
-        "tiktok": "https://www.tiktok.com/@filsonlife",
-        "facebook": "https://www.facebook.com/filson",
-        "twitter": "https://x.com/filson",
-        "youtube": "https://www.youtube.com/@filson"
-      },
-      "ttfbMs": 1948,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:24:14"
     },
     {
       "domain": "cieleathletics.com",
@@ -11060,6 +10922,59 @@
       "updatedAt": "2026-12-16 21:24:28"
     },
     {
+      "domain": "gloriousgaming.com",
+      "url": "https://gloriousgaming.com",
+      "title": "Custom Mechanical Keyboards, Gaming Mice, and PC Gear",
+      "themeName": "E-Commerce | Live",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 6,
+      "estMinUsd": 184,
+      "estMaxUsd": 909,
+      "estSavingsUsd": 0,
+      "avgPrice": 63.16,
+      "sampledProducts": 236,
+      "oosPct": 99,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (99% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/glorious",
+        "tiktok": "https://www.tiktok.com/@gloriouspcgaming",
+        "facebook": "",
+        "twitter": "https://twitter.com/Glorious",
+        "youtube": "https://www.youtube.com/channel/UCQ5p1lPCBwJgb4m4xTALVgg"
+      },
+      "ttfbMs": 2446,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-19 21:39:55"
+    },
+    {
       "domain": "hedleyandbennett.com",
       "url": "https://hedleyandbennett.com",
       "title": "Hedley & Bennett",
@@ -11335,6 +11250,60 @@
       "ttfbMs": 1425,
       "externalScripts": 32,
       "updatedAt": "2026-12-19 19:54:27"
+    },
+    {
+      "domain": "filson.com",
+      "url": "https://filson.com",
+      "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
+      "themeName": "[BF] Production [12.17 Gift Guide]",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 195,
+      "estMaxUsd": 800,
+      "estSavingsUsd": 0,
+      "avgPrice": 203.02,
+      "sampledProducts": 250,
+      "oosPct": 22,
+      "apps": [
+        "Klaviyo",
+        "Elevar Tracking",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (22% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/filson1897",
+        "tiktok": "https://www.tiktok.com/@filsonlife",
+        "facebook": "https://www.facebook.com/filson",
+        "twitter": "https://x.com/filson",
+        "youtube": "https://www.youtube.com/@filson"
+      },
+      "ttfbMs": 1675,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-19 21:39:49"
     },
     {
       "domain": "morphe.com",
@@ -15537,7 +15506,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (36 external JS files on homepage)"
+          "title": "Heavy Script Bloat (37 external JS files on homepage)"
         }
       ],
       "leaksCount": 4,
@@ -15551,9 +15520,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/channel/UCiEeTjShe9WeBbeCeImT8WA"
       },
-      "ttfbMs": 2095,
-      "externalScripts": 36,
-      "updatedAt": "2026-12-16 13:24:14"
+      "ttfbMs": 1941,
+      "externalScripts": 37,
+      "updatedAt": "2026-12-19 21:39:49"
     },
     {
       "domain": "loungeunderwear.com",
@@ -17646,9 +17615,9 @@
         "twitter": "https://twitter.com/GoalZero",
         "youtube": ""
       },
-      "ttfbMs": 617,
-      "externalScripts": 22,
-      "updatedAt": "2026-12-16 13:24:19"
+      "ttfbMs": 1022,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-19 21:39:54"
     },
     {
       "domain": "parachutehome.com",
