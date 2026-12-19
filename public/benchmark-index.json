@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T12:27:01.514Z",
+  "updatedAt": "2026-12-19T14:27:32.054Z",
   "brandsTracked": 342,
-  "totalSeedPool": 622,
-  "newlyDiscoveredSeeds": 5,
+  "totalSeedPool": 625,
+  "newlyDiscoveredSeeds": 3,
   "segments": {
     "missingEmailSms": 162,
     "missingReviews": 213,
@@ -103,40 +103,7 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [
-    {
-      "domain": "weswoo.com",
-      "type": "app_stack_change",
-      "addedApps": [
-        "Google Analytics / GTM"
-      ],
-      "removedApps": [],
-      "detectedAt": "2026-12-19T12:26:46.433Z"
-    },
-    {
-      "domain": "gymshark.com",
-      "type": "app_stack_change",
-      "addedApps": [
-        "Shop Pay / Shop App"
-      ],
-      "removedApps": [],
-      "detectedAt": "2026-12-19T12:26:52.013Z"
-    },
-    {
-      "domain": "kith.com",
-      "type": "price_shift",
-      "fromUsd": 442.72,
-      "toUsd": 266.23,
-      "detectedAt": "2026-12-19T12:26:54.510Z"
-    },
-    {
-      "domain": "fashionnova.com",
-      "type": "price_shift",
-      "fromUsd": 60.55,
-      "toUsd": 49.03,
-      "detectedAt": "2026-12-19T12:26:55.641Z"
-    }
-  ],
+  "recentChanges": [],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -2926,6 +2893,59 @@
       "updatedAt": "2026-12-16 23:25:27"
     },
     {
+      "domain": "bigidesign.com",
+      "url": "https://bigidesign.com",
+      "title": "EDC Pen | EDC Pocket Tool | Titanium Watch\n– Big Idea Design LLC",
+      "themeName": "Motion - PS Copy",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 79,
+      "grade": "B",
+      "appsCount": 10,
+      "estMinUsd": 270,
+      "estMaxUsd": 1125,
+      "estSavingsUsd": 0,
+      "avgPrice": 198.13,
+      "sampledProducts": 147,
+      "oosPct": 48,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Judge.me Reviews",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Meta Pixel",
+        "Google Analytics / GTM",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (48% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "co***@bigidesign.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/bigidesign",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/BIGIDEADESIGNLLC",
+        "twitter": "https://twitter.com/bigidesign",
+        "youtube": "https://www.youtube.com/channel/UCymeXUIZUSeBYx5bghfgiaA"
+      },
+      "ttfbMs": 797,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-19 14:27:17"
+    },
+    {
       "domain": "beistravel.com",
       "url": "https://beistravel.com",
       "title": "BÉIS Travel | The Ultimate Travel Essential | Luggage, Bags & More",
@@ -3390,9 +3410,9 @@
       "estMinUsd": 433,
       "estMaxUsd": 1958,
       "estSavingsUsd": 0,
-      "avgPrice": 50,
-      "sampledProducts": 197,
-      "oosPct": 7,
+      "avgPrice": 50.13,
+      "sampledProducts": 198,
+      "oosPct": 6,
       "apps": [
         "Klaviyo",
         "Yotpo",
@@ -3423,9 +3443,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 2463,
-      "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:23:23"
+      "ttfbMs": 2843,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-19 14:27:03"
     },
     {
       "domain": "deathwishcoffee.com",
@@ -4249,9 +4269,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1399,
+      "ttfbMs": 1510,
       "externalScripts": 40,
-      "updatedAt": "2026-12-16 13:23:36"
+      "updatedAt": "2026-12-19 14:27:15"
     },
     {
       "domain": "goruck.com",
@@ -5296,9 +5316,9 @@
         "twitter": "https://twitter.com/trybachans",
         "youtube": ""
       },
-      "ttfbMs": 772,
+      "ttfbMs": 1080,
       "externalScripts": 13,
-      "updatedAt": "2026-12-16 13:23:31"
+      "updatedAt": "2026-12-19 14:27:04"
     },
     {
       "domain": "perfectsnacks.com",
@@ -5991,9 +6011,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 844,
+      "ttfbMs": 1419,
       "externalScripts": 61,
-      "updatedAt": "2026-12-16 13:23:51"
+      "updatedAt": "2026-12-19 14:27:23"
     },
     {
       "domain": "allbirds.com",
@@ -6368,7 +6388,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (48 external JS files on homepage)"
+          "title": "Heavy Script Bloat (49 external JS files on homepage)"
         }
       ],
       "leaksCount": 2,
@@ -6382,9 +6402,9 @@
         "twitter": "https://twitter.com/bboutique",
         "youtube": ""
       },
-      "ttfbMs": 1858,
-      "externalScripts": 48,
-      "updatedAt": "2026-12-16 13:23:36"
+      "ttfbMs": 2194,
+      "externalScripts": 49,
+      "updatedAt": "2026-12-19 14:27:15"
     },
     {
       "domain": "setactive.co",
@@ -6768,9 +6788,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 294,
+      "ttfbMs": 1084,
       "externalScripts": 11,
-      "updatedAt": "2026-12-19 12:26:18"
+      "updatedAt": "2026-12-19 14:26:36"
     },
     {
       "domain": "nvgtn.com",
@@ -7386,59 +7406,6 @@
       "ttfbMs": 7,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:29"
-    },
-    {
-      "domain": "bigidesign.com",
-      "url": "https://bigidesign.com",
-      "title": "EDC Pen | EDC Pocket Tool | Titanium Watch\n– Big Idea Design LLC",
-      "themeName": "Motion - PS Copy",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 73,
-      "grade": "B",
-      "appsCount": 10,
-      "estMinUsd": 270,
-      "estMaxUsd": 1125,
-      "estSavingsUsd": 0,
-      "avgPrice": 196.49,
-      "sampledProducts": 146,
-      "oosPct": 48,
-      "apps": [
-        "Klaviyo",
-        "Attentive SMS",
-        "Judge.me Reviews",
-        "Gorgias Helpdesk",
-        "Microsoft Clarity",
-        "Meta Pixel",
-        "Google Analytics / GTM",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (48% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "co***@bigidesign.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/bigidesign",
-        "tiktok": "",
-        "facebook": "https://www.facebook.com/BIGIDEADESIGNLLC",
-        "twitter": "https://twitter.com/bigidesign",
-        "youtube": "https://www.youtube.com/channel/UCymeXUIZUSeBYx5bghfgiaA"
-      },
-      "ttfbMs": 1920,
-      "externalScripts": 17,
-      "updatedAt": "2026-12-16 13:23:37"
     },
     {
       "domain": "vincerocollective.com",
@@ -8369,9 +8336,9 @@
         "twitter": "https://x.com/BurgaOfficial",
         "youtube": "https://www.youtube.com/@burgaofficial"
       },
-      "ttfbMs": 1190,
-      "externalScripts": 13,
-      "updatedAt": "2026-12-16 13:23:51"
+      "ttfbMs": 1642,
+      "externalScripts": 14,
+      "updatedAt": "2026-12-19 14:27:23"
     },
     {
       "domain": "manduka.com",
@@ -9702,6 +9669,53 @@
       "updatedAt": "2026-12-18 19:27:56"
     },
     {
+      "domain": "anker.com",
+      "url": "https://anker.com",
+      "title": "Anker | Live Charged. - Anker US",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 139,
+      "estMaxUsd": 564,
+      "estSavingsUsd": 79,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Yotpo",
+        "Microsoft Clarity"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 1,
+      "emailsCount": 5,
+      "emailPreview": "su***@anker.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/anker_official",
+        "tiktok": "https://www.tiktok.com/@ankerofficial",
+        "facebook": "https://www.facebook.com/Anker.fans",
+        "twitter": "https://twitter.com/AnkerOfficial",
+        "youtube": "https://www.youtube.com/@DaraTah"
+      },
+      "ttfbMs": 1666,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-19 14:27:02"
+    },
+    {
       "domain": "tecovas.com",
       "url": "https://tecovas.com",
       "title": "https://tecovas.com",
@@ -10422,7 +10436,7 @@
       "domain": "benchmade.com",
       "url": "https://benchmade.com",
       "title": "Benchmade Knives | Explore High-Quality Knives & Cutlery",
-      "themeName": "[RC] 3.6.0 - 12\\/16\\/26 - GROUND SHIPPING CUTOFF",
+      "themeName": "[DRAFT] 12\\/18\\/26 - robots.txt update",
       "currency": "USD",
       "isShopify": true,
       "score": 67,
@@ -10433,7 +10447,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 289.37,
       "sampledProducts": 250,
-      "oosPct": 17,
+      "oosPct": 18,
       "apps": [
         "Klaviyo",
         "Postscript SMS",
@@ -10454,7 +10468,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (18% of sampled catalog)"
         }
       ],
       "leaksCount": 3,
@@ -10468,9 +10482,9 @@
         "twitter": "https://x.com/BenchmadeKnives",
         "youtube": "https://www.youtube.com/c/BenchmadeKnifeCompany"
       },
-      "ttfbMs": 3227,
-      "externalScripts": 19,
-      "updatedAt": "2026-12-16 13:23:38"
+      "ttfbMs": 2546,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-19 14:27:19"
     },
     {
       "domain": "partnerscoffee.com",
@@ -11115,8 +11129,8 @@
       "estMinUsd": 229,
       "estMaxUsd": 864,
       "estSavingsUsd": 0,
-      "avgPrice": 105.58,
-      "sampledProducts": 185,
+      "avgPrice": 104.8,
+      "sampledProducts": 188,
       "oosPct": 18,
       "apps": [
         "Klaviyo",
@@ -11151,9 +11165,9 @@
         "twitter": "https://twitter.com/andar",
         "youtube": "https://youtube.com/c/AndarGoods"
       },
-      "ttfbMs": 6178,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-16 13:23:19"
+      "ttfbMs": 2050,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-19 12:27:02"
     },
     {
       "domain": "counterculturecoffee.com",
@@ -13684,7 +13698,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (60 external JS files on homepage)"
+          "title": "Heavy Script Bloat (61 external JS files on homepage)"
         }
       ],
       "leaksCount": 4,
@@ -13698,56 +13712,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1920,
-      "externalScripts": 60,
-      "updatedAt": "2026-12-16 13:23:32"
-    },
-    {
-      "domain": "anker.com",
-      "url": "https://anker.com",
-      "title": "Anker | Live Charged. - Anker US",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 65,
-      "grade": "C",
-      "appsCount": 4,
-      "estMinUsd": 139,
-      "estMaxUsd": 564,
-      "estSavingsUsd": 79,
-      "avgPrice": null,
-      "sampledProducts": 0,
-      "oosPct": 0,
-      "apps": [
-        "Klaviyo",
-        "Judge.me Reviews",
-        "Yotpo",
-        "Microsoft Clarity"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 1,
-      "emailsCount": 5,
-      "emailPreview": "su***@anker.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/anker_official",
-        "tiktok": "https://www.tiktok.com/@ankerofficial",
-        "facebook": "https://www.facebook.com/Anker.fans",
-        "twitter": "https://twitter.com/AnkerOfficial",
-        "youtube": "https://www.youtube.com/@DaraTah"
-      },
-      "ttfbMs": 6725,
-      "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:23:20"
+      "ttfbMs": 2336,
+      "externalScripts": 61,
+      "updatedAt": "2026-12-19 14:27:06"
     },
     {
       "domain": "evergoods.us",
@@ -16184,7 +16151,7 @@
         },
         {
           "severity": "medium",
-          "title": "Heavy Script Bloat (55 external JS files on homepage)"
+          "title": "Heavy Script Bloat (56 external JS files on homepage)"
         }
       ],
       "leaksCount": 3,
@@ -16198,9 +16165,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 7426,
-      "externalScripts": 55,
-      "updatedAt": "2026-12-16 13:23:19"
+      "ttfbMs": 2332,
+      "externalScripts": 56,
+      "updatedAt": "2026-12-19 14:27:03"
     },
     {
       "domain": "scotchporter.com",
@@ -17872,6 +17839,61 @@
       "updatedAt": "2026-12-18 19:28:29"
     },
     {
+      "domain": "bricstore.com",
+      "url": "https://bricstore.com",
+      "title": "Bric's Milano | Luxury Italian Luggage & Travel Bags",
+      "themeName": "brics work sans + accessibility fix (Dec 9)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 55,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 77,
+      "estMaxUsd": 399,
+      "estSavingsUsd": 32,
+      "avgPrice": 357.77,
+      "sampledProducts": 240,
+      "oosPct": 43,
+      "apps": [
+        "Klaviyo",
+        "Microsoft Clarity",
+        "Lucky Orange",
+        "Google Analytics / GTM"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (43% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/bricsmilano",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/bricsusa",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCSo6sOkIfBSDCGI4Gc5aMew"
+      },
+      "ttfbMs": 1345,
+      "externalScripts": 21,
+      "updatedAt": "2026-12-19 14:27:18"
+    },
+    {
       "domain": "pasnormalstudios.com",
       "url": "https://pasnormalstudios.com",
       "title": "Pas Normal Studios | Premium Cycling Apparel",
@@ -18057,9 +18079,9 @@
       "estMinUsd": 155,
       "estMaxUsd": 500,
       "estSavingsUsd": 0,
-      "avgPrice": 38.5,
+      "avgPrice": 39.18,
       "sampledProducts": 250,
-      "oosPct": 27,
+      "oosPct": 25,
       "apps": [
         "TikTok Pixel",
         "Google Analytics / GTM",
@@ -18080,12 +18102,12 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (27% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (25% of sampled catalog)"
         }
       ],
       "leaksCount": 4,
       "conflictsCount": 0,
-      "emailsCount": 4,
+      "emailsCount": 3,
       "emailPreview": "cu***@brumate.com",
       "socials": {
         "instagram": "https://www.instagram.com/brumate",
@@ -18094,9 +18116,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/c/Br"
       },
-      "ttfbMs": 1841,
+      "ttfbMs": 3814,
       "externalScripts": 0,
-      "updatedAt": "2026-12-16 13:23:52"
+      "updatedAt": "2026-12-19 14:27:25"
     },
     {
       "domain": "ridge.com",
@@ -18568,9 +18590,9 @@
       "estMinUsd": 125,
       "estMaxUsd": 710,
       "estSavingsUsd": 20,
-      "avgPrice": 112.44,
+      "avgPrice": 112.69,
       "sampledProducts": 250,
-      "oosPct": 22,
+      "oosPct": 24,
       "apps": [
         "Klaviyo",
         "Mailchimp",
@@ -18593,7 +18615,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (22% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (24% of sampled catalog)"
         }
       ],
       "leaksCount": 4,
@@ -18607,64 +18629,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@banditrunning"
       },
-      "ttfbMs": 2344,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:23:33"
-    },
-    {
-      "domain": "bricstore.com",
-      "url": "https://bricstore.com",
-      "title": "Bric's Milano | Luxury Italian Luggage & Travel Bags",
-      "themeName": "brics work sans + accessibility fix (Dec 9)",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 49,
-      "grade": "D",
-      "appsCount": 4,
-      "estMinUsd": 77,
-      "estMaxUsd": 399,
-      "estSavingsUsd": 32,
-      "avgPrice": 357.77,
-      "sampledProducts": 240,
-      "oosPct": 43,
-      "apps": [
-        "Klaviyo",
-        "Microsoft Clarity",
-        "Lucky Orange",
-        "Google Analytics / GTM"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (43% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 1,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/bricsmilano",
-        "tiktok": "",
-        "facebook": "https://www.facebook.com/bricsusa",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/channel/UCSo6sOkIfBSDCGI4Gc5aMew"
-      },
-      "ttfbMs": 2090,
-      "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:23:41"
+      "ttfbMs": 2294,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-19 14:27:06"
     },
     {
       "domain": "level8cases.com",
