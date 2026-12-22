@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T21:39:58.729Z",
+  "updatedAt": "2026-12-22T20:47:25.473Z",
   "brandsTracked": 342,
-  "totalSeedPool": 634,
-  "newlyDiscoveredSeeds": 3,
+  "totalSeedPool": 648,
+  "newlyDiscoveredSeeds": 14,
   "segments": {
     "missingEmailSms": 164,
     "missingReviews": 214,
@@ -103,22 +103,7 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [
-    {
-      "domain": "firstlite.com",
-      "type": "price_shift",
-      "fromUsd": 123.79,
-      "toUsd": 127.13,
-      "detectedAt": "2026-12-19T21:39:49.274Z"
-    },
-    {
-      "domain": "filson.com",
-      "type": "price_shift",
-      "fromUsd": 271.06,
-      "toUsd": 203.02,
-      "detectedAt": "2026-12-19T21:39:49.507Z"
-    }
-  ],
+  "recentChanges": [],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -6854,9 +6839,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1326,
+      "ttfbMs": 981,
       "externalScripts": 11,
-      "updatedAt": "2026-12-19 21:39:01"
+      "updatedAt": "2026-12-22 20:45:37"
     },
     {
       "domain": "nvgtn.com",
