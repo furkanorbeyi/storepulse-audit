@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T19:48:11.067Z",
+  "updatedAt": "2026-12-23T21:47:22.471Z",
   "brandsTracked": 342,
-  "totalSeedPool": 658,
-  "newlyDiscoveredSeeds": 6,
+  "totalSeedPool": 666,
+  "newlyDiscoveredSeeds": 8,
   "segments": {
     "missingEmailSms": 164,
     "missingReviews": 214,
@@ -103,15 +103,7 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [
-    {
-      "domain": "knockaround.com",
-      "type": "price_shift",
-      "fromUsd": 21.99,
-      "toUsd": 30.65,
-      "detectedAt": "2026-12-23T19:48:11.043Z"
-    }
-  ],
+  "recentChanges": [],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -6847,9 +6839,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 999,
+      "ttfbMs": 709,
       "externalScripts": 11,
-      "updatedAt": "2026-12-23 19:46:50"
+      "updatedAt": "2026-12-23 21:46:09"
     },
     {
       "domain": "nvgtn.com",
