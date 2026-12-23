@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T20:47:25.473Z",
+  "updatedAt": "2026-12-23T16:29:54.721Z",
   "brandsTracked": 342,
-  "totalSeedPool": 648,
-  "newlyDiscoveredSeeds": 14,
+  "totalSeedPool": 652,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
     "missingEmailSms": 164,
     "missingReviews": 214,
@@ -6839,9 +6839,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 981,
+      "ttfbMs": 574,
       "externalScripts": 11,
-      "updatedAt": "2026-12-22 20:45:37"
+      "updatedAt": "2026-12-23 16:27:54"
     },
     {
       "domain": "nvgtn.com",
@@ -7350,7 +7350,7 @@
       "domain": "helinox.com",
       "url": "https://helinox.com",
       "title": "Helinox Official | Ultra Lightweight Outdoor Gear",
-      "themeName": "Gift_Guide_Dec_1_2026",
+      "themeName": "PDP cards - 12-17-2026",
       "currency": "USD",
       "isShopify": true,
       "score": 73,
@@ -7361,7 +7361,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 94.6,
       "sampledProducts": 160,
-      "oosPct": 20,
+      "oosPct": 19,
       "apps": [
         "Klaviyo",
         "Yotpo",
@@ -7381,7 +7381,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (20% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (19% of sampled catalog)"
         }
       ],
       "leaksCount": 3,
@@ -7395,9 +7395,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 773,
-      "externalScripts": 22,
-      "updatedAt": "2026-12-16 13:39:51"
+      "ttfbMs": 1509,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-23 16:29:34"
     },
     {
       "domain": "eachandevery.com",
@@ -10972,9 +10972,9 @@
       "estMinUsd": 124,
       "estMaxUsd": 909,
       "estSavingsUsd": 0,
-      "avgPrice": 119.72,
+      "avgPrice": 117.75,
       "sampledProducts": 250,
-      "oosPct": 48,
+      "oosPct": 51,
       "apps": [
         "Klaviyo",
         "Okendo Reviews",
@@ -10993,7 +10993,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (48% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (51% of sampled catalog)"
         }
       ],
       "leaksCount": 3,
@@ -11007,9 +11007,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 3088,
+      "ttfbMs": 3828,
       "externalScripts": 2,
-      "updatedAt": "2026-12-16 13:39:53"
+      "updatedAt": "2026-12-23 16:29:39"
     },
     {
       "domain": "andar.com",
@@ -12128,9 +12128,9 @@
       "estMinUsd": 15,
       "estMaxUsd": 15,
       "estSavingsUsd": 0,
-      "avgPrice": 44.59,
+      "avgPrice": 44.45,
       "sampledProducts": 227,
-      "oosPct": 11,
+      "oosPct": 7,
       "apps": [
         "Judge.me Reviews",
         "Shop Pay / Shop App"
@@ -12151,8 +12151,8 @@
       ],
       "leaksCount": 3,
       "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
+      "emailsCount": 1,
+      "emailPreview": "cu***@hario-usa.com",
       "socials": {
         "instagram": "https://instagram.com/hariousa",
         "tiktok": "https://tiktok.com/@hariousa",
@@ -12160,9 +12160,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@HarioUSA"
       },
-      "ttfbMs": 2448,
+      "ttfbMs": 2157,
       "externalScripts": 28,
-      "updatedAt": "2026-12-16 13:39:31"
+      "updatedAt": "2026-12-23 16:29:32"
     },
     {
       "domain": "chubbiesshorts.com",
@@ -18059,6 +18059,64 @@
       "updatedAt": "2026-12-16 21:24:28"
     },
     {
+      "domain": "harney.com",
+      "url": "https://harney.com",
+      "title": "https://harney.com",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 54,
+      "grade": "D",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 37.91,
+      "sampledProducts": 250,
+      "oosPct": 18,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (18% of sampled catalog)"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 6,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1127,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-23 16:29:31"
+    },
+    {
       "domain": "oseamalibu.com",
       "url": "https://oseamalibu.com",
       "title": "OSEA® Malibu | Vegan Seaweed Skincare & Body Care",
@@ -18747,64 +18805,6 @@
       "ttfbMs": 10190,
       "externalScripts": 0,
       "updatedAt": "2026-12-19 19:54:38"
-    },
-    {
-      "domain": "harney.com",
-      "url": "https://harney.com",
-      "title": "https://harney.com",
-      "themeName": null,
-      "currency": "USD",
-      "isShopify": true,
-      "score": 48,
-      "grade": "D",
-      "appsCount": 0,
-      "estMinUsd": 0,
-      "estMaxUsd": 0,
-      "estSavingsUsd": 0,
-      "avgPrice": 38.25,
-      "sampledProducts": 250,
-      "oosPct": 21,
-      "apps": [],
-      "leaks": [
-        {
-          "severity": "high",
-          "title": "No Lifecycle Email / SMS Retention Platform Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (21% of sampled catalog)"
-        },
-        {
-          "severity": "low",
-          "title": "Weak or Missing Homepage Meta Description"
-        }
-      ],
-      "leaksCount": 6,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1923,
-      "externalScripts": 0,
-      "updatedAt": "2026-12-16 13:39:30"
     },
     {
       "domain": "ryzesuperfoods.com",
