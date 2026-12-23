@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-23T21:47:22.471Z",
+  "updatedAt": "2026-12-23T23:47:53.008Z",
   "brandsTracked": 342,
   "totalSeedPool": 666,
-  "newlyDiscoveredSeeds": 8,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
-    "missingEmailSms": 164,
-    "missingReviews": 214,
-    "highOutOfStock": 107,
-    "heavyScriptBloat": 70,
+    "missingEmailSms": 165,
+    "missingReviews": 215,
+    "highOutOfStock": 108,
+    "heavyScriptBloat": 71,
     "overlappingApps": 36,
-    "highAppSpend": 274
+    "highAppSpend": 273
   },
   "topApps": [
     {
       "name": "Klaviyo",
       "slug": "klaviyo",
-      "count": 254,
+      "count": 253,
       "adoptionPct": 74
     },
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 223,
+      "count": 222,
       "adoptionPct": 65
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 204,
-      "adoptionPct": 60
+      "count": 203,
+      "adoptionPct": 59
     },
     {
       "name": "Microsoft Clarity",
@@ -57,7 +57,7 @@
     {
       "name": "Okendo Reviews",
       "slug": "okendo-reviews",
-      "count": 82,
+      "count": 81,
       "adoptionPct": 24
     },
     {
@@ -103,7 +103,41 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "domain": "kuiu.com",
+      "type": "price_shift",
+      "fromUsd": 79.38,
+      "toUsd": 74.82,
+      "detectedAt": "2026-12-23T23:47:22.360Z"
+    },
+    {
+      "domain": "keychron.com",
+      "type": "price_shift",
+      "fromUsd": 104.16,
+      "toUsd": 89.98,
+      "detectedAt": "2026-12-23T23:47:23.737Z"
+    },
+    {
+      "domain": "loandsons.com",
+      "type": "price_shift",
+      "fromUsd": 179.77,
+      "toUsd": 205.61,
+      "detectedAt": "2026-12-23T23:47:44.552Z"
+    },
+    {
+      "domain": "lesserevil.com",
+      "type": "app_stack_change",
+      "addedApps": [],
+      "removedApps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "detectedAt": "2026-12-23T23:47:52.989Z"
+    }
+  ],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -6789,61 +6823,6 @@
       "updatedAt": "2026-12-16 15:38:47"
     },
     {
-      "domain": "hismileteeth.com",
-      "url": "https://hismileteeth.com",
-      "title": "Hismile™ Official | At-home Oral Care",
-      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
-      "currency": "AUD",
-      "isShopify": true,
-      "score": 74,
-      "grade": "B",
-      "appsCount": 4,
-      "estMinUsd": 45,
-      "estMaxUsd": 250,
-      "estSavingsUsd": 0,
-      "avgPrice": 30.05,
-      "sampledProducts": 77,
-      "oosPct": 9,
-      "apps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "low",
-          "title": "Weak or Missing Homepage Meta Description"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 6,
-      "emailPreview": "pr***@hismileteeth.com",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 709,
-      "externalScripts": 11,
-      "updatedAt": "2026-12-23 21:46:09"
-    },
-    {
       "domain": "nvgtn.com",
       "url": "https://nvgtn.com",
       "title": "https://nvgtn.com",
@@ -7062,60 +7041,6 @@
       "ttfbMs": 1302,
       "externalScripts": 26,
       "updatedAt": "2026-12-16 21:25:36"
-    },
-    {
-      "domain": "kuiu.com",
-      "url": "https://kuiu.com",
-      "title": "KUIU | Performance Hunting Gear & Clothing",
-      "themeName": "KUIU Current | 12\\/11 12 AM",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 73,
-      "grade": "B",
-      "appsCount": 7,
-      "estMinUsd": 802,
-      "estMaxUsd": 2007,
-      "estSavingsUsd": 0,
-      "avgPrice": 79.38,
-      "sampledProducts": 250,
-      "oosPct": 35,
-      "apps": [
-        "Klaviyo",
-        "Yotpo",
-        "Gorgias Helpdesk",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App",
-        "Searchspring",
-        "PushOwl Web Push"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (35% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 5,
-      "emailPreview": "se***@kuiu.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/kuiu_official",
-        "tiktok": "https://www.tiktok.com/@kuiu_official",
-        "facebook": "https://www.facebook.com/KUIUultralight",
-        "twitter": "https://x.com/KUIU",
-        "youtube": ""
-      },
-      "ttfbMs": 1461,
-      "externalScripts": 16,
-      "updatedAt": "2026-12-16 13:40:02"
     },
     {
       "domain": "matchabar.co",
@@ -8964,58 +8889,6 @@
       "updatedAt": "2026-12-18 23:23:34"
     },
     {
-      "domain": "loandsons.com",
-      "url": "https://loandsons.com",
-      "title": "Travel Bags Designed Thoughtfully & Sustainably Made - Lo & Sons",
-      "themeName": "Summer Kickoff Sale 2026 - Pitch 4.1.5",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 71,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 274,
-      "estMaxUsd": 1099,
-      "estSavingsUsd": 0,
-      "avgPrice": 179.77,
-      "sampledProducts": 139,
-      "oosPct": 14,
-      "apps": [
-        "Klaviyo",
-        "Yotpo",
-        "Elevar Tracking",
-        "Shop Pay / Shop App",
-        "Shopify Inbox Chat"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (59 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 1,
-      "emailPreview": "su***@loandsons.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/loandsons",
-        "tiktok": "https://www.tiktok.com/@lo_and_sons",
-        "facebook": "https://www.facebook.com/loandsons",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 2489,
-      "externalScripts": 59,
-      "updatedAt": "2026-12-16 13:40:06"
-    },
-    {
       "domain": "peachandlily.com",
       "url": "https://peachandlily.com",
       "title": "Peach & Lily | Korean Skin Care and K-Beauty Products",
@@ -10275,6 +10148,61 @@
       "updatedAt": "2026-12-16 21:24:28"
     },
     {
+      "domain": "hismileteeth.com",
+      "url": "https://hismileteeth.com",
+      "title": "Hismile™ Official | At-home Oral Care",
+      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 68,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.05,
+      "sampledProducts": 77,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 6,
+      "emailPreview": "pr***@hismileteeth.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2105,
+      "externalScripts": 11,
+      "updatedAt": "2026-12-23 23:46:22"
+    },
+    {
       "domain": "benchmade.com",
       "url": "https://benchmade.com",
       "title": "Benchmade Knives | Explore High-Quality Knives & Cutlery",
@@ -10382,6 +10310,60 @@
       "ttfbMs": 2412,
       "externalScripts": 30,
       "updatedAt": "2026-12-18 21:28:45"
+    },
+    {
+      "domain": "kuiu.com",
+      "url": "https://kuiu.com",
+      "title": "KUIU | Performance Hunting Gear & Clothing",
+      "themeName": "KUIU Current | 12\\/11 12 AM",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 7,
+      "estMinUsd": 802,
+      "estMaxUsd": 2007,
+      "estSavingsUsd": 0,
+      "avgPrice": 74.82,
+      "sampledProducts": 250,
+      "oosPct": 23,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App",
+        "Searchspring",
+        "PushOwl Web Push"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (23% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 5,
+      "emailPreview": "se***@kuiu.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/kuiu_official",
+        "tiktok": "https://www.tiktok.com/@kuiu_official",
+        "facebook": "https://www.facebook.com/KUIUultralight",
+        "twitter": "https://x.com/KUIU",
+        "youtube": ""
+      },
+      "ttfbMs": 2162,
+      "externalScripts": 17,
+      "updatedAt": "2026-12-23 23:47:22"
     },
     {
       "domain": "golde.co",
@@ -11458,57 +11440,6 @@
       "updatedAt": "2026-12-19 19:54:51"
     },
     {
-      "domain": "lesserevil.com",
-      "url": "https://lesserevil.com",
-      "title": "LesserEvil Snacks | The Upgrade Your Pantry Deserves",
-      "themeName": "lesserevil-shopify-theme\\/main",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 4,
-      "estMinUsd": 64,
-      "estMaxUsd": 549,
-      "estSavingsUsd": 0,
-      "avgPrice": 5.31,
-      "sampledProducts": 27,
-      "oosPct": 93,
-      "apps": [
-        "Klaviyo",
-        "Okendo Reviews",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (93% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/lesserevilsnacks",
-        "tiktok": "https://www.tiktok.com/@lesserevilsnacks",
-        "facebook": "https://www.facebook.com/LesserEvilSnacks",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1952,
-      "externalScripts": 12,
-      "updatedAt": "2026-12-16 13:40:06"
-    },
-    {
       "domain": "jackery.com",
       "url": "https://jackery.com",
       "title": "Jackery® | No.1 Solar Generator Brand & Essential Home Backup",
@@ -11789,62 +11720,6 @@
       "ttfbMs": 8,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:29"
-    },
-    {
-      "domain": "keychron.com",
-      "url": "https://keychron.com",
-      "title": "Keychron | Custom Mechanical Keyboards for Mac, Windows and Phones",
-      "themeName": "dev-enterprise230_keychron",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 5,
-      "estMinUsd": 84,
-      "estMaxUsd": 364,
-      "estSavingsUsd": 0,
-      "avgPrice": 104.16,
-      "sampledProducts": 250,
-      "oosPct": 28,
-      "apps": [
-        "Klaviyo",
-        "Judge.me Reviews",
-        "PageFly",
-        "Microsoft Clarity",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (52 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/keychron",
-        "tiktok": "",
-        "facebook": "https://www.facebook.com/keychron",
-        "twitter": "https://twitter.com/KeychronMK",
-        "youtube": "https://www.youtube.com/@KeychronKeyboard"
-      },
-      "ttfbMs": 1489,
-      "externalScripts": 52,
-      "updatedAt": "2026-12-16 13:40:04"
     },
     {
       "domain": "rothys.com",
@@ -14774,6 +14649,62 @@
       "updatedAt": "2026-12-18 23:29:41"
     },
     {
+      "domain": "loandsons.com",
+      "url": "https://loandsons.com",
+      "title": "Travel Bags Designed Thoughtfully & Sustainably Made - Lo & Sons",
+      "themeName": "Summer Kickoff Sale 2026 - Pitch 4.1.5",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 274,
+      "estMaxUsd": 1099,
+      "estSavingsUsd": 0,
+      "avgPrice": 205.61,
+      "sampledProducts": 136,
+      "oosPct": 17,
+      "apps": [
+        "Klaviyo",
+        "Yotpo",
+        "Elevar Tracking",
+        "Shop Pay / Shop App",
+        "Shopify Inbox Chat"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (59 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@loandsons.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/loandsons",
+        "tiktok": "https://www.tiktok.com/@lo_and_sons",
+        "facebook": "https://www.facebook.com/loandsons",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 3039,
+      "externalScripts": 59,
+      "updatedAt": "2026-12-23 23:47:44"
+    },
+    {
       "domain": "tuftandneedle.com",
       "url": "https://tuftandneedle.com",
       "title": "Tuft & Needle Mattress Company - Wake Up Awake",
@@ -15395,6 +15326,62 @@
       "ttfbMs": 4522,
       "externalScripts": 20,
       "updatedAt": "2026-12-19 19:54:51"
+    },
+    {
+      "domain": "keychron.com",
+      "url": "https://keychron.com",
+      "title": "Keychron | Custom Mechanical Keyboards for Mac, Windows and Phones",
+      "themeName": "dev-enterprise230_keychron",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 84,
+      "estMaxUsd": 364,
+      "estSavingsUsd": 0,
+      "avgPrice": 89.98,
+      "sampledProducts": 250,
+      "oosPct": 26,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "PageFly",
+        "Microsoft Clarity",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (26% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (53 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/keychron",
+        "tiktok": "",
+        "facebook": "https://www.facebook.com/keychron",
+        "twitter": "https://twitter.com/KeychronMK",
+        "youtube": "https://www.youtube.com/@KeychronKeyboard"
+      },
+      "ttfbMs": 3085,
+      "externalScripts": 53,
+      "updatedAt": "2026-12-23 23:47:23"
     },
     {
       "domain": "drsquatch.com",
@@ -18576,62 +18563,6 @@
       "updatedAt": "2026-12-19 14:27:06"
     },
     {
-      "domain": "level8cases.com",
-      "url": "https://level8cases.com",
-      "title": "LEVEL8: Travel with Style",
-      "themeName": "Motion\\/线上主题",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 49,
-      "grade": "D",
-      "appsCount": 5,
-      "estMinUsd": 60,
-      "estMaxUsd": 349,
-      "estSavingsUsd": 20,
-      "avgPrice": 263.17,
-      "sampledProducts": 94,
-      "oosPct": 34,
-      "apps": [
-        "Omnisend",
-        "Mailchimp",
-        "PageFly",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (34% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 1,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/level8_official",
-        "tiktok": "https://www.tiktok.com/@level8cases",
-        "facebook": "https://www.facebook.com/Level8Group",
-        "twitter": "https://x.com/Level8Group",
-        "youtube": "https://www.youtube.com/@LEVEL8Luggage"
-      },
-      "ttfbMs": 2390,
-      "externalScripts": 34,
-      "updatedAt": "2026-12-16 13:40:06"
-    },
-    {
       "domain": "albaoptics.cc",
       "url": "https://albaoptics.cc",
       "title": "Alba Optics\n – albaoptics",
@@ -18807,6 +18738,64 @@
       "updatedAt": "2026-12-19 19:54:38"
     },
     {
+      "domain": "lesserevil.com",
+      "url": "https://lesserevil.com",
+      "title": "https://lesserevil.com",
+      "themeName": "lesserevil-shopify-theme\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 48,
+      "grade": "D",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 5.37,
+      "sampledProducts": 25,
+      "oosPct": 100,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 6,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 10675,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-23 23:47:52"
+    },
+    {
       "domain": "ryzesuperfoods.com",
       "url": "https://ryzesuperfoods.com",
       "title": "RYZE Mushroom Coffee",
@@ -18862,6 +18851,66 @@
       "ttfbMs": 2542,
       "externalScripts": 42,
       "updatedAt": "2026-12-16 23:25:28"
+    },
+    {
+      "domain": "level8cases.com",
+      "url": "https://level8cases.com",
+      "title": "LEVEL8: Travel with Style",
+      "themeName": "Motion\\/线上主题",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 43,
+      "grade": "D",
+      "appsCount": 5,
+      "estMinUsd": 60,
+      "estMaxUsd": 349,
+      "estSavingsUsd": 20,
+      "avgPrice": 263.17,
+      "sampledProducts": 94,
+      "oosPct": 34,
+      "apps": [
+        "Omnisend",
+        "Mailchimp",
+        "PageFly",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (34% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (35 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/level8_official",
+        "tiktok": "https://www.tiktok.com/@level8cases",
+        "facebook": "https://www.facebook.com/Level8Group",
+        "twitter": "https://x.com/Level8Group",
+        "youtube": "https://www.youtube.com/@LEVEL8Luggage"
+      },
+      "ttfbMs": 2401,
+      "externalScripts": 35,
+      "updatedAt": "2026-12-23 23:47:44"
     },
     {
       "domain": "higherdose.com",
