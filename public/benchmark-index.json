@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T16:29:54.721Z",
+  "updatedAt": "2026-12-23T19:48:11.067Z",
   "brandsTracked": 342,
-  "totalSeedPool": 652,
-  "newlyDiscoveredSeeds": 0,
+  "totalSeedPool": 658,
+  "newlyDiscoveredSeeds": 6,
   "segments": {
     "missingEmailSms": 164,
     "missingReviews": 214,
@@ -103,7 +103,15 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "domain": "knockaround.com",
+      "type": "price_shift",
+      "fromUsd": 21.99,
+      "toUsd": 30.65,
+      "detectedAt": "2026-12-23T19:48:11.043Z"
+    }
+  ],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -660,7 +668,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 1641.74,
       "sampledProducts": 250,
-      "oosPct": 9,
+      "oosPct": 3,
       "apps": [
         "Klaviyo",
         "Stamped.io",
@@ -690,9 +698,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 672,
-      "externalScripts": 22,
-      "updatedAt": "2026-12-16 13:39:54"
+      "ttfbMs": 530,
+      "externalScripts": 23,
+      "updatedAt": "2026-12-23 17:47:39"
     },
     {
       "domain": "fablepets.com",
@@ -1289,9 +1297,9 @@
       "estMinUsd": 274,
       "estMaxUsd": 1049,
       "estSavingsUsd": 0,
-      "avgPrice": 60.38,
+      "avgPrice": 60.4,
       "sampledProducts": 249,
-      "oosPct": 6,
+      "oosPct": 7,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -1319,9 +1327,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@katinusa"
       },
-      "ttfbMs": 736,
-      "externalScripts": 17,
-      "updatedAt": "2026-12-16 13:40:00"
+      "ttfbMs": 1460,
+      "externalScripts": 18,
+      "updatedAt": "2026-12-23 19:48:10"
     },
     {
       "domain": "mejuri.com",
@@ -2235,9 +2243,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1764,
+      "ttfbMs": 472,
       "externalScripts": 20,
-      "updatedAt": "2026-12-16 13:39:57"
+      "updatedAt": "2026-12-23 17:47:47"
     },
     {
       "domain": "lofree.co",
@@ -4929,9 +4937,9 @@
       "estMinUsd": 250,
       "estMaxUsd": 1000,
       "estSavingsUsd": 0,
-      "avgPrice": 47.45,
+      "avgPrice": 47.42,
       "sampledProducts": 250,
-      "oosPct": 9,
+      "oosPct": 6,
       "apps": [
         "Klaviyo",
         "Attentive SMS",
@@ -4963,9 +4971,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1290,
-      "externalScripts": 32,
-      "updatedAt": "2026-12-16 13:40:02"
+      "ttfbMs": 1431,
+      "externalScripts": 34,
+      "updatedAt": "2026-12-23 19:48:10"
     },
     {
       "domain": "sunski.com",
@@ -6839,9 +6847,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 574,
+      "ttfbMs": 999,
       "externalScripts": 11,
-      "updatedAt": "2026-12-23 16:27:54"
+      "updatedAt": "2026-12-23 19:46:50"
     },
     {
       "domain": "nvgtn.com",
@@ -7964,9 +7972,9 @@
       "estMinUsd": 15,
       "estMaxUsd": 15,
       "estSavingsUsd": 0,
-      "avgPrice": 85.84,
-      "sampledProducts": 47,
-      "oosPct": 6,
+      "avgPrice": 79.1,
+      "sampledProducts": 53,
+      "oosPct": 8,
       "apps": [
         "Judge.me Reviews",
         "Shop Pay / Shop App"
@@ -7996,9 +8004,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@KarasPenCompany"
       },
-      "ttfbMs": 1724,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-16 13:39:57"
+      "ttfbMs": 438,
+      "externalScripts": 31,
+      "updatedAt": "2026-12-23 17:47:47"
     },
     {
       "domain": "cadenlane.com",
@@ -11124,62 +11132,6 @@
       "updatedAt": "2026-12-18 19:28:29"
     },
     {
-      "domain": "knockaround.com",
-      "url": "https://knockaround.com",
-      "title": "Knockaround® | Affordable Sunglasses from San Diego",
-      "themeName": "knockaround\\/live",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 67,
-      "grade": "C",
-      "appsCount": 5,
-      "estMinUsd": 159,
-      "estMaxUsd": 859,
-      "estSavingsUsd": 0,
-      "avgPrice": 21.99,
-      "sampledProducts": 111,
-      "oosPct": 5,
-      "apps": [
-        "Gorgias Helpdesk",
-        "Microsoft Clarity",
-        "Google Analytics / GTM",
-        "Rebuy Personalization",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "high",
-          "title": "No Lifecycle Email / SMS Retention Platform Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/knockaround",
-        "tiktok": "https://www.tiktok.com/@knockaroundsunglasses",
-        "facebook": "https://www.facebook.com/knockaround",
-        "twitter": "https://twitter.com/knockaround",
-        "youtube": ""
-      },
-      "ttfbMs": 1676,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-16 13:40:02"
-    },
-    {
       "domain": "demellierlondon.com",
       "url": "https://demellierlondon.com",
       "title": "DeMellier",
@@ -11401,8 +11353,8 @@
         "youtube": "https://www.youtube.com/channel/UCP7dyaZBHPSaBjvAQbc2oFg"
       },
       "ttfbMs": 410,
-      "externalScripts": 16,
-      "updatedAt": "2026-12-16 13:39:54"
+      "externalScripts": 17,
+      "updatedAt": "2026-12-23 17:47:39"
     },
     {
       "domain": "rhodeskin.com",
@@ -11563,6 +11515,62 @@
       "ttfbMs": 1952,
       "externalScripts": 12,
       "updatedAt": "2026-12-16 13:40:06"
+    },
+    {
+      "domain": "jackery.com",
+      "url": "https://jackery.com",
+      "title": "Jackery® | No.1 Solar Generator Brand & Essential Home Backup",
+      "themeName": "US3.0\\/main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 115,
+      "estMaxUsd": 515,
+      "estSavingsUsd": 0,
+      "avgPrice": 848.7,
+      "sampledProducts": 172,
+      "oosPct": 51,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Zendesk",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (51% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (79 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 5,
+      "emailPreview": "he***@jackery.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/jackeryusa",
+        "tiktok": "https://www.tiktok.com/@jackery.inc",
+        "facebook": "https://www.facebook.com/jackery.inc",
+        "twitter": "https://twitter.com/jackeryinc",
+        "youtube": "https://www.youtube.com/c/JackeryInc"
+      },
+      "ttfbMs": 1185,
+      "externalScripts": 79,
+      "updatedAt": "2026-12-23 17:47:48"
     },
     {
       "domain": "aloyoga.com",
@@ -12065,7 +12073,7 @@
       "domain": "ironflask.com",
       "url": "https://ironflask.com",
       "title": "Shop Insulated Water Bottles in Stainless Steel | Iron Flask",
-      "themeName": "IRO CYBER MONDAY 11-30 extra 10pct over 30",
+      "themeName": "IRO end-of-year deals 17-12",
       "currency": "USD",
       "isShopify": true,
       "score": 67,
@@ -12074,7 +12082,7 @@
       "estMinUsd": 45,
       "estMaxUsd": 250,
       "estSavingsUsd": 0,
-      "avgPrice": 14.68,
+      "avgPrice": 15.65,
       "sampledProducts": 15,
       "oosPct": 20,
       "apps": [
@@ -12111,9 +12119,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1780,
-      "externalScripts": 19,
-      "updatedAt": "2026-12-16 13:39:55"
+      "ttfbMs": 1509,
+      "externalScripts": 20,
+      "updatedAt": "2026-12-23 17:47:40"
     },
     {
       "domain": "hario-usa.com",
@@ -14280,7 +14288,7 @@
       "estSavingsUsd": 0,
       "avgPrice": 57.04,
       "sampledProducts": 93,
-      "oosPct": 17,
+      "oosPct": 26,
       "apps": [
         "Judge.me Reviews",
         "Shop Pay / Shop App"
@@ -14300,7 +14308,7 @@
         },
         {
           "severity": "high",
-          "title": "High Out-of-Stock Rate (17% of sampled catalog)"
+          "title": "High Out-of-Stock Rate (26% of sampled catalog)"
         }
       ],
       "leaksCount": 4,
@@ -14314,9 +14322,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 820,
-      "externalScripts": 10,
-      "updatedAt": "2026-12-16 13:39:54"
+      "ttfbMs": 960,
+      "externalScripts": 11,
+      "updatedAt": "2026-12-23 17:47:39"
     },
     {
       "domain": "taftclothing.com",
@@ -15005,6 +15013,62 @@
       "updatedAt": "2026-12-18 19:28:33"
     },
     {
+      "domain": "knockaround.com",
+      "url": "https://knockaround.com",
+      "title": "Knockaround® | Affordable Sunglasses from San Diego",
+      "themeName": "knockaround\\/live",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 61,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 159,
+      "estMaxUsd": 859,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.65,
+      "sampledProducts": 108,
+      "oosPct": 3,
+      "apps": [
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/knockaround",
+        "tiktok": "https://www.tiktok.com/@knockaroundsunglasses",
+        "facebook": "https://www.facebook.com/knockaround",
+        "twitter": "https://twitter.com/knockaround",
+        "youtube": ""
+      },
+      "ttfbMs": 2251,
+      "externalScripts": 30,
+      "updatedAt": "2026-12-23 19:48:11"
+    },
+    {
       "domain": "youngla.com",
       "url": "https://youngla.com",
       "title": "https://youngla.com",
@@ -15286,62 +15350,6 @@
       "ttfbMs": 4,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:33"
-    },
-    {
-      "domain": "jackery.com",
-      "url": "https://jackery.com",
-      "title": "Jackery® | No.1 Solar Generator Brand & Essential Home Backup",
-      "themeName": "US3.0\\/main",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 61,
-      "grade": "C",
-      "appsCount": 5,
-      "estMinUsd": 115,
-      "estMaxUsd": 515,
-      "estSavingsUsd": 0,
-      "avgPrice": 1005.87,
-      "sampledProducts": 158,
-      "oosPct": 53,
-      "apps": [
-        "Klaviyo",
-        "Judge.me Reviews",
-        "Zendesk",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (53% of sampled catalog)"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (76 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 5,
-      "emailPreview": "he***@jackery.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/jackeryusa",
-        "tiktok": "https://www.tiktok.com/@jackery.inc",
-        "facebook": "https://www.facebook.com/jackery.inc",
-        "twitter": "https://twitter.com/jackeryinc",
-        "youtube": "https://www.youtube.com/c/JackeryInc"
-      },
-      "ttfbMs": 2768,
-      "externalScripts": 76,
-      "updatedAt": "2026-12-16 13:39:58"
     },
     {
       "domain": "epicprovisions.com",
