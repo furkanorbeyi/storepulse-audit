@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T23:47:53.008Z",
+  "updatedAt": "2026-12-24T10:14:39.418Z",
   "brandsTracked": 342,
-  "totalSeedPool": 666,
-  "newlyDiscoveredSeeds": 0,
+  "totalSeedPool": 673,
+  "newlyDiscoveredSeeds": 7,
   "segments": {
     "missingEmailSms": 165,
     "missingReviews": 215,
@@ -103,41 +103,7 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [
-    {
-      "domain": "kuiu.com",
-      "type": "price_shift",
-      "fromUsd": 79.38,
-      "toUsd": 74.82,
-      "detectedAt": "2026-12-23T23:47:22.360Z"
-    },
-    {
-      "domain": "keychron.com",
-      "type": "price_shift",
-      "fromUsd": 104.16,
-      "toUsd": 89.98,
-      "detectedAt": "2026-12-23T23:47:23.737Z"
-    },
-    {
-      "domain": "loandsons.com",
-      "type": "price_shift",
-      "fromUsd": 179.77,
-      "toUsd": 205.61,
-      "detectedAt": "2026-12-23T23:47:44.552Z"
-    },
-    {
-      "domain": "lesserevil.com",
-      "type": "app_stack_change",
-      "addedApps": [],
-      "removedApps": [
-        "Klaviyo",
-        "Okendo Reviews",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "detectedAt": "2026-12-23T23:47:52.989Z"
-    }
-  ],
+  "recentChanges": [],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -6823,6 +6789,61 @@
       "updatedAt": "2026-12-16 15:38:47"
     },
     {
+      "domain": "hismileteeth.com",
+      "url": "https://hismileteeth.com",
+      "title": "Hismile™ Official | At-home Oral Care",
+      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 74,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.05,
+      "sampledProducts": 77,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 6,
+      "emailPreview": "pr***@hismileteeth.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 708,
+      "externalScripts": 11,
+      "updatedAt": "2026-12-24 10:13:19"
+    },
+    {
       "domain": "nvgtn.com",
       "url": "https://nvgtn.com",
       "title": "https://nvgtn.com",
@@ -10146,61 +10167,6 @@
       "ttfbMs": 6,
       "externalScripts": 0,
       "updatedAt": "2026-12-16 21:24:28"
-    },
-    {
-      "domain": "hismileteeth.com",
-      "url": "https://hismileteeth.com",
-      "title": "Hismile™ Official | At-home Oral Care",
-      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
-      "currency": "AUD",
-      "isShopify": true,
-      "score": 68,
-      "grade": "C",
-      "appsCount": 4,
-      "estMinUsd": 45,
-      "estMaxUsd": 250,
-      "estSavingsUsd": 0,
-      "avgPrice": 30.05,
-      "sampledProducts": 77,
-      "oosPct": 9,
-      "apps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "low",
-          "title": "Weak or Missing Homepage Meta Description"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 6,
-      "emailPreview": "pr***@hismileteeth.com",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 2105,
-      "externalScripts": 11,
-      "updatedAt": "2026-12-23 23:46:22"
     },
     {
       "domain": "benchmade.com",
