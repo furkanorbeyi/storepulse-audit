@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T14:14:52.919Z",
+  "updatedAt": "2026-12-24T16:24:39.729Z",
   "brandsTracked": 342,
-  "totalSeedPool": 675,
+  "totalSeedPool": 677,
   "newlyDiscoveredSeeds": 2,
   "segments": {
     "missingEmailSms": 165,
@@ -105,11 +105,23 @@
   ],
   "recentChanges": [
     {
-      "domain": "maidenhome.com",
+      "domain": "hismileteeth.com",
+      "type": "app_stack_change",
+      "addedApps": [
+        "Klaviyo",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "removedApps": [],
+      "detectedAt": "2026-12-24T16:23:01.165Z"
+    },
+    {
+      "domain": "meshki.com.au",
       "type": "price_shift",
-      "fromUsd": 5605.33,
-      "toUsd": 5749.29,
-      "detectedAt": "2026-12-24T14:14:52.742Z"
+      "fromUsd": 207.27,
+      "toUsd": 198.31,
+      "detectedAt": "2026-12-24T16:24:38.348Z"
     }
   ],
   "leaderboard": [
@@ -4940,9 +4952,9 @@
       "estMinUsd": 223,
       "estMaxUsd": 948,
       "estSavingsUsd": 0,
-      "avgPrice": 556.37,
+      "avgPrice": 555.67,
       "sampledProducts": 250,
-      "oosPct": 9,
+      "oosPct": 8,
       "apps": [
         "Klaviyo",
         "Okendo Reviews",
@@ -4975,9 +4987,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/c/StudioMcGeeDesign"
       },
-      "ttfbMs": 870,
+      "ttfbMs": 1214,
       "externalScripts": 51,
-      "updatedAt": "2026-12-16 13:40:12"
+      "updatedAt": "2026-12-24 16:24:39"
     },
     {
       "domain": "orbitkey.com",
@@ -6795,9 +6807,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1800,
+      "ttfbMs": 1664,
       "externalScripts": 11,
-      "updatedAt": "2026-12-24 14:13:39"
+      "updatedAt": "2026-12-24 16:23:01"
     },
     {
       "domain": "nvgtn.com",
@@ -7622,9 +7634,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 999,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:40:12"
+      "ttfbMs": 1327,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-24 16:24:38"
     },
     {
       "domain": "lalo.com",
@@ -13851,7 +13863,7 @@
       "estMinUsd": 0,
       "estMaxUsd": 0,
       "estSavingsUsd": 0,
-      "avgPrice": 207.27,
+      "avgPrice": 198.31,
       "sampledProducts": 250,
       "oosPct": 2,
       "apps": [],
@@ -13888,9 +13900,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 780,
+      "ttfbMs": 1172,
       "externalScripts": 0,
-      "updatedAt": "2026-12-16 13:40:12"
+      "updatedAt": "2026-12-24 16:24:38"
     },
     {
       "domain": "mvmt.com",
