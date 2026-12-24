@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T16:24:49.884Z",
-  "brandsTracked": 342,
-  "totalSeedPool": 677,
-  "newlyDiscoveredSeeds": 0,
+  "updatedAt": "2026-12-24T18:24:09.746Z",
+  "brandsTracked": 343,
+  "totalSeedPool": 682,
+  "newlyDiscoveredSeeds": 5,
   "segments": {
     "missingEmailSms": 165,
-    "missingReviews": 215,
+    "missingReviews": 216,
     "highOutOfStock": 108,
     "heavyScriptBloat": 71,
     "overlappingApps": 36,
@@ -15,19 +15,19 @@
     {
       "name": "Klaviyo",
       "slug": "klaviyo",
-      "count": 253,
+      "count": 254,
       "adoptionPct": 74
     },
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 222,
+      "count": 223,
       "adoptionPct": 65
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 203,
+      "count": 204,
       "adoptionPct": 59
     },
     {
@@ -103,20 +103,7 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [
-    {
-      "domain": "hismileteeth.com",
-      "type": "app_stack_change",
-      "addedApps": [],
-      "removedApps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "detectedAt": "2026-12-24T16:23:00.893Z"
-    }
-  ],
+  "recentChanges": [],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -2251,6 +2238,54 @@
       "ttfbMs": 472,
       "externalScripts": 20,
       "updatedAt": "2026-12-23 17:47:47"
+    },
+    {
+      "domain": "cultheir.com",
+      "url": "https://cultheir.com",
+      "title": "Cultheir - Heirloom Furniture and Home Decor",
+      "themeName": "⭐ PREVIEW — Sept 16 bath grid + Nov 16 fixes",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 83,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 4379.49,
+      "sampledProducts": 240,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Meta Pixel",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App",
+        "Shopify Inbox Chat"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "de***@cultheir.com",
+      "socials": {
+        "instagram": "https://instagram.com/cultheir",
+        "tiktok": "",
+        "facebook": "http://www.facebook.com/CULTHEIR",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 799,
+      "externalScripts": 19,
+      "updatedAt": "2026-12-24 18:22:33"
     },
     {
       "domain": "peteandpedro.com",
@@ -6748,9 +6783,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1664,
+      "ttfbMs": 551,
       "externalScripts": 11,
-      "updatedAt": "2026-12-24 16:23:01"
+      "updatedAt": "2026-12-24 18:22:43"
     },
     {
       "domain": "nvgtn.com",
