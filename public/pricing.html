@@ -3,9 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Pricing — StorePulse Pro | Shopify Tech Stack &amp; Performance Analytics SaaS</title>
-  <meta name="description" content="Transparent pricing for StorePulse Pro: Free 3-second Shopify storefront auditor, $29 one-time Benchmark Dataset Export, or $29/mo Pro Analytics SaaS subscription." />
-  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <title>Pricing — StorePulse Pro | Shopify Agency Audit Toolkit &amp; n8n AI Agent Vault</title>
+  <meta name="description" content="Free 3-second Shopify Theme & 48-App Detector, $29 one-time Agency Pro Toolkit + 5 Native n8n AI Agent Workflows (130 nodes, zero scraping APIs), or $9-$29/mo Live REST API on RapidAPI." />
   <style>
     :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#38bdf8; }
     * { box-sizing:border-box; }
@@ -14,13 +13,13 @@
     .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:16px 24px; border-bottom:1px solid var(--border); background:#0c1220; }
     .nav-brand { font-weight:800; font-size:1.1rem; color:#fff; }
     .nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:0.9rem; }
-    .wrap { max-width:1060px; margin:0 auto; padding:40px 20px 70px; }
-    .hero { text-align:center; max-width:720px; margin:0 auto 40px; }
-    .hero h1 { font-size:2.1rem; margin:0 0 12px; letter-spacing:-0.02em; }
+    .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 70px; }
+    .hero { text-align:center; max-width:760px; margin:0 auto 40px; }
+    .hero h1 { font-size:2.15rem; margin:0 0 12px; letter-spacing:-0.02em; }
     .hero p { color:var(--muted); font-size:1.05rem; margin:0; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:22px; }
     .plan { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; }
-    .plan.featured { border-color:var(--accent); box-shadow:0 0 0 1px rgba(16,185,129,0.35); }
+    .plan.featured { border-color:var(--accent); box-shadow:0 0 0 1px rgba(16,185,129,0.4), 0 16px 40px rgba(16,185,129,0.08); }
     .tag { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; padding:4px 10px; border-radius:999px; background:rgba(16,185,129,0.16); color:#34d399; margin-bottom:10px; }
     .price { font-size:2.3rem; font-weight:800; margin:10px 0 4px; }
     .price span { font-size:0.95rem; font-weight:500; color:var(--muted); }
@@ -28,8 +27,13 @@
     li { margin-bottom:9px; }
     .btn { display:block; text-align:center; padding:12px 16px; border-radius:9px; font-weight:700; font-size:0.95rem; cursor:pointer; border:none; width:100%; }
     .btn-primary { background:var(--accent); color:#042f2e; }
+    .btn-primary:hover { filter:brightness(1.07); }
     .btn-secondary { background:#1e293b; color:#fff; border:1px solid #334155; }
-    .faq { margin-top:48px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; }
+    .vault-strip { margin-top:38px; background:linear-gradient(135deg, rgba(16,185,129,0.09), rgba(56,189,248,0.06)); border:1px solid rgba(16,185,129,0.28); border-radius:14px; padding:24px 26px; }
+    .vault-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-top:14px; }
+    .vault-item { background:rgba(9,13,22,0.75); border:1px solid var(--border); border-radius:10px; padding:12px 14px; font-size:0.86rem; }
+    .vault-item strong { display:block; color:#fff; margin-bottom:4px; }
+    .faq { margin-top:42px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; }
     .faq h3 { margin:18px 0 6px; font-size:1.02rem; }
     .faq p { margin:0; color:var(--muted); font-size:0.93rem; }
     footer { border-top:1px solid var(--border); padding:24px 20px; text-align:center; color:var(--muted); font-size:0.85rem; }
@@ -41,16 +45,18 @@
     <a class="nav-brand" href="/">⚡ StorePulse <span style="font-weight:500;color:#10b981;font-size:0.8rem;">PRO</span></a>
     <div class="nav-links">
       <a href="/">Free Auditor</a>
+      <a href="/tools/shopify-theme-detector">Theme Detector</a>
+      <a href="/tools/shopify-app-detector">App Detector</a>
+      <a href="/tools/shopify-profit-calculator">Profit Calculator</a>
       <a href="/directory">Shopify Directory</a>
-      <a href="/vs/store-leads-alternative">vs Store Leads</a>
       <a href="/pricing" style="color:#34d399;font-weight:700;">Pricing</a>
     </div>
   </nav>
 
   <main class="wrap">
     <div class="hero">
-      <h1>Simple, Transparent Pricing for Shopify Analytics</h1>
-      <p>Audit any Shopify storefront's installed apps, monthly software spend, and performance bottlenecks for free — or unlock full benchmark CSV exports and Pro analytics.</p>
+      <h1>Audit Shopify Competitors &amp; Automate Monitoring Without $299/mo Subscriptions</h1>
+      <p>Use our live 3-second Shopify Theme &amp; 48-App Auditor for free — or grab the <strong>$29 One-Time Agency Pro Toolkit + 5 Native n8n AI Agent Vault</strong> with zero recurring fees.</p>
     </div>
 
     <div class="grid">
@@ -60,11 +66,11 @@
           <h2 style="margin:0;">StorePulse Free</h2>
           <div class="price">$0 <span>/ month</span></div>
           <ul>
-            <li>Unlimited 3-second single-store audits</li>
-            <li>30+ Shopify apps & pixels detected</li>
-            <li>Estimated monthly app spend & conflict alerts</li>
-            <li>Competitor Battle side-by-side view</li>
-            <li>Public Shopify DTC Benchmark Directory</li>
+            <li>Unlimited 3-second single-store &amp; 1v1 competitor audits</li>
+            <li>48+ Shopify apps, web pixels &amp; active theme detection</li>
+            <li>Bulk Multi-Store Batch Mode (up to 5 stores per scan)</li>
+            <li>White-label client PDF summary + SVG Health Badge</li>
+            <li>Free Theme Detector, App Detector &amp; Profit Calculator</li>
           </ul>
         </div>
         <a class="btn btn-secondary" href="/">Launch Free Auditor →</a>
@@ -72,98 +78,95 @@
 
       <div class="plan featured">
         <div>
-          <span class="tag">Most Popular · One-Time</span>
-          <h2 style="margin:0;">Benchmark Dataset (CSV)</h2>
+          <span class="tag">Best Value · One-Time Payment</span>
+          <h2 style="margin:0;">Agency Pro + 5 n8n AI Vault</h2>
           <div class="price">$29 <span>one-time</span></div>
           <ul>
-            <li>Instant CSV export of our verified Shopify DTC tech-stack index</li>
-            <li>Filter by performance signals: script bloat, stockout rates, app overlap</li>
-            <li>Installed apps catalog + estimated monthly software spend (USD)</li>
-            <li>Product catalog pricing &amp; storefront health scores (0–100)</li>
-            <li>No recurring subscription — pay once, keep forever</li>
+            <li><strong>5 Native n8n AI Agent Workflows (130 Nodes)</strong> — zero paid scraping APIs or RapidAPI fees</li>
+            <li>Dual-mode in every JSON: <strong>Interactive ReAct Chat Agent + Weekly Automated Pipeline</strong></li>
+            <li><strong>5 Ready-to-Import Google Sheets Starters</strong> + 5-Minute Quickstart Guide</li>
+            <li><strong>342+ Live Verified Shopify DTC Benchmarks CSV</strong> (apps, spend, pricing, stockout %)</li>
+            <li><strong>Commercial &amp; Agency Client License</strong> — deploy for unlimited clients forever</li>
           </ul>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <button class="btn btn-primary" type="button" onclick="openPaddleCheckout('pri_01m9xk27pqetnhbgnx2w4aye51')">Buy Benchmark CSV ($29 One-Time) →</button>
+          <button class="btn btn-primary" type="button" onclick="openVaultCheckout()">Get the 5-Agent Vault + CSV ($29) →</button>
           <a class="btn btn-secondary" href="/api/sample-csv?segment=all">⬇ Download Free 10-Store Sample CSV</a>
         </div>
       </div>
 
       <div class="plan">
         <div>
-          <span class="tag" style="background:rgba(56,189,248,0.16);color:#38bdf8;">For E-Commerce Teams</span>
-          <h2 style="margin:0;">StorePulse Pro + API</h2>
-          <div class="price">$29 <span>/ month</span></div>
+          <span class="tag" style="background:rgba(56,189,248,0.16);color:#38bdf8;">Live REST API · Pay Monthly</span>
+          <h2 style="margin:0;">StorePulse Live API</h2>
+          <div class="price">$9–$29 <span>/ month</span></div>
           <ul>
-            <li>5,000 live storefront analytics API calls / month</li>
-            <li>Unlimited CSV benchmark exports updated daily</li>
-            <li>Weekly Tech-Stack Change Radar (app added/removed alerts)</li>
-            <li>White-label PDF performance &amp; app-cost reports</li>
-            <li>Cancel anytime · 14-day refund policy</li>
+            <li><strong>BASIC ($0/mo):</strong> 50 live API requests / month to test</li>
+            <li><strong>PRO ($9/mo):</strong> 1,500 live Shopify, B2B &amp; YC intel calls / mo</li>
+            <li><strong>ULTRA ($29/mo):</strong> 10,000 live calls / mo for agencies &amp; SaaS</li>
+            <li>Zero headless browsers — sub-3s JSON responses</li>
+            <li>Instant API key &amp; billing via RapidAPI Hub</li>
           </ul>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <button class="btn btn-primary" type="button" onclick="openPaddleCheckout('pri_01m9xk57zwwab37cspqxgk98fa')">Subscribe to StorePulse Pro ($29/mo) →</button>
-          <a class="btn btn-secondary" style="font-size:0.84rem;padding:9px 12px;" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing" target="_blank" rel="noopener">Or Subscribe via RapidAPI Hub ($9–$29/mo) →</a>
+          <a class="btn btn-primary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing" target="_blank" rel="noopener">Subscribe on RapidAPI ($9–$29/mo) →</a>
+          <a class="btn btn-secondary" style="font-size:0.84rem;padding:9px 12px;" href="https://github.com/furkanorbeyi/mcp-apify-n8n-hub/blob/main/templates/native-1-shopify-ai-competitor-watchdog.json" target="_blank" rel="noopener">Try 1 Free Native n8n Workflow on GitHub →</a>
         </div>
       </div>
     </div>
 
+    <section class="vault-strip">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+        <div>
+          <span class="tag" style="margin-bottom:6px;">Included in the $29 Vault</span>
+          <h2 style="margin:0;font-size:1.25rem;">5 Plug-and-Play 100% Native n8n AI Agent Workflows (Zero Scraping Subscriptions)</h2>
+        </div>
+        <a href="https://github.com/furkanorbeyi/mcp-apify-n8n-hub/blob/main/templates/native-1-shopify-ai-competitor-watchdog.json" target="_blank" rel="noopener" style="font-size:0.88rem;font-weight:700;">Preview Workflow #1 Free →</a>
+      </div>
+      <div class="vault-grid">
+        <div class="vault-item"><strong>1. Shopify Competitor Watchdog</strong>Tracks theme, 30+ apps, price shifts &amp; diffs vs Google Sheets baseline + Slack/Gmail.</div>
+        <div class="vault-item"><strong>2. B2B Tech-Stack AI SDR Agent</strong>Scans 20+ SaaS tools + hiring intent, scores ICP 0–100 &amp; writes tailored outreach hooks.</div>
+        <div class="vault-item"><strong>3. Competitor Pain-Point Miner</strong>Mines live Hacker News &amp; Reddit switching complaints into an AI VoC opportunity matrix.</div>
+        <div class="vault-item"><strong>4. Shopify OOS &amp; Launch Radar</strong>Detects fresh SKU drops (&lt;=14d), markdown ratios &amp; stockout spikes via /products.json.</div>
+        <div class="vault-item"><strong>5. SEO Sitemap Content-Gap AI</strong>Parses competitor sitemap.xml &amp; robots.txt to generate H1/H2 SEO counter-briefs weekly.</div>
+      </div>
+    </section>
+
     <div class="faq">
       <h2 style="margin-top:0;">Frequently Asked Questions</h2>
-      <h3>How is billing and tax handled?</h3>
-      <p>Payments are processed securely via our Merchant of Record / billing partners (Paddle / RapidAPI), with full VAT/sales tax invoices issued automatically.</p>
+      <h3>Do the 5 n8n AI Agent workflows require paid scraping APIs?</h3>
+      <p>No. Every workflow in the $29 Vault uses 100% native n8n HTTP Request &amp; LangChain nodes querying public storefront HTML, <code>/products.json</code>, <code>sitemap.xml</code>, Reddit/HN JSON, and public job APIs directly. You only connect your own OpenAI (or Claude/Gemini/Ollama) key.</p>
+      <h3>How is billing, delivery, and tax handled?</h3>
+      <p>Instant digital delivery and global tax/VAT invoicing are processed securely via our checkout partners (Gumroad for the $29 one-time Vault, RapidAPI for monthly REST API plans).</p>
       <h3>What is your refund policy?</h3>
       <p>We offer a transparent 14-day refund policy. See our full <a href="/refund">Refund Policy</a> for details.</p>
       <h3>How fresh is the Shopify store data?</h3>
-      <p>Our autonomous StoreCrawler agent continuously re-audits indexed Shopify storefronts, updating installed apps, catalog pricing, out-of-stock ratios, and tech-stack change signals daily.</p>
-      <h3>Need help or custom data exports?</h3>
-      <p>Contact support at <strong>support@storepulse.dev</strong> or open an issue on our public repository.</p>
+      <p>Our autonomous StoreCrawler continuously audits live Shopify storefronts, updating installed apps, catalog pricing, out-of-stock ratios, and tech-stack signals daily.</p>
     </div>
   </main>
 
-  <div id="checkoutBanner" style="display:none;max-width:720px;margin:20px auto;padding:18px;border-radius:12px;background:rgba(16,185,129,0.14);border:1px solid #10b981;text-align:center;">
-    <h3 style="margin:0 0 8px;color:#34d399;">🎉 Payment Confirmed — Your Full CSV Lead Pack is Ready!</h3>
-    <p style="margin:0 0 12px;color:#d1d5db;">Click below to download the complete verified Shopify DTC Lead Pack CSV immediately.</p>
-    <a class="btn btn-primary" style="display:inline-block;width:auto;padding:10px 20px;" href="/api/sample-csv?segment=all&unlocked=pro">⬇ Download Full Pro CSV Now</a>
-  </div>
-
   <footer>
-    <div>© 2026 StorePulse — Live Shopify Tech Stack & Revenue Leak Intelligence</div>
+    <div>© 2026 StorePulse — Live Shopify Tech Stack &amp; Competitive Intelligence</div>
     <div style="margin-top:8px;">
       <a href="/pricing">Pricing</a>
       <a href="/directory">Directory</a>
+      <a href="/tools/shopify-theme-detector">Theme Detector</a>
+      <a href="/tools/shopify-app-detector">App Detector</a>
+      <a href="/tools/shopify-profit-calculator">Profit Calculator</a>
       <a href="/vs/store-leads-alternative">Store Leads Alternative</a>
-      <a href="/terms">Terms of Service</a>
-      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
       <a href="/refund">Refund Policy</a>
     </div>
   </footer>
   <script>
-    const PADDLE_TOKEN = 'live_326ba331cb5df7f3e00d7f87c0d';
-    if (window.Paddle) {
-      Paddle.Initialize({
-        token: PADDLE_TOKEN,
-        eventCallback: function(data) {
-          if (data && data.name === 'checkout.completed') {
-            document.getElementById('checkoutBanner').style.display = 'block';
-            window.location.href = '/api/sample-csv?segment=all&unlocked=pro';
-          }
-          if (data && (data.name === 'checkout.error' || data.name === 'checkout.warning')) {
-            window.open('https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing', '_blank');
-          }
-        }
-      });
-    }
-    function openPaddleCheckout(priceId) {
-      if (window.Paddle) {
-        Paddle.Checkout.open({
-          items: [{ priceId: priceId, quantity: 1 }],
-          settings: { displayMode: 'overlay', theme: 'dark', locale: 'en' }
-        });
-      } else {
-        window.open('https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing', '_blank');
-      }
+    // Set your live Gumroad product URL here once published (e.g. 'https://furkanorbeyi.gumroad.com/l/n8n-ai-agent-vault')
+    const GUMROAD_CHECKOUT_URL = '';
+    const RAPIDAPI_FALLBACK_URL = 'https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data/pricing';
+
+    function openVaultCheckout() {
+      const target = GUMROAD_CHECKOUT_URL || RAPIDAPI_FALLBACK_URL;
+      window.open(target, '_blank', 'noopener');
     }
   </script>
 </body>
