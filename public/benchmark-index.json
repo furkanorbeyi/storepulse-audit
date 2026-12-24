@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T16:24:39.729Z",
+  "updatedAt": "2026-12-24T16:24:49.884Z",
   "brandsTracked": 342,
   "totalSeedPool": 677,
-  "newlyDiscoveredSeeds": 2,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
     "missingEmailSms": 165,
     "missingReviews": 215,
@@ -107,21 +107,14 @@
     {
       "domain": "hismileteeth.com",
       "type": "app_stack_change",
-      "addedApps": [
+      "addedApps": [],
+      "removedApps": [
         "Klaviyo",
         "Klarna BNPL",
         "Afterpay BNPL",
         "Shop Pay / Shop App"
       ],
-      "removedApps": [],
-      "detectedAt": "2026-12-24T16:23:01.165Z"
-    },
-    {
-      "domain": "meshki.com.au",
-      "type": "price_shift",
-      "fromUsd": 207.27,
-      "toUsd": 198.31,
-      "detectedAt": "2026-12-24T16:24:38.348Z"
+      "detectedAt": "2026-12-24T16:23:00.893Z"
     }
   ],
   "leaderboard": [
@@ -4940,58 +4933,6 @@
       "updatedAt": "2026-12-18 23:23:54"
     },
     {
-      "domain": "mcgeeandco.com",
-      "url": "https://mcgeeandco.com",
-      "title": "Create Beautiful Spaces for Inspired Living - McGee & Co.",
-      "themeName": "prestige\\/master",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 77,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 223,
-      "estMaxUsd": 948,
-      "estSavingsUsd": 0,
-      "avgPrice": 555.67,
-      "sampledProducts": 250,
-      "oosPct": 8,
-      "apps": [
-        "Klaviyo",
-        "Okendo Reviews",
-        "LoyaltyLion",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (51 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://instagram.com/mcgeeandco",
-        "tiktok": "https://www.tiktok.com/@studio.mcgee",
-        "facebook": "https://facebook.com/McGeeAndCo",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/c/StudioMcGeeDesign"
-      },
-      "ttfbMs": 1214,
-      "externalScripts": 51,
-      "updatedAt": "2026-12-24 16:24:39"
-    },
-    {
       "domain": "orbitkey.com",
       "url": "https://orbitkey.com",
       "title": "Clever Organisation for Better Living – Orbitkey",
@@ -7587,58 +7528,6 @@
       "updatedAt": "2026-12-19 21:39:38"
     },
     {
-      "domain": "memobottle.com",
-      "url": "https://memobottle.com",
-      "title": "memobottle™ | Slim premium reusable water bottles",
-      "themeName": "BF BAU Main Sale Banner + memobento PDP",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 73,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 105,
-      "estMaxUsd": 610,
-      "estSavingsUsd": 0,
-      "avgPrice": 43.1,
-      "sampledProducts": 162,
-      "oosPct": 28,
-      "apps": [
-        "Klaviyo",
-        "Gorgias Helpdesk",
-        "Microsoft Clarity",
-        "Meta Pixel",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 2,
-      "emailPreview": "in***@theflank.com",
-      "socials": {
-        "instagram": "https://www.instagram.com/memobottle",
-        "tiktok": "https://www.tiktok.com/@memobottleaustralia",
-        "facebook": "https://www.facebook.com/memobottle",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1327,
-      "externalScripts": 24,
-      "updatedAt": "2026-12-24 16:24:38"
-    },
-    {
       "domain": "lalo.com",
       "url": "https://lalo.com",
       "title": "https://lalo.com",
@@ -8983,6 +8872,58 @@
       "ttfbMs": 1873,
       "externalScripts": 29,
       "updatedAt": "2026-12-24 12:14:38"
+    },
+    {
+      "domain": "mcgeeandco.com",
+      "url": "https://mcgeeandco.com",
+      "title": "Create Beautiful Spaces for Inspired Living - McGee & Co.",
+      "themeName": "prestige\\/master",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 223,
+      "estMaxUsd": 948,
+      "estSavingsUsd": 0,
+      "avgPrice": 555.67,
+      "sampledProducts": 250,
+      "oosPct": 8,
+      "apps": [
+        "Klaviyo",
+        "Okendo Reviews",
+        "LoyaltyLion",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (51 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://instagram.com/mcgeeandco",
+        "tiktok": "https://www.tiktok.com/@studio.mcgee",
+        "facebook": "https://facebook.com/McGeeAndCo",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/c/StudioMcGeeDesign"
+      },
+      "ttfbMs": 1887,
+      "externalScripts": 51,
+      "updatedAt": "2026-12-24 16:24:49"
     },
     {
       "domain": "pipettebaby.com",
@@ -11315,6 +11256,58 @@
       "ttfbMs": 410,
       "externalScripts": 17,
       "updatedAt": "2026-12-23 17:47:39"
+    },
+    {
+      "domain": "memobottle.com",
+      "url": "https://memobottle.com",
+      "title": "memobottle™ | Slim premium reusable water bottles",
+      "themeName": "BF BAU Main Sale Banner + memobento PDP",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 105,
+      "estMaxUsd": 610,
+      "estSavingsUsd": 0,
+      "avgPrice": 43.1,
+      "sampledProducts": 162,
+      "oosPct": 28,
+      "apps": [
+        "Klaviyo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity",
+        "Meta Pixel",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (28% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "in***@theflank.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/memobottle",
+        "tiktok": "https://www.tiktok.com/@memobottleaustralia",
+        "facebook": "https://www.facebook.com/memobottle",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1856,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-24 16:24:49"
     },
     {
       "domain": "rhodeskin.com",
@@ -13900,9 +13893,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1172,
+      "ttfbMs": 1798,
       "externalScripts": 0,
-      "updatedAt": "2026-12-24 16:24:38"
+      "updatedAt": "2026-12-24 16:24:49"
     },
     {
       "domain": "mvmt.com",
