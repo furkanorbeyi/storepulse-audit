@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T12:14:39.162Z",
+  "updatedAt": "2026-12-24T14:14:52.919Z",
   "brandsTracked": 342,
-  "totalSeedPool": 673,
-  "newlyDiscoveredSeeds": 0,
+  "totalSeedPool": 675,
+  "newlyDiscoveredSeeds": 2,
   "segments": {
     "missingEmailSms": 165,
     "missingReviews": 215,
@@ -105,18 +105,11 @@
   ],
   "recentChanges": [
     {
-      "domain": "luluandgeorgia.com",
+      "domain": "maidenhome.com",
       "type": "price_shift",
-      "fromUsd": 1376.77,
-      "toUsd": 1251.5,
-      "detectedAt": "2026-12-24T12:14:38.610Z"
-    },
-    {
-      "domain": "manieredevoir.com",
-      "type": "price_shift",
-      "fromUsd": 152.32,
-      "toUsd": 59.14,
-      "detectedAt": "2026-12-24T12:14:39.038Z"
+      "fromUsd": 5605.33,
+      "toUsd": 5749.29,
+      "detectedAt": "2026-12-24T14:14:52.742Z"
     }
   ],
   "leaderboard": [
@@ -2173,7 +2166,7 @@
       "estMinUsd": 60,
       "estMaxUsd": 265,
       "estSavingsUsd": 0,
-      "avgPrice": 5605.33,
+      "avgPrice": 5749.29,
       "sampledProducts": 250,
       "oosPct": 0,
       "apps": [
@@ -2203,9 +2196,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@maiden-home"
       },
-      "ttfbMs": 415,
-      "externalScripts": 27,
-      "updatedAt": "2026-12-16 13:40:11"
+      "ttfbMs": 1289,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-24 14:14:52"
     },
     {
       "domain": "july.com",
@@ -6802,9 +6795,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1775,
+      "ttfbMs": 1800,
       "externalScripts": 11,
-      "updatedAt": "2026-12-24 12:13:18"
+      "updatedAt": "2026-12-24 14:13:39"
     },
     {
       "domain": "nvgtn.com",
@@ -7076,9 +7069,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 971,
-      "externalScripts": 27,
-      "updatedAt": "2026-12-16 13:40:10"
+      "ttfbMs": 1609,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-24 14:14:52"
     },
     {
       "domain": "summerfridays.com",
@@ -7580,57 +7573,6 @@
       "ttfbMs": 2361,
       "externalScripts": 22,
       "updatedAt": "2026-12-19 21:39:38"
-    },
-    {
-      "domain": "matadorup.com",
-      "url": "https://matadorup.com",
-      "title": "Matador Travel Equipment",
-      "themeName": "LIVE (DON'T UNPUBLISH)",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 73,
-      "grade": "B",
-      "appsCount": 4,
-      "estMinUsd": 159,
-      "estMaxUsd": 764,
-      "estSavingsUsd": 0,
-      "avgPrice": 128.63,
-      "sampledProducts": 197,
-      "oosPct": 50,
-      "apps": [
-        "Klaviyo",
-        "Judge.me Reviews",
-        "Rebuy Personalization",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (50% of sampled catalog)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/matadorequipment",
-        "tiktok": "https://www.tiktok.com/@matadorequipment",
-        "facebook": "https://www.facebook.com/MatadorTravelEquipment",
-        "twitter": "",
-        "youtube": "https://www.youtube.com/channel/UCt74XhA7X0Q6EojB3AhoRtg"
-      },
-      "ttfbMs": 1166,
-      "externalScripts": 23,
-      "updatedAt": "2026-12-16 13:40:11"
     },
     {
       "domain": "memobottle.com",
@@ -11198,6 +11140,57 @@
       "updatedAt": "2026-12-19 21:39:49"
     },
     {
+      "domain": "matadorup.com",
+      "url": "https://matadorup.com",
+      "title": "Matador Travel Equipment",
+      "themeName": "LIVE (DON'T UNPUBLISH)",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 159,
+      "estMaxUsd": 764,
+      "estSavingsUsd": 0,
+      "avgPrice": 128.63,
+      "sampledProducts": 197,
+      "oosPct": 49,
+      "apps": [
+        "Klaviyo",
+        "Judge.me Reviews",
+        "Rebuy Personalization",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (49% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/matadorequipment",
+        "tiktok": "https://www.tiktok.com/@matadorequipment",
+        "facebook": "https://www.facebook.com/MatadorTravelEquipment",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/channel/UCt74XhA7X0Q6EojB3AhoRtg"
+      },
+      "ttfbMs": 2308,
+      "externalScripts": 24,
+      "updatedAt": "2026-12-24 14:14:52"
+    },
+    {
       "domain": "morphe.com",
       "url": "https://morphe.com",
       "title": "https://morphe.com",
@@ -12698,9 +12691,9 @@
         "twitter": "https://twitter.com/madeincookware",
         "youtube": "https://www.youtube.com/channel/UC7DtPpBFDPilyPLVQUa2SQw"
       },
-      "ttfbMs": 502,
+      "ttfbMs": 1152,
       "externalScripts": 30,
-      "updatedAt": "2026-12-16 13:40:11"
+      "updatedAt": "2026-12-24 14:14:52"
     },
     {
       "domain": "shopify.dev",
