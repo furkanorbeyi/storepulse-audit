@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T10:14:39.418Z",
+  "updatedAt": "2026-12-24T12:14:39.162Z",
   "brandsTracked": 342,
   "totalSeedPool": 673,
-  "newlyDiscoveredSeeds": 7,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
     "missingEmailSms": 165,
     "missingReviews": 215,
@@ -103,7 +103,22 @@
       "adoptionPct": 8
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "domain": "luluandgeorgia.com",
+      "type": "price_shift",
+      "fromUsd": 1376.77,
+      "toUsd": 1251.5,
+      "detectedAt": "2026-12-24T12:14:38.610Z"
+    },
+    {
+      "domain": "manieredevoir.com",
+      "type": "price_shift",
+      "fromUsd": 152.32,
+      "toUsd": 59.14,
+      "detectedAt": "2026-12-24T12:14:39.038Z"
+    }
+  ],
   "leaderboard": [
     {
       "domain": "gymreapers.com",
@@ -2240,54 +2255,6 @@
       "updatedAt": "2026-12-23 17:47:47"
     },
     {
-      "domain": "lofree.co",
-      "url": "https://lofree.co",
-      "title": "Lofree | Fun 2㎡ Designer for Mechanical Keyboard",
-      "themeName": "Lofree",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 83,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 65,
-      "estMaxUsd": 205,
-      "estSavingsUsd": 0,
-      "avgPrice": 73.07,
-      "sampledProducts": 122,
-      "oosPct": 8,
-      "apps": [
-        "Mailchimp",
-        "Privy",
-        "Judge.me Reviews",
-        "Google Analytics / GTM",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        }
-      ],
-      "leaksCount": 2,
-      "conflictsCount": 0,
-      "emailsCount": 3,
-      "emailPreview": "su***@lofree.co",
-      "socials": {
-        "instagram": "https://www.instagram.com/lofree.co",
-        "tiktok": "https://www.tiktok.com/@lofree_official",
-        "facebook": "https://www.facebook.com/groups",
-        "twitter": "https://x.com/lofreeco",
-        "youtube": "https://www.youtube.com/channel/UC9C5RXNJ0bGnxebRGsNO6CA"
-      },
-      "ttfbMs": 1417,
-      "externalScripts": 29,
-      "updatedAt": "2026-12-16 13:40:08"
-    },
-    {
       "domain": "peteandpedro.com",
       "url": "https://peteandpedro.com",
       "title": "Pete & Pedro | Best Men's Hairstyling, Haircare, & Grooming Products",
@@ -2384,9 +2351,9 @@
         "twitter": "https://twitter.com/maap_cc",
         "youtube": "https://www.youtube.com/c/MAAP_Apparel"
       },
-      "ttfbMs": 1744,
-      "externalScripts": 31,
-      "updatedAt": "2026-12-16 13:40:09"
+      "ttfbMs": 1489,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-24 12:14:37"
     },
     {
       "domain": "glowrecipe.com",
@@ -4011,58 +3978,6 @@
       "updatedAt": "2026-12-18 19:27:56"
     },
     {
-      "domain": "manieredevoir.com",
-      "url": "https://manieredevoir.com",
-      "title": "MDV | Manière De Voir — For The Tastemakers.",
-      "themeName": "MDV Dec Home 20261204",
-      "currency": "GBP",
-      "isShopify": true,
-      "score": 77,
-      "grade": "B",
-      "appsCount": 5,
-      "estMinUsd": 334,
-      "estMaxUsd": 1409,
-      "estSavingsUsd": 0,
-      "avgPrice": 152.32,
-      "sampledProducts": 250,
-      "oosPct": 1,
-      "apps": [
-        "Klaviyo",
-        "Attentive SMS",
-        "Yotpo",
-        "Gorgias Helpdesk",
-        "Microsoft Clarity"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (36 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 3,
-      "conflictsCount": 0,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/mdv",
-        "tiktok": "https://www.tiktok.com/@manieredevoir",
-        "facebook": "https://www.facebook.com/manieredevoirltd",
-        "twitter": "https://twitter.com/ManiereDeVoir",
-        "youtube": ""
-      },
-      "ttfbMs": 843,
-      "externalScripts": 36,
-      "updatedAt": "2026-12-16 13:40:10"
-    },
-    {
       "domain": "beyondyoga.com",
       "url": "https://beyondyoga.com",
       "title": "https://beyondyoga.com",
@@ -4805,9 +4720,9 @@
         "twitter": "",
         "youtube": "https://www.youtube.com/@loopycases7118"
       },
-      "ttfbMs": 1805,
-      "externalScripts": 17,
-      "updatedAt": "2026-12-16 13:40:09"
+      "ttfbMs": 2422,
+      "externalScripts": 18,
+      "updatedAt": "2026-12-24 12:14:39"
     },
     {
       "domain": "cafune.ca",
@@ -6233,6 +6148,54 @@
       "updatedAt": "2026-12-18 19:28:33"
     },
     {
+      "domain": "lofree.co",
+      "url": "https://lofree.co",
+      "title": "Lofree | Fun 2㎡ Designer for Mechanical Keyboard",
+      "themeName": "Lofree",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 77,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 65,
+      "estMaxUsd": 205,
+      "estSavingsUsd": 0,
+      "avgPrice": 73.07,
+      "sampledProducts": 122,
+      "oosPct": 8,
+      "apps": [
+        "Mailchimp",
+        "Privy",
+        "Judge.me Reviews",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        }
+      ],
+      "leaksCount": 2,
+      "conflictsCount": 0,
+      "emailsCount": 3,
+      "emailPreview": "su***@lofree.co",
+      "socials": {
+        "instagram": "https://www.instagram.com/lofree.co",
+        "tiktok": "https://www.tiktok.com/@lofree_official",
+        "facebook": "https://www.facebook.com/groups",
+        "twitter": "https://x.com/lofreeco",
+        "youtube": "https://www.youtube.com/channel/UC9C5RXNJ0bGnxebRGsNO6CA"
+      },
+      "ttfbMs": 2202,
+      "externalScripts": 28,
+      "updatedAt": "2026-12-24 12:14:17"
+    },
+    {
       "domain": "1stphorm.com",
       "url": "https://1stphorm.com",
       "title": "https://1stphorm.com",
@@ -6839,9 +6802,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 708,
+      "ttfbMs": 1775,
       "externalScripts": 11,
-      "updatedAt": "2026-12-24 10:13:19"
+      "updatedAt": "2026-12-24 12:13:18"
     },
     {
       "domain": "nvgtn.com",
@@ -8687,6 +8650,58 @@
       "updatedAt": "2026-12-16 21:25:39"
     },
     {
+      "domain": "manieredevoir.com",
+      "url": "https://manieredevoir.com",
+      "title": "MDV | Manière De Voir — For The Tastemakers.",
+      "themeName": "MDV Dec Home 20261204",
+      "currency": "GBP",
+      "isShopify": true,
+      "score": 71,
+      "grade": "B",
+      "appsCount": 5,
+      "estMinUsd": 334,
+      "estMaxUsd": 1409,
+      "estSavingsUsd": 0,
+      "avgPrice": 59.14,
+      "sampledProducts": 250,
+      "oosPct": 0,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Yotpo",
+        "Gorgias Helpdesk",
+        "Microsoft Clarity"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (37 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 3,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/mdv",
+        "tiktok": "https://www.tiktok.com/@manieredevoir",
+        "facebook": "https://www.facebook.com/manieredevoirltd",
+        "twitter": "https://twitter.com/ManiereDeVoir",
+        "youtube": ""
+      },
+      "ttfbMs": 2422,
+      "externalScripts": 37,
+      "updatedAt": "2026-12-24 12:14:39"
+    },
+    {
       "domain": "furyou.com",
       "url": "https://furyou.com",
       "title": "https://furyou.com",
@@ -8975,9 +8990,9 @@
       "estMinUsd": 348,
       "estMaxUsd": 998,
       "estSavingsUsd": 0,
-      "avgPrice": 41.69,
+      "avgPrice": 41.45,
       "sampledProducts": 250,
-      "oosPct": 7,
+      "oosPct": 6,
       "apps": [
         "Attentive SMS",
         "LoyaltyLion",
@@ -9011,9 +9026,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1832,
-      "externalScripts": 28,
-      "updatedAt": "2026-12-16 13:40:09"
+      "ttfbMs": 1873,
+      "externalScripts": 29,
+      "updatedAt": "2026-12-24 12:14:38"
     },
     {
       "domain": "pipettebaby.com",
@@ -17264,65 +17279,6 @@
       "updatedAt": "2026-12-16 13:40:24"
     },
     {
-      "domain": "luluandgeorgia.com",
-      "url": "https://luluandgeorgia.com",
-      "title": "Lulu and Georgia",
-      "themeName": "L+G \\u003c\\u003e Marqo | October 28",
-      "currency": "USD",
-      "isShopify": true,
-      "score": 55,
-      "grade": "C",
-      "appsCount": 8,
-      "estMinUsd": 665,
-      "estMaxUsd": 2164,
-      "estSavingsUsd": 250,
-      "avgPrice": 1376.77,
-      "sampledProducts": 250,
-      "oosPct": 22,
-      "apps": [
-        "Klaviyo",
-        "Attentive SMS",
-        "Judge.me Reviews",
-        "Zendesk",
-        "Google Analytics / GTM",
-        "Elevar Tracking",
-        "Shop Pay / Shop App",
-        "Trustpilot Reviews"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "high",
-          "title": "High Out-of-Stock Rate (22% of sampled catalog)"
-        },
-        {
-          "severity": "medium",
-          "title": "Heavy Script Bloat (44 external JS files on homepage)"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 1,
-      "emailsCount": 0,
-      "emailPreview": "",
-      "socials": {
-        "instagram": "https://www.instagram.com/luluandgeorgia",
-        "tiktok": "https://www.tiktok.com/@luluandgeorgia",
-        "facebook": "https://www.facebook.com/Luluandgeorgia",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1767,
-      "externalScripts": 44,
-      "updatedAt": "2026-12-16 13:40:09"
-    },
-    {
       "domain": "colourpop.com",
       "url": "https://colourpop.com",
       "title": "https://colourpop.com",
@@ -18471,6 +18427,65 @@
       "ttfbMs": 6,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:29"
+    },
+    {
+      "domain": "luluandgeorgia.com",
+      "url": "https://luluandgeorgia.com",
+      "title": "Lulu and Georgia",
+      "themeName": "L+G \\u003c\\u003e Marqo | October 28",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 49,
+      "grade": "D",
+      "appsCount": 8,
+      "estMinUsd": 665,
+      "estMaxUsd": 2164,
+      "estSavingsUsd": 250,
+      "avgPrice": 1251.5,
+      "sampledProducts": 250,
+      "oosPct": 21,
+      "apps": [
+        "Klaviyo",
+        "Attentive SMS",
+        "Judge.me Reviews",
+        "Zendesk",
+        "Google Analytics / GTM",
+        "Elevar Tracking",
+        "Shop Pay / Shop App",
+        "Trustpilot Reviews"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (21% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (45 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 1,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "https://www.instagram.com/luluandgeorgia",
+        "tiktok": "https://www.tiktok.com/@luluandgeorgia",
+        "facebook": "https://www.facebook.com/Luluandgeorgia",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2168,
+      "externalScripts": 45,
+      "updatedAt": "2026-12-24 12:14:38"
     },
     {
       "domain": "banditrunning.com",
