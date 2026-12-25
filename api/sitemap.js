@@ -28,6 +28,7 @@ export default function handler(req, res) {
     { loc: `${SITE_URL}/`, prio: '1.0' },
     { loc: `${SITE_URL}/directory`, prio: '0.9' },
     { loc: `${SITE_URL}/pricing`, prio: '0.9' },
+    { loc: `${SITE_URL}/vault`, prio: '0.95' },
     { loc: `${SITE_URL}/vs/store-leads-alternative`, prio: '0.9' },
     { loc: `${SITE_URL}/tools/shopify-theme-detector`, prio: '0.95' },
     { loc: `${SITE_URL}/tools/shopify-app-detector`, prio: '0.95' },
