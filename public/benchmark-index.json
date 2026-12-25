@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T00:25:11.408Z",
-  "brandsTracked": 344,
-  "totalSeedPool": 696,
-  "newlyDiscoveredSeeds": 5,
+  "updatedAt": "2026-12-25T17:34:03.714Z",
+  "brandsTracked": 345,
+  "totalSeedPool": 707,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
-    "missingEmailSms": 166,
+    "missingEmailSms": 167,
     "missingReviews": 217,
-    "highOutOfStock": 108,
+    "highOutOfStock": 109,
     "heavyScriptBloat": 71,
     "overlappingApps": 36,
     "highAppSpend": 273
@@ -21,13 +21,13 @@
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 223,
+      "count": 224,
       "adoptionPct": 65
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 204,
+      "count": 205,
       "adoptionPct": 59
     },
     {
@@ -58,7 +58,7 @@
       "name": "Okendo Reviews",
       "slug": "okendo-reviews",
       "count": 81,
-      "adoptionPct": 24
+      "adoptionPct": 23
     },
     {
       "name": "Elevar Tracking",
@@ -6729,9 +6729,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 895,
+      "ttfbMs": 729,
       "externalScripts": 11,
-      "updatedAt": "2026-12-25 00:24:00"
+      "updatedAt": "2026-12-25 17:32:49"
     },
     {
       "domain": "nvgtn.com",
@@ -14203,6 +14203,60 @@
       "ttfbMs": 208,
       "externalScripts": 26,
       "updatedAt": "2026-12-19 12:27:00"
+    },
+    {
+      "domain": "leaferservice.com",
+      "url": "https://leaferservice.com",
+      "title": "LED-Pflanzenlampen für Zimmerpflanzen | LEAFerservice",
+      "themeName": "Shop-V5.1\\/main",
+      "currency": "EUR",
+      "isShopify": true,
+      "score": 63,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 10,
+      "estMaxUsd": 120,
+      "estSavingsUsd": 0,
+      "avgPrice": 43.28,
+      "sampledProducts": 250,
+      "oosPct": 100,
+      "apps": [
+        "Loox Reviews",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (100% of sampled catalog)"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "da***@googlemail.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1615,
+      "externalScripts": 32,
+      "updatedAt": "2026-12-25 15:32:34"
     },
     {
       "domain": "ippodotea.com",
