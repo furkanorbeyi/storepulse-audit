@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T22:25:16.796Z",
-  "brandsTracked": 343,
-  "totalSeedPool": 691,
-  "newlyDiscoveredSeeds": 0,
+  "updatedAt": "2026-12-25T00:25:11.408Z",
+  "brandsTracked": 344,
+  "totalSeedPool": 696,
+  "newlyDiscoveredSeeds": 5,
   "segments": {
-    "missingEmailSms": 165,
-    "missingReviews": 216,
+    "missingEmailSms": 166,
+    "missingReviews": 217,
     "highOutOfStock": 108,
     "heavyScriptBloat": 71,
     "overlappingApps": 36,
@@ -6729,9 +6729,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 599,
+      "ttfbMs": 895,
       "externalScripts": 11,
-      "updatedAt": "2026-12-24 22:23:30"
+      "updatedAt": "2026-12-25 00:24:00"
     },
     {
       "domain": "nvgtn.com",
@@ -12786,6 +12786,56 @@
       "ttfbMs": 1286,
       "externalScripts": 0,
       "updatedAt": "2026-12-16 16:48:06"
+    },
+    {
+      "domain": "lightboard.co.il",
+      "url": "https://lightboard.co.il",
+      "title": "Lightboard · גלשן קיר עם התמונות שלכם | מתנה לגולשים",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "li***@gmail.com",
+      "socials": {
+        "instagram": "https://www.instagram.com/lightboardshop",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1780,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-25 00:24:02"
     },
     {
       "domain": "knix.com",
