@@ -242,11 +242,12 @@ export default function handler(req, res) {
 
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Need the Full ${index.brandsTracked}+ Storefront Tech-Stack Benchmark CSV?</h3>
-          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Compare installed Shopify apps, estimated software stack costs, and performance bottlenecks across ${index.brandsTracked}+ DTC brands for $29.</p>
+          <h3 style="margin:0 0 6px;">🤖 Monitor ${esc(store.domain)} Automatically in n8n + Get All ${index.brandsTracked}+ Brand Benchmarks ($29)</h3>
+          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Track price drops, new Shopify apps, and stockouts weekly with <strong>5 Native n8n AI Agent Workflows (130 nodes, zero scraping APIs)</strong> + full ${index.brandsTracked}+ DTC CSV — one-time $29.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="/pricing">Get Benchmark CSV ($29)</a>
+          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
+          <a class="btn btn-secondary" href="/vault">Preview 5 Agents</a>
           <a class="btn btn-secondary" href="/?domain=${encodeURIComponent(store.domain)}">Re-Run Live Audit</a>
         </div>
       </div>
@@ -284,12 +285,13 @@ export default function handler(req, res) {
       <p style="color:#9ca3af;margin-top:0;">${esc(seg.desc)}</p>
       <div class="cta-box">
         <div>
-          <h3 style="margin:0 0 6px;">Export All ${matched.length} Storefront Tech-Stack Benchmarks (CSV)</h3>
-          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Instant technical benchmark dataset with installed apps, monthly software spend estimates, and catalog metrics ($29).</p>
+          <h3 style="margin:0 0 6px;">Export All ${matched.length} Storefront Benchmarks + Automate Monitoring with 5 Native n8n AI Agents ($29)</h3>
+          <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Get the full verified Shopify DTC benchmark CSV plus 5 plug-and-play native n8n workflows (zero paid scraping APIs) for a one-time $29 payment.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="/pricing">Unlock Full Benchmark CSV ($29)</a>
-          <a class="btn btn-secondary" href="/api/sample-csv?segment=${encodeURIComponent(slug)}">Download 10-Row Free Sample CSV</a>
+          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
+          <a class="btn btn-secondary" href="/vault">Preview 5 Agents</a>
+          <a class="btn btn-secondary" href="/api/sample-csv?segment=${encodeURIComponent(slug)}">10-Row Free Sample CSV</a>
         </div>
       </div>
       <div class="card">${renderTable(matched)}</div>
