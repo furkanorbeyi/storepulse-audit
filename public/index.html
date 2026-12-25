@@ -197,6 +197,20 @@
         <div id="catalogInfo" class="sub" style="line-height:1.8;color:var(--text);"></div>
       </div>
 
+      <div class="section card" id="contextualVaultBox" style="display:none;background:linear-gradient(135deg, rgba(16,185,129,0.12), rgba(56,189,248,0.07));border-color:rgba(16,185,129,0.35);">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+          <div style="max-width:560px;">
+            <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;color:#34d399;letter-spacing:0.04em;margin-bottom:4px;">⚡ Automate This Competitor Audit · 100% Native n8n</div>
+            <h3 id="vaultDomainHeading" style="margin:0 0 6px;font-size:1.08rem;">Track Price Drops &amp; App Changes Automatically</h3>
+            <p style="margin:0;font-size:0.88rem;color:#d1d5db;">Don't check manually every week. Import our <strong>5 Native n8n AI Agent Workflows (130 nodes, zero scraping APIs)</strong> + 5 Google Sheets starters + 342-brand CSV for a single <strong>$29</strong> one-time payment.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault ($29) →</a>
+            <a class="btn" href="/vault">Preview 5 Agents</a>
+          </div>
+        </div>
+      </div>
+
       <div class="section card" id="outreachCard">
         <h2>📋 Priority Technical &amp; Conversion Optimization Roadmap <button class="btn" style="padding:5px 10px;font-size:0.8rem;" onclick="copyPitch()">Copy Summary</button></h2>
         <textarea id="pitchBox" class="pitch" readonly></textarea>
@@ -219,12 +233,13 @@
 
     <section class="pro-banner" id="agency-pro">
       <div>
-        <h3>Need to Audit 500–5,000 Shopify Prospects Automatically?</h3>
-        <p>Connect our zero-browser Shopify Intelligence API directly into n8n, Google Sheets, or Clay — qualify brands by installed apps, average price, and contact emails at $9/month.</p>
+        <h3>Automate Competitor Monitoring &amp; B2B Lead Research Without $299/mo Tools</h3>
+        <p>Grab the <strong>5 Native n8n AI Agent Vault (130 nodes, zero paid scraping APIs)</strong> + 5 Google Sheets starters + 343-brand Shopify benchmark CSV for <strong>$29 one-time</strong> — or connect our live REST API from $9/mo.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a class="btn primary" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Start Bulk API ($9/mo) →</a>
-        <a class="btn" href="https://apify.com/furkan_orbeyi/shopify-store-intel-enricher" target="_blank" rel="noopener">Run on Apify Store</a>
+        <a class="btn primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault ($29) →</a>
+        <a class="btn" href="/vault">Preview All 5 Agents</a>
+        <a class="btn" href="https://rapidapi.com/furkanorbeyi/api/b2b-lead-enricher-shopify-intel-and-ai-data" target="_blank" rel="noopener">Live API ($9/mo)</a>
       </div>
     </section>
   </div>
@@ -432,6 +447,12 @@ Live Interactive Report: ${window.location.origin}/?domain=${encodeURIComponent(
       `;
 
       document.getElementById('pitchBox').value = buildOptimizationRoadmap(d, c);
+      const vaultBox = document.getElementById('contextualVaultBox');
+      const vaultHead = document.getElementById('vaultDomainHeading');
+      if (vaultBox && vaultHead) {
+        vaultHead.textContent = `Monitor ${cleanBrand} Automatically for Price Drops, Stockouts & New Apps`;
+        vaultBox.style.display = 'block';
+      }
     }
 
     function copyShareLink() {
@@ -484,7 +505,7 @@ Live Interactive Report: ${window.location.origin}/?domain=${encodeURIComponent(
 
         if (overLimit) {
           notice.style.display = 'block';
-          notice.innerHTML = `<h4>🔒 Free Batch Cap Reached (Audited first 5 of ${domains.length} stores)</h4><p>Unlock 5,000 monthly bulk API calls or download our complete pre-audited Shopify DTC dataset for <strong>$29</strong> on <a href="/pricing" style="color:#4ade80;font-weight:700;">StorePulse Pro</a>.</p>`;
+          notice.innerHTML = `<h4>🔒 Free Batch Cap Reached (Audited first 5 of ${domains.length} stores)</h4><p>Automate unlimited Shopify &amp; B2B audits directly in n8n (zero scraping API fees) + download our 343-brand benchmark CSV for <strong>$29 one-time</strong>: <a href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener" style="color:#4ade80;font-weight:700;">Get the 5-Agent Vault ($29) →</a> · <a href="/vault" style="color:#38bdf8;font-weight:700;">Preview All 5 Agents</a></p>`;
         } else {
           notice.style.display = 'none';
         }
