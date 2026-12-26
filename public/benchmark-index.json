@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T17:19:44.875Z",
+  "updatedAt": "2026-12-26T19:19:52.097Z",
   "brandsTracked": 345,
-  "totalSeedPool": 721,
-  "newlyDiscoveredSeeds": 2,
+  "totalSeedPool": 722,
+  "newlyDiscoveredSeeds": 1,
   "segments": {
     "missingEmailSms": 167,
     "missingReviews": 217,
@@ -6729,9 +6729,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 759,
+      "ttfbMs": 1472,
       "externalScripts": 11,
-      "updatedAt": "2026-12-26 17:18:49"
+      "updatedAt": "2026-12-26 19:18:58"
     },
     {
       "domain": "nvgtn.com",
