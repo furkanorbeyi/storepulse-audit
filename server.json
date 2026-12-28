@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.furkanorbeyi/storepulse-shopify-mcp",
+  "description": "Live zero-browser Shopify Storefront Auditor & 345+ DTC Brand Benchmark MCP Server (48+ apps, OS 2.0 theme, monthly software spend, catalog pricing & stockouts).",
+  "repository": {
+    "url": "https://github.com/furkanorbeyi/storepulse-audit",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://storepulse-audit.vercel.app/api/mcp"
+    }
+  ]
+}
