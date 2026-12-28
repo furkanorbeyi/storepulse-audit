@@ -1,3 +1,8 @@
+> **🚀 NEW — 5 Native n8n AI Agent Vault ($29 One-Time, Zero Scraping APIs) + Free Remote MCP Server**
+> - **Preview All 5 Native n8n AI Agents (130 Nodes):** https://storepulse-audit.vercel.app/vault
+> - **Get the Complete 5-Agent Vault + 345-Brand Shopify CSV ($29):** https://forbeyi.gumroad.com/l/bcrvfi
+> - **Free Remote MCP Server (Claude / Cursor / Windsurf):** `https://storepulse-audit.vercel.app/api/mcp`
+
 # ⚡ StorePulse — 3-Second Shopify App Detector, Theme Finder & Cost Auditor
 
 [![Allbirds Audit](https://storepulse-audit.vercel.app/api/badge?domain=allbirds.com)](https://storepulse-audit.vercel.app/store/allbirds.com)
