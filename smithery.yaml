@@ -1,0 +1,7 @@
+name: storepulse-shopify-intelligence-mcp
+displayName: StorePulse Shopify Theme, App & Competitor Auditor
+description: Audit any live Shopify storefront in 3 seconds (48+ apps, active theme, monthly software spend, catalog pricing, stockout %) and search 345+ verified DTC brand benchmarks.
+homepage: https://storepulse-audit.vercel.app
+remote:
+  type: streamable-http
+  url: https://storepulse-audit.vercel.app/api/mcp
