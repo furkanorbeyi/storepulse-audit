@@ -246,7 +246,7 @@ export default function handler(req, res) {
           <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Track price drops, new Shopify apps, and stockouts weekly with <strong>5 Native n8n AI Agent Workflows (130 nodes, zero scraping APIs)</strong> + full ${index.brandsTracked}+ DTC CSV — one-time $29.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
+          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi/earlybird" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
           <a class="btn btn-secondary" href="/vault">Preview 5 Agents</a>
           <a class="btn btn-secondary" href="/?domain=${encodeURIComponent(store.domain)}">Re-Run Live Audit</a>
         </div>
@@ -289,7 +289,7 @@ export default function handler(req, res) {
           <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">Get the full verified Shopify DTC benchmark CSV plus 5 plug-and-play native n8n workflows (zero paid scraping APIs) for a one-time $29 payment.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
+          <a class="btn btn-primary" href="https://forbeyi.gumroad.com/l/bcrvfi/earlybird" target="_blank" rel="noopener">Get 5-Agent Vault + CSV ($29) →</a>
           <a class="btn btn-secondary" href="/vault">Preview 5 Agents</a>
           <a class="btn btn-secondary" href="/api/sample-csv?segment=${encodeURIComponent(slug)}">10-Row Free Sample CSV</a>
         </div>
