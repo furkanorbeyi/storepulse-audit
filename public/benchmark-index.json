@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T16:52:21.924Z",
+  "updatedAt": "2026-12-28T18:51:45.297Z",
   "brandsTracked": 345,
-  "totalSeedPool": 744,
-  "newlyDiscoveredSeeds": 0,
+  "totalSeedPool": 746,
+  "newlyDiscoveredSeeds": 2,
   "segments": {
     "missingEmailSms": 167,
     "missingReviews": 217,
@@ -10109,9 +10109,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 5939,
+      "ttfbMs": 2071,
       "externalScripts": 11,
-      "updatedAt": "2026-12-28 16:50:53"
+      "updatedAt": "2026-12-28 18:50:52"
     },
     {
       "domain": "benchmade.com",
