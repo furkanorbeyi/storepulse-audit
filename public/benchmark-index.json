@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T21:33:07.449Z",
+  "updatedAt": "2026-12-28T16:52:21.924Z",
   "brandsTracked": 345,
-  "totalSeedPool": 741,
-  "newlyDiscoveredSeeds": 6,
+  "totalSeedPool": 744,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
     "missingEmailSms": 167,
     "missingReviews": 217,
@@ -6679,61 +6679,6 @@
       "updatedAt": "2026-12-16 15:38:47"
     },
     {
-      "domain": "hismileteeth.com",
-      "url": "https://hismileteeth.com",
-      "title": "Hismile™ Official | At-home Oral Care",
-      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
-      "currency": "AUD",
-      "isShopify": true,
-      "score": 74,
-      "grade": "B",
-      "appsCount": 4,
-      "estMinUsd": 45,
-      "estMaxUsd": 250,
-      "estSavingsUsd": 0,
-      "avgPrice": 30.05,
-      "sampledProducts": 77,
-      "oosPct": 9,
-      "apps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "low",
-          "title": "Weak or Missing Homepage Meta Description"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 6,
-      "emailPreview": "pr***@hismileteeth.com",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 1332,
-      "externalScripts": 11,
-      "updatedAt": "2026-12-27 21:32:14"
-    },
-    {
       "domain": "nvgtn.com",
       "url": "https://nvgtn.com",
       "title": "https://nvgtn.com",
@@ -10112,6 +10057,61 @@
       "ttfbMs": 6,
       "externalScripts": 0,
       "updatedAt": "2026-12-16 21:24:28"
+    },
+    {
+      "domain": "hismileteeth.com",
+      "url": "https://hismileteeth.com",
+      "title": "Hismile™ Official | At-home Oral Care",
+      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 68,
+      "grade": "C",
+      "appsCount": 4,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.05,
+      "sampledProducts": 77,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 6,
+      "emailPreview": "pr***@hismileteeth.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 5939,
+      "externalScripts": 11,
+      "updatedAt": "2026-12-28 16:50:53"
     },
     {
       "domain": "benchmade.com",
