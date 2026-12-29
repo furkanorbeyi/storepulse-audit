@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T09:15:24.183Z",
-  "brandsTracked": 345,
-  "totalSeedPool": 773,
-  "newlyDiscoveredSeeds": 0,
+  "updatedAt": "2026-12-29T11:15:25.062Z",
+  "brandsTracked": 347,
+  "totalSeedPool": 775,
+  "newlyDiscoveredSeeds": 2,
   "segments": {
-    "missingEmailSms": 167,
-    "missingReviews": 217,
+    "missingEmailSms": 169,
+    "missingReviews": 219,
     "highOutOfStock": 109,
     "heavyScriptBloat": 71,
     "overlappingApps": 36,
@@ -16,7 +16,7 @@
       "name": "Klaviyo",
       "slug": "klaviyo",
       "count": 254,
-      "adoptionPct": 74
+      "adoptionPct": 73
     },
     {
       "name": "Shop Pay / Shop App",
@@ -34,7 +34,7 @@
       "name": "Microsoft Clarity",
       "slug": "microsoft-clarity",
       "count": 109,
-      "adoptionPct": 32
+      "adoptionPct": 31
     },
     {
       "name": "Yotpo",
@@ -94,13 +94,13 @@
       "name": "Postscript SMS",
       "slug": "postscript-sms",
       "count": 26,
-      "adoptionPct": 8
+      "adoptionPct": 7
     },
     {
       "name": "Afterpay BNPL",
       "slug": "afterpay-bnpl",
       "count": 26,
-      "adoptionPct": 8
+      "adoptionPct": 7
     }
   ],
   "recentChanges": [],
@@ -6729,9 +6729,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 583,
+      "ttfbMs": 979,
       "externalScripts": 11,
-      "updatedAt": "2026-12-29 09:14:52"
+      "updatedAt": "2026-12-29 11:14:54"
     },
     {
       "domain": "nvgtn.com",
@@ -12838,6 +12838,56 @@
       "updatedAt": "2026-12-25 00:24:02"
     },
     {
+      "domain": "recently-viewed-products.fly.dev",
+      "url": "https://recently-viewed-products.fly.dev",
+      "title": "RVI for Shopify | Free Shoe Size Replacement",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "jo***@gmail.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1120,
+      "externalScripts": 0,
+      "updatedAt": "2026-12-29 11:14:58"
+    },
+    {
       "domain": "knix.com",
       "url": "https://knix.com",
       "title": "https://knix.com",
@@ -13981,6 +14031,60 @@
       "ttfbMs": 1798,
       "externalScripts": 0,
       "updatedAt": "2026-12-24 16:24:49"
+    },
+    {
+      "domain": "sale-sections-preview.pages.dev",
+      "url": "https://sale-sections-preview.pages.dev",
+      "title": "Sale sections, rendered from the theme files",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 64,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": null,
+      "sampledProducts": 0,
+      "oosPct": 0,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 0,
+      "emailPreview": "",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1671,
+      "externalScripts": 1,
+      "updatedAt": "2026-12-29 11:14:58"
     },
     {
       "domain": "mvmt.com",
