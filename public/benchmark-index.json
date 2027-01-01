@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T14:23:59.849Z",
-  "brandsTracked": 347,
+  "updatedAt": "2027-01-01T16:24:24.955Z",
+  "brandsTracked": 348,
   "totalSeedPool": 817,
-  "newlyDiscoveredSeeds": 6,
+  "newlyDiscoveredSeeds": 0,
   "segments": {
-    "missingEmailSms": 169,
+    "missingEmailSms": 170,
     "missingReviews": 219,
-    "highOutOfStock": 109,
-    "heavyScriptBloat": 71,
+    "highOutOfStock": 110,
+    "heavyScriptBloat": 72,
     "overlappingApps": 36,
     "highAppSpend": 273
   },
@@ -21,20 +21,20 @@
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 224,
+      "count": 225,
       "adoptionPct": 65
     },
     {
       "name": "Google Analytics / GTM",
       "slug": "google-analytics-gtm",
-      "count": 205,
+      "count": 206,
       "adoptionPct": 59
     },
     {
       "name": "Microsoft Clarity",
       "slug": "microsoft-clarity",
-      "count": 109,
-      "adoptionPct": 31
+      "count": 110,
+      "adoptionPct": 32
     },
     {
       "name": "Yotpo",
@@ -75,7 +75,7 @@
     {
       "name": "Judge.me Reviews",
       "slug": "judge-me-reviews",
-      "count": 34,
+      "count": 35,
       "adoptionPct": 10
     },
     {
@@ -6679,6 +6679,61 @@
       "updatedAt": "2026-12-16 15:38:47"
     },
     {
+      "domain": "hismileteeth.com",
+      "url": "https://hismileteeth.com",
+      "title": "Hismile™ Official | At-home Oral Care",
+      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
+      "currency": "AUD",
+      "isShopify": true,
+      "score": 74,
+      "grade": "B",
+      "appsCount": 4,
+      "estMinUsd": 45,
+      "estMaxUsd": 250,
+      "estSavingsUsd": 0,
+      "avgPrice": 30.05,
+      "sampledProducts": 77,
+      "oosPct": 9,
+      "apps": [
+        "Klaviyo",
+        "Klarna BNPL",
+        "Afterpay BNPL",
+        "Shop Pay / Shop App"
+      ],
+      "leaks": [
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 6,
+      "emailPreview": "pr***@hismileteeth.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1210,
+      "externalScripts": 11,
+      "updatedAt": "2027-01-01 16:24:15"
+    },
+    {
       "domain": "nvgtn.com",
       "url": "https://nvgtn.com",
       "title": "https://nvgtn.com",
@@ -10057,61 +10112,6 @@
       "ttfbMs": 6,
       "externalScripts": 0,
       "updatedAt": "2026-12-16 21:24:28"
-    },
-    {
-      "domain": "hismileteeth.com",
-      "url": "https://hismileteeth.com",
-      "title": "Hismile™ Official | At-home Oral Care",
-      "themeName": "chore\\/archive-uilink-observer-miswaklp 18\\/12",
-      "currency": "AUD",
-      "isShopify": true,
-      "score": 68,
-      "grade": "C",
-      "appsCount": 4,
-      "estMinUsd": 45,
-      "estMaxUsd": 250,
-      "estSavingsUsd": 0,
-      "avgPrice": 30.05,
-      "sampledProducts": 77,
-      "oosPct": 9,
-      "apps": [
-        "Klaviyo",
-        "Klarna BNPL",
-        "Afterpay BNPL",
-        "Shop Pay / Shop App"
-      ],
-      "leaks": [
-        {
-          "severity": "medium",
-          "title": "Meta Pixel Not Detected"
-        },
-        {
-          "severity": "low",
-          "title": "TikTok Pixel Not Detected"
-        },
-        {
-          "severity": "medium",
-          "title": "No Dedicated Social Proof / Review App Detected"
-        },
-        {
-          "severity": "low",
-          "title": "Weak or Missing Homepage Meta Description"
-        }
-      ],
-      "leaksCount": 4,
-      "conflictsCount": 0,
-      "emailsCount": 6,
-      "emailPreview": "pr***@hismileteeth.com",
-      "socials": {
-        "instagram": "",
-        "tiktok": "",
-        "facebook": "",
-        "twitter": "",
-        "youtube": ""
-      },
-      "ttfbMs": 2498,
-      "externalScripts": 11,
-      "updatedAt": "2027-01-01 14:23:48"
     },
     {
       "domain": "benchmade.com",
@@ -17171,6 +17171,66 @@
       "ttfbMs": 2965,
       "externalScripts": 52,
       "updatedAt": "2026-12-19 19:54:57"
+    },
+    {
+      "domain": "vaulttcg.net",
+      "url": "https://vaulttcg.net",
+      "title": "Simplified Chinese Pokémon Booster Boxes | Vault 7 TCG",
+      "themeName": "Vault7-LIVE-Main",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 57,
+      "grade": "C",
+      "appsCount": 5,
+      "estMinUsd": 15,
+      "estMaxUsd": 15,
+      "estSavingsUsd": 0,
+      "avgPrice": 114.68,
+      "sampledProducts": 116,
+      "oosPct": 61,
+      "apps": [
+        "Judge.me Reviews",
+        "Microsoft Clarity",
+        "Google Analytics / GTM",
+        "Shop Pay / Shop App",
+        "Shopify Inbox Chat"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "high",
+          "title": "High Out-of-Stock Rate (61% of sampled catalog)"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (62 external JS files on homepage)"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "in***@vaulttcg.net",
+      "socials": {
+        "instagram": "https://www.instagram.com/vaulttcgnet",
+        "tiktok": "https://www.tiktok.com/@user81727332524",
+        "facebook": "https://www.facebook.com/1384756561395539",
+        "twitter": "",
+        "youtube": "https://www.youtube.com/@vaulttcgnet"
+      },
+      "ttfbMs": 1327,
+      "externalScripts": 62,
+      "updatedAt": "2027-01-01 16:24:24"
     },
     {
       "domain": "fashionnova.com",
