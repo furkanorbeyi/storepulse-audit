@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T12:39:48.988Z",
-  "brandsTracked": 348,
-  "totalSeedPool": 832,
+  "updatedAt": "2027-01-02T14:38:45.909Z",
+  "brandsTracked": 350,
+  "totalSeedPool": 834,
   "newlyDiscoveredSeeds": 2,
   "segments": {
-    "missingEmailSms": 170,
-    "missingReviews": 219,
+    "missingEmailSms": 172,
+    "missingReviews": 220,
     "highOutOfStock": 110,
-    "heavyScriptBloat": 72,
+    "heavyScriptBloat": 73,
     "overlappingApps": 36,
     "highAppSpend": 273
   },
@@ -21,7 +21,7 @@
     {
       "name": "Shop Pay / Shop App",
       "slug": "shop-pay-shop-app",
-      "count": 225,
+      "count": 226,
       "adoptionPct": 65
     },
     {
@@ -34,7 +34,7 @@
       "name": "Microsoft Clarity",
       "slug": "microsoft-clarity",
       "count": 110,
-      "adoptionPct": 32
+      "adoptionPct": 31
     },
     {
       "name": "Yotpo",
@@ -70,12 +70,12 @@
       "name": "Rebuy Personalization",
       "slug": "rebuy-personalization",
       "count": 61,
-      "adoptionPct": 18
+      "adoptionPct": 17
     },
     {
       "name": "Judge.me Reviews",
       "slug": "judge-me-reviews",
-      "count": 35,
+      "count": 36,
       "adoptionPct": 10
     },
     {
@@ -6729,9 +6729,9 @@
         "twitter": "",
         "youtube": ""
       },
-      "ttfbMs": 1386,
+      "ttfbMs": 1433,
       "externalScripts": 11,
-      "updatedAt": "2027-01-02 12:39:03"
+      "updatedAt": "2027-01-02 14:38:34"
     },
     {
       "domain": "nvgtn.com",
@@ -12888,6 +12888,56 @@
       "updatedAt": "2026-12-29 11:14:58"
     },
     {
+      "domain": "opendrone.be",
+      "url": "https://opendrone.be",
+      "title": "Open Source Drone Parts | OpenDrone",
+      "themeName": null,
+      "currency": "USD",
+      "isShopify": true,
+      "score": 67,
+      "grade": "C",
+      "appsCount": 0,
+      "estMinUsd": 0,
+      "estMaxUsd": 0,
+      "estSavingsUsd": 0,
+      "avgPrice": 9.73,
+      "sampledProducts": 18,
+      "oosPct": 11,
+      "apps": [],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "No Dedicated Social Proof / Review App Detected"
+        }
+      ],
+      "leaksCount": 4,
+      "conflictsCount": 0,
+      "emailsCount": 2,
+      "emailPreview": "yo***@domain.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 1076,
+      "externalScripts": 2,
+      "updatedAt": "2027-01-02 14:38:43"
+    },
+    {
       "domain": "knix.com",
       "url": "https://knix.com",
       "title": "https://knix.com",
@@ -16946,6 +16996,64 @@
       "ttfbMs": 3,
       "externalScripts": 0,
       "updatedAt": "2026-12-18 19:28:33"
+    },
+    {
+      "domain": "boughtitonline.com",
+      "url": "https://boughtitonline.com",
+      "title": "Bought It Online",
+      "themeName": "bio-theme-24379e5",
+      "currency": "USD",
+      "isShopify": true,
+      "score": 58,
+      "grade": "C",
+      "appsCount": 3,
+      "estMinUsd": 15,
+      "estMaxUsd": 15,
+      "estSavingsUsd": 0,
+      "avgPrice": 35.44,
+      "sampledProducts": 129,
+      "oosPct": 0,
+      "apps": [
+        "Judge.me Reviews",
+        "Shop Pay / Shop App",
+        "Shopify Inbox Chat"
+      ],
+      "leaks": [
+        {
+          "severity": "high",
+          "title": "No Lifecycle Email / SMS Retention Platform Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Meta Pixel Not Detected"
+        },
+        {
+          "severity": "low",
+          "title": "TikTok Pixel Not Detected"
+        },
+        {
+          "severity": "medium",
+          "title": "Heavy Script Bloat (51 external JS files on homepage)"
+        },
+        {
+          "severity": "low",
+          "title": "Weak or Missing Homepage Meta Description"
+        }
+      ],
+      "leaksCount": 5,
+      "conflictsCount": 0,
+      "emailsCount": 1,
+      "emailPreview": "su***@boughtitonline.com",
+      "socials": {
+        "instagram": "",
+        "tiktok": "",
+        "facebook": "",
+        "twitter": "",
+        "youtube": ""
+      },
+      "ttfbMs": 2356,
+      "externalScripts": 51,
+      "updatedAt": "2027-01-02 14:38:29"
     },
     {
       "domain": "jinx.com",
